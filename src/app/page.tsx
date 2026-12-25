@@ -272,20 +272,41 @@ export default function Home() {
     runSearch(1, nextState);
   };
 
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "/" || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      event.preventDefault();
+      document.getElementById("query")?.focus();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
   const displayedIssues = resultsView === "saved" ? savedIssues : issues;
 
   return (
     <main className="app-page">
+      <a href="#main-search" className="skip-link">Skip to search</a>
       <div className="app-shell">
         <SearchHeader />
 
         <section className="page-intro" aria-labelledby="page-title">
-          <p className="eyebrow">OPEN SOURCE · CONTRIBUTION DISCOVERY</p>
+          <p className="eyebrow">Open source contribution discovery</p>
           <h2 id="page-title" className="page-title">
             Find your next <span>open-source contribution.</span>
           </h2>
           <p className="page-description">
-            Browse real GitHub issues, narrow them down to your interests, and keep track of the ones you want to work on.
+            Search live GitHub issues, filter by language and difficulty, and keep a private shortlist of what you want to ship next.
           </p>
           <ul className="hero-highlights" aria-label="Highlights">
             <li>
@@ -316,10 +337,10 @@ export default function Home() {
           </div>
         )}
 
-        <section className="search-panel" aria-label="Search and filters">
+        <section id="main-search" className="search-panel" aria-label="Search and filters">
           <div className="panel-heading">
             <div>
-              <p className="section-kicker">ISSUE DISCOVERY</p>
+              <p className="section-kicker">Issue discovery</p>
               <h2>What would you like to work on?</h2>
             </div>
             <p className="panel-note">A few filters can make the search a lot more useful.</p>
@@ -350,7 +371,7 @@ export default function Home() {
         <section className="results-section" aria-live="polite">
           <div className="results-heading">
             <div>
-              <p className="section-kicker">YOUR WORKSPACE</p>
+              <p className="section-kicker">Your workspace</p>
               <h2>Explore issues</h2>
             </div>
             <p className="results-summary">
@@ -469,8 +490,8 @@ export default function Home() {
         )}
 
         <footer className="site-footer">
-          <span>Issue Scout · Built for people who want to contribute.</span>
-          <a href="https://github.com/sharmao07/issue-scout" target="_blank" rel="noreferrer">Open source on GitHub ↗</a>
+          <span>Issue Scout — built for people who want to contribute.</span>
+          <a href="https://github.com/sharmao07/issue-scout" target="_blank" rel="noreferrer">Open source on GitHub</a>
         </footer>
       </div>
     </main>

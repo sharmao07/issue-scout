@@ -78,12 +78,17 @@ export default function SearchForm({
         </span>
         <input
           id="query"
+          name="q"
           type="search"
+          autoComplete="off"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Try “good first issue”, React, or accessibility…"
           aria-label="Search GitHub issues"
         />
+        {!query && (
+          <kbd className="search-kbd" aria-hidden="true">/</kbd>
+        )}
         {query && (
           <button
             type="button"
