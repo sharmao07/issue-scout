@@ -29,8 +29,7 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
           </a>
           <div className="issue-repo">
             <a href={issue.repositoryUrl} target="_blank" rel="noreferrer">{issue.repository}</a>
-            <span aria-hidden="true">·</span>
-            <span>#{issue.number}</span>
+            <span className="issue-number">#{issue.number}</span>
           </div>
         </div>
 
@@ -48,7 +47,7 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
         </div>
 
         <div className="issue-card-meta">
-          {updatedDate && <span>Updated {updatedDate}</span>}
+          {updatedDate && <span className="issue-updated">Updated {updatedDate}</span>}
           <button
             type="button"
             onClick={() => onToggleSaved(issue)}

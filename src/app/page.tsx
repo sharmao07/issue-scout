@@ -252,6 +252,26 @@ export default function Home() {
     }
   }, [runSearch]);
 
+  const applyPreset = (preset: { query?: string; language?: string; label?: string; level?: LevelFilter }) => {
+    const nextState: SearchUrlState = {
+      query: preset.query ?? "",
+      language: preset.language ?? "",
+      label: preset.label ?? "",
+      level: preset.level ?? "all",
+      age: "any",
+      status: "open",
+      page: 1,
+    };
+    setQuery(nextState.query);
+    setLanguage(nextState.language);
+    setLabel(nextState.label);
+    setLevel(nextState.level);
+    setAge(nextState.age);
+    setStatus(nextState.status);
+    setPage(1);
+    runSearch(1, nextState);
+  };
+
   const displayedIssues = resultsView === "saved" ? savedIssues : issues;
 
   return (
@@ -267,6 +287,26 @@ export default function Home() {
           <p className="page-description">
             Browse real GitHub issues, narrow them down to your interests, and keep track of the ones you want to work on.
           </p>
+          <ul className="hero-highlights" aria-label="Highlights">
+            <li>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Live GitHub search
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Estimated skill level
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Private local bookmarks
+            </li>
+          </ul>
         </section>
 
         {directIssueError && (
@@ -301,6 +341,7 @@ export default function Home() {
             onSubmit={handleSearch}
             onCopyLink={handleCopyLink}
             onReset={handleResetFilters}
+            onPreset={applyPreset}
             copyLinkMessage={copyLinkMessage}
             shareUrl={shareUrl}
           />
@@ -345,15 +386,21 @@ export default function Home() {
           </div>
 
           {resultsView === "search" && loading ? (
-            <div className="state-panel" role="status">
-              <div className="state-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
-                  <circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.2 4.2" />
-                </svg>
-              </div>
-              <strong>Looking through GitHub…</strong>
-              <p>Finding issues that match your search.</p>
-              <span className="loading-dots" aria-hidden="true"><span /><span /><span /></span>
+            <div className="skeleton-list" role="status" aria-label="Searching GitHub issues">
+              {[0, 1, 2].map((idx) => (
+                <div key={idx} className="skeleton-card" aria-hidden="true">
+                  <div className="skeleton-row">
+                    <div className="skeleton-bar" style={{ width: `${62 - idx * 8}%`, height: "18px" }} />
+                    <div className="skeleton-bar" style={{ width: "62px", height: "24px", borderRadius: "999px" }} />
+                  </div>
+                  <div className="skeleton-bar" style={{ width: "36%", height: "12px", marginTop: "10px" }} />
+                  <div className="skeleton-meta">
+                    <div className="skeleton-bar" style={{ width: "88px", height: "22px" }} />
+                    <div className="skeleton-bar" style={{ width: "70px", height: "22px" }} />
+                    <div className="skeleton-bar" style={{ width: "76px", height: "22px", marginLeft: "auto" }} />
+                  </div>
+                </div>
+              ))}
             </div>
           ) : resultsView === "search" && error ? (
             <div role="alert" className="alert-error">

@@ -27,9 +27,17 @@ type Props = {
   onSubmit: (e: FormEvent<HTMLFormElement>) => void;
   onCopyLink: () => void;
   onReset: () => void;
+  onPreset?: (preset: { query?: string; language?: string; label?: string; level?: LevelFilter }) => void;
   copyLinkMessage: string;
   shareUrl: string;
 };
+
+const QUICK_PRESETS: Array<{ text: string; language?: string; label?: string; level?: LevelFilter; warm?: boolean }> = [
+  { text: "Python · Good first issue", language: "Python", label: "good first issue", level: "beginner" },
+  { text: "TypeScript · Bug", language: "TypeScript", label: "bug", warm: true },
+  { text: "Rust · Help wanted", language: "Rust", label: "help wanted" },
+  { text: "Documentation", label: "documentation", warm: true },
+];
 
 export default function SearchForm({
   query,
@@ -48,9 +56,17 @@ export default function SearchForm({
   onSubmit,
   onCopyLink,
   onReset,
+  onPreset,
   copyLinkMessage,
   shareUrl,
 }: Props) {
+  const activeFilterCount =
+    (language ? 1 : 0) +
+    (label ? 1 : 0) +
+    (level !== "all" ? 1 : 0) +
+    (age !== "any" ? 1 : 0) +
+    (status !== "open" ? 1 : 0);
+
   return (
     <form onSubmit={onSubmit} className="search-form">
       <div className="search-main">
@@ -68,6 +84,18 @@ export default function SearchForm({
           placeholder="Try “good first issue”, React, or accessibility…"
           aria-label="Search GitHub issues"
         />
+        {query && (
+          <button
+            type="button"
+            className="search-clear-btn"
+            onClick={() => setQuery("")}
+            aria-label="Clear search query"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        )}
         <button type="submit" disabled={loading} className="primary-button">
           {loading ? (
             <>
@@ -85,12 +113,35 @@ export default function SearchForm({
         </button>
       </div>
 
+      {onPreset && (
+        <div className="quick-presets" aria-label="Quick searches">
+          <span className="quick-presets-label">Try</span>
+          {QUICK_PRESETS.map((preset) => (
+            <button
+              key={preset.text}
+              type="button"
+              disabled={loading}
+              className="preset-chip"
+              onClick={() => onPreset(preset)}
+            >
+              <span className={`chip-dot${preset.warm ? " is-warm" : ""}`} aria-hidden="true" />
+              {preset.text}
+            </button>
+          ))}
+        </div>
+      )}
+
       <div>
         <p className="filter-heading">Refine your search</p>
         <div className="filter-grid">
           <div className="filter-field">
             <label htmlFor="language">Language</label>
-            <select id="language" value={language} onChange={(e) => setLanguage(e.target.value)}>
+            <select
+              id="language"
+              value={language}
+              onChange={(e) => setLanguage(e.target.value)}
+              className={language ? "is-active" : undefined}
+            >
               <option value="">Any language</option>
               {LANGUAGES.map((item) => <option key={item} value={item}>{item}</option>)}
             </select>
@@ -98,7 +149,12 @@ export default function SearchForm({
 
           <div className="filter-field">
             <label htmlFor="label">Issue label</label>
-            <select id="label" value={label} onChange={(e) => setLabel(e.target.value)}>
+            <select
+              id="label"
+              value={label}
+              onChange={(e) => setLabel(e.target.value)}
+              className={label ? "is-active" : undefined}
+            >
               <option value="">Any label</option>
               <option value="good first issue">Good first issue</option>
               <option value="help wanted">Help wanted</option>
@@ -109,7 +165,12 @@ export default function SearchForm({
 
           <div className="filter-field">
             <label htmlFor="level">Estimated level</label>
-            <select id="level" value={level} onChange={(e) => setLevel(e.target.value as LevelFilter)}>
+            <select
+              id="level"
+              value={level}
+              onChange={(e) => setLevel(e.target.value as LevelFilter)}
+              className={level !== "all" ? "is-active" : undefined}
+            >
               <option value="all">Any level</option>
               <option value="beginner">Beginner</option>
               <option value="intermediate">Intermediate</option>
@@ -120,7 +181,12 @@ export default function SearchForm({
 
           <div className="filter-field">
             <label htmlFor="age">Posted</label>
-            <select id="age" value={age} onChange={(e) => setAge(e.target.value as IssueAgeFilter)}>
+            <select
+              id="age"
+              value={age}
+              onChange={(e) => setAge(e.target.value as IssueAgeFilter)}
+              className={age !== "any" ? "is-active" : undefined}
+            >
               <option value="any">Any time</option>
               <option value="12h">Last 12 hours</option>
               <option value="1d">Last 1 day</option>
@@ -137,7 +203,12 @@ export default function SearchForm({
 
           <div className="filter-field">
             <label htmlFor="status">Issue status</label>
-            <select id="status" value={status} onChange={(e) => setStatus(e.target.value as IssueStatusFilter)}>
+            <select
+              id="status"
+              value={status}
+              onChange={(e) => setStatus(e.target.value as IssueStatusFilter)}
+              className={status !== "open" ? "is-active" : undefined}
+            >
               <option value="open">Open</option>
               <option value="closed">Closed</option>
               <option value="all">Any status</option>
@@ -153,6 +224,7 @@ export default function SearchForm({
               <path d="M3 12a9 9 0 1 0 2.6-6.4L3 8" /><path d="M3 3v5h5" />
             </svg>
             Reset filters
+            {activeFilterCount > 0 && <span className="active-filter-pill">{activeFilterCount}</span>}
           </button>
           <button type="button" onClick={onCopyLink} className="text-action">
             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
