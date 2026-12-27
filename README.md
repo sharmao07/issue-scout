@@ -1,25 +1,59 @@
-# Issue Scout
+<h1 align="center">Issue Scout</h1>
 
-I wanted to start contributing to open source, but I had no idea where to look. After exploring the GitHub API, I built **Issue Scout** to help beginners and intermediate developers find issues that actually match their skills and interests.
+<p align="center">
+  <strong>Find open-source GitHub issues that fit your skill level and interests.</strong><br>
+  A lightweight tool for discovering contribution opportunities without the noise.
+</p>
 
-> Grew organically to **80+ users** with no advertising before I paused active updates.
+<p align="center">
+  <a href="https://issue-scout-chi.vercel.app/"><strong>Live App</strong></a> ·
+  <a href="#overview">Overview</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#getting-started">Getting Started</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
 
-## Live Website
+<p align="center">
+  <em>Grew organically to <strong>80+ users</strong> with no advertising before I paused active updates.</em>
+</p>
 
-[issue-scout-chi.vercel.app](https://issue-scout-chi.vercel.app/)
+---
+
+## Overview
+
+Finding a good first issue on GitHub can take longer than actually fixing it. Issue Scout queries public GitHub issues and gives you the filters and context you need to pick something worth working on.
+
+- **Focused search:** Filter public issues by keyword, language, label, creation date, and status.
+- **Difficulty hints:** Estimated skill levels (beginner, intermediate, advanced) based on issue labels.
+- **Readiness checks:** Quick visibility into repository activity, assignees, and contributing guides.
+- **Local and private:** Bookmarks, checklists, and notes live in your browser's `localStorage`—no account or database required.
+- **Open source:** Licensed under the MIT License.
+
+> **Note:** Skill levels and readiness scores are automated estimates, not guarantees. Always check the original issue and the repository's contribution guidelines before starting work.
 
 ## Features
 
-- **Flexible filtering:** Narrow down public GitHub issues by keyword, language, labels, estimated skill level, creation date, and status.
-- **8-step contribution checklist:** Stay organized while working through an issue, with status tracking, personal notes, and a saved PR link.
-- **Local bookmarks:** Save issues to revisit later—stored directly in your browser's `localStorage`.
-- **No account required:** Jump straight in with no sign-up or login.
+### Discovery & Filtering
+- Search across public GitHub issues by keyword.
+- Filter by programming language (`TypeScript`, `JavaScript`, `Python`, `Rust`, `Go`, `C++`, and more).
+- Narrow down by label (`good first issue`, `help wanted`, `bug`, `documentation`).
+- Filter by creation time (last 12 hours to older) and issue state (`open`, `closed`, or `all`).
+- Copy shareable URLs that preserve your search query and active filters.
 
-*Note: Difficulty and readiness scores are automated estimates, not guarantees. Always review the original issue and repository guidelines before starting work.*
+### Issue Context & Readiness
+- Inspect full issue descriptions and jump directly to GitHub.
+- Automated readiness score (0–100) based on repository activity and contribution docs.
+- Live status check to verify whether an issue is still open or already assigned.
 
-## Run Locally
+### Contribution Tracking
+- Save interesting issues to a local **Saved Issues** list.
+- Work through a built-in 8-step contribution checklist.
+- Track progress (`Investigating`, `Working`, `PR Opened`, `Completed`), add notes, and save your PR link.
 
-Requires Node.js 20 or newer.
+## Getting Started
+
+Requires **Node.js 20 or later**. No API keys or environment variables are needed.
 
 ```bash
 git clone https://github.com/sharmao07/issue-scout.git
@@ -28,12 +62,30 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Architecture
+
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Framework** | Next.js 16 (App Router) | Route handlers for GitHub API requests, caching, and page rendering |
+| **Frontend** | React 19 & Tailwind CSS | Clean, responsive UI |
+| **Storage** | Browser `localStorage` | Local persistence for bookmarks, checklists, and notes |
+| **Testing** | Vitest | Unit tests for API routes, scoring, and URL helpers |
+
+## Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start the local development server |
+| `npm run test` | Run the Vitest test suite |
+| `npm run lint` | Run ESLint checks |
+| `npm run build` | Create a production build |
 
 ## Contributing
 
-Suggestions, bug reports, and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+Bug reports, ideas, and pull requests are welcome. Check [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
 ## License
 
-[MIT](LICENSE.md)
+Issue Scout is released under the [MIT License](LICENSE.md).
