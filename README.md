@@ -1,22 +1,23 @@
 # Issue Scout
 
-i wanted to contribute to open source projects but i had no idead where or how to start from, I researched a little about github api and made issue scout. Beginners like me or even intermediates can easily use issue scout and narrow down search results using filters provided
+I wanted to start contributing to open source, but I had no idea where to look. After exploring the GitHub API, I built **Issue Scout** to help beginners and intermediate developers find issues that actually match their skills and interests.
 
-Reached 80+ users without advertising until i stopped updating the site 😢
-## website
+> Grew organically to **80+ users** with no advertising before I paused active updates.
 
-[issue scout](https://issue-scout-chi.vercel.app/)
+## Live Website
 
-## some features
+[issue-scout-chi.vercel.app](https://issue-scout-chi.vercel.app/)
 
-- search using tons of available filters (adding more soon)
-- 8 points checklist to solve the issues
-- bookmark issues which are saved locally in browser
-- no need for accout or login
+## Features
 
-Difficulty and readiness scores are estimates, not guarantees. Always check the original issue before contributing.
+- **Flexible filtering:** Narrow down public GitHub issues by keyword, language, labels, estimated skill level, creation date, and status.
+- **8-step contribution checklist:** Stay organized while working through an issue, with status tracking, personal notes, and a saved PR link.
+- **Local bookmarks:** Save issues to revisit later—stored directly in your browser's `localStorage`.
+- **No account required:** Jump straight in with no sign-up or login.
 
-## Run it locally
+*Note: Difficulty and readiness scores are automated estimates, not guarantees. Always review the original issue and repository guidelines before starting work.*
+
+## Run Locally
 
 Requires Node.js 20 or newer.
 
@@ -27,7 +28,7 @@ npm install
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Contributing
 
