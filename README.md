@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sharmao07/issue-scout/blob/main/LICENSE.md"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-c2502b"></a>
-  <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16.5-231812"></a>
-  <a href="https://react.dev/"><img alt="React 19" src="https://img.shields.io/badge/React-19-231812"></a>
-  <a href="https://vitest.dev/"><img alt="Tests" src="https://img.shields.io/badge/tests-105%20passing-c2502b"></a>
+  <a href="https://github.com/sharmao07/issue-scout/blob/main/LICENSE.md"><img alt="MIT License" src="./docs/badges/license.svg" height="28"></a>
+  <a href="https://nextjs.org/"><img alt="Next.js 16.5" src="./docs/badges/next.svg" height="28"></a>
+  <a href="https://react.dev/"><img alt="React 19" src="./docs/badges/react.svg" height="28"></a>
+  <a href="https://vitest.dev/"><img alt="105 tests passing" src="./docs/badges/tests.svg" height="28"></a>
 </p>
 
 <p align="center">
