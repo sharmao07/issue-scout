@@ -27,6 +27,12 @@ export default function SearchHeader({ savedCount = 0, onShowSaved, onShowSearch
       </div>
 
       <nav className="header-nav" aria-label="Primary">
+        <a href="#gsoc-2027" className="header-nav-link header-nav-gsoc">
+          <svg viewBox="0 0 24 24" width="11" height="11" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.6 14.4 9l6.7.3-5.2 4.2 1.8 6.4L12 16.3 6.3 19.9l1.8-6.4L2.9 9.3 9.6 9 12 2.6Z" />
+          </svg>
+          GSoC 2027
+        </a>
         <a href="#main-search" className="header-nav-link" onClick={onShowSearch}>Discover</a>
         <button type="button" className="header-nav-link" onClick={onShowSaved}>
           Saved

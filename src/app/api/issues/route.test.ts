@@ -271,4 +271,77 @@ describe("GET /api/issues", () => {
 
     expect(data.error).toContain("rate-limited");
   });
+
+  it("strips search qualifiers so callers cannot rewrite server filters", async () => {
+    fetchMock.mockResolvedValueOnce(githubResponse([makeIssue()]));
+
+    const response = await GET(
+      new Request(
+        "http://localhost/api/issues?q=compiler%20is:pr%20-label:bug%20repo:evil/repo",
+      ),
+    );
+
+    expect(response.status).toBe(200);
+    const requestedUrl = new URL(String(fetchMock.mock.calls[0][0]));
+    const query = requestedUrl.searchParams.get("q") ?? "";
+
+    expect(query).toContain("compiler");
+    expect(query).not.toContain("is:pr");
+    expect(query).not.toContain("label:bug");
+    expect(query).not.toContain("repo:evil");
+  });
+
+  it("keeps the GitHub query within the 256-character limit", async () => {
+    fetchMock.mockResolvedValueOnce(githubResponse([makeIssue()]));
+
+    const response = await GET(
+      new Request(
+        "http://localhost/api/issues?q=" +
+          encodeURIComponent("very long search phrase ".repeat(8)) +
+          "&level=unspecified&label=documentation&language=TypeScript&age=1w&status=closed",
+      ),
+    );
+
+    expect(response.status).toBe(200);
+    const requestedUrl = new URL(String(fetchMock.mock.calls[0][0]));
+    expect((requestedUrl.searchParams.get("q") ?? "").length).toBeLessThanOrEqual(256);
+  });
+
+  it("scopes searches to a validated GSoC organization", async () => {
+    fetchMock.mockResolvedValueOnce(githubResponse([makeIssue()]));
+
+    const response = await GET(
+      new Request("http://localhost/api/issues?gsoc_org=aossie"),
+    );
+
+    expect(response.status).toBe(200);
+    const requestedUrl = new URL(String(fetchMock.mock.calls[0][0]));
+    expect(requestedUrl.searchParams.get("q")).toContain("org:AOSSIE-Org");
+  });
+
+  it("rejects unknown GSoC organizations without calling GitHub", async () => {
+    const response = await GET(
+      new Request("http://localhost/api/issues?gsoc_org=not-a-real-org"),
+    );
+
+    expect(response.status).toBe(400);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it("builds canonical GitHub URLs instead of trusting upstream HTML links", async () => {
+    fetchMock.mockResolvedValueOnce(
+      githubResponse([
+        makeIssue({
+          html_url: "javascript:alert(1)",
+          repository_url: "https://api.github.com/repos/acme/demo",
+        }),
+      ]),
+    );
+
+    const response = await GET(new Request("http://localhost/api/issues"));
+    const data = await response.json();
+
+    expect(data.issues[0].url).toBe("https://github.com/acme/demo/issues/1");
+    expect(data.issues[0].repositoryUrl).toBe("https://github.com/acme/demo");
+  });
 });

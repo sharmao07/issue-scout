@@ -1,6 +1,7 @@
 "use client";
 
 import type { ScoutIssue } from "@/types/issue";
+import { getGsocOrgForRepository } from "@/lib/gsoc";
 
 type Props = {
   issue: ScoutIssue;
@@ -31,6 +32,7 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
   const tone = hashString(issue.repository) % 6;
   const monogram = owner.slice(0, 1).toUpperCase() || "?";
   const visibleLabels = issue.labels.slice(0, 3);
+  const gsocOrg = getGsocOrgForRepository(issue.repository);
 
   return (
     <article className={`issue-card${level ? ` edge-${level}` : ""}`}>
@@ -43,6 +45,14 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
             {issue.repository}
           </a>
           <span className="issue-number">#{issue.number}</span>
+          {gsocOrg && (
+            <span className="gsoc-org-badge" title="Mentored in GSoC 2026">
+              <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.6 14.4 9l6.7.3-5.2 4.2 1.8 6.4L12 16.3 6.3 19.9l1.8-6.4L2.9 9.3 9.6 9 12 2.6Z" />
+              </svg>
+              GSoC
+            </span>
+          )}
         </div>
 
         <span className={`issue-state${issue.state === "closed" ? " is-closed" : ""}`}>

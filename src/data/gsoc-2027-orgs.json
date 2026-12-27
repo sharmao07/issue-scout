@@ -1,0 +1,6299 @@
+{
+ "sourceYear": 2026,
+ "cycle": 2027,
+ "orgs": [
+  {
+   "name": "Apache Software Foundation",
+   "slug": "the-apache-software-foundation",
+   "description": "Open source software to the public free of charge",
+   "category": "Web",
+   "topics": [
+    "big data",
+    "cloud",
+    "libraries",
+    "other"
+   ],
+   "technologies": [
+    "c",
+    "java",
+    "c++"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 34,
+   "projects2026": 34,
+   "githubOrg": "apache",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/apache-software-foundation",
+   "ideasUrl": "https://s.apache.org/gsoc2026ideas",
+   "guideUrl": "https://community.apache.org/gsoc/",
+   "website": "https://apache.org"
+  },
+  {
+   "name": "Machine Learning for Science (ML4SCI)",
+   "slug": "machine-learning-for-science-(ml4sci)",
+   "description": "Machine learning applications in science",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "science and medicine",
+    "algorithms",
+    "physics",
+    "astronomy"
+   ],
+   "technologies": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 149,
+   "projects2026": 30,
+   "githubOrg": "ML4SCI",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/machine-learning-for-science-ml4sci",
+   "ideasUrl": "https://ml4sci.org/activities/gsoc2026.html",
+   "guideUrl": "",
+   "website": "https://ml4sci.org/"
+  },
+  {
+   "name": "NumFOCUS",
+   "slug": "numfocus",
+   "description": "NumFOCUS promotes open source scientific software.",
+   "category": "Science and medicine",
+   "topics": [
+    "data science",
+    "graphics",
+    "ai",
+    "scientific computing",
+    "numerical computation"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "r",
+    "julia"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 302,
+   "projects2026": 26,
+   "githubOrg": "numfocus",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/numfocus",
+   "ideasUrl": "https://github.com/numfocus/gsoc/blob/master/2026/ideas-list.md",
+   "guideUrl": "https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-contributors.md",
+   "website": "https://numfocus.org"
+  },
+  {
+   "name": "OWASP Foundation",
+   "slug": "owasp-foundation",
+   "description": "No more insecure software.",
+   "category": "Security",
+   "topics": [
+    "web",
+    "cloud",
+    "application security",
+    "cybersecurity",
+    "DevSecOps"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "java",
+    "ZAP",
+    "Juice Shop"
+   ],
+   "years": [
+    "2016",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 125,
+   "projects2026": 26,
+   "githubOrg": "OWASP",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/owasp-foundation",
+   "ideasUrl": "https://owasp.org/www-community/initiatives/gsoc/gsoc2026ideas",
+   "guideUrl": "",
+   "website": "https://owasp.org"
+  },
+  {
+   "name": "CERN-HSF",
+   "slug": "cern-hsf",
+   "description": "Umbrella for Particle Physics-related projects",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "big data",
+    "algorithmics",
+    "particle physics",
+    "Performance Optimisation"
+   ],
+   "technologies": [
+    "python",
+    "c/c++",
+    "data analysis",
+    "artificial intelligence",
+    "container orchestration"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 238,
+   "projects2026": 25,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/cern-hsf",
+   "ideasUrl": "https://hepsoftwarefoundation.org/gsoc/2026/summary.html",
+   "guideUrl": "https://hepsoftwarefoundation.org/activities/gsoc.html#for-students",
+   "website": "http://hepsoftwarefoundation.org/activities/gsoc.html"
+  },
+  {
+   "name": "R project for statistical computing",
+   "slug": "r-project-for-statistical-computing",
+   "description": "R software for statistical computing & graphics",
+   "category": "Science and medicine",
+   "topics": [
+    "visualization",
+    "machine learning",
+    "data science",
+    "graphics",
+    "statistics"
+   ],
+   "technologies": [
+    "c",
+    "javascript",
+    "c++",
+    "r-project",
+    "fortran"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 234,
+   "projects2026": 25,
+   "githubOrg": "rstats-gsoc",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/r-project-for-statistical-computing",
+   "ideasUrl": "https://github.com/rstats-gsoc/gsoc2026/wiki/table-of-proposed-coding-projects",
+   "guideUrl": "https://github.com/rstats-gsoc/gsoc2022/wiki",
+   "website": "https://www.r-project.org/"
+  },
+  {
+   "name": "INCF",
+   "slug": "incf",
+   "description": "An open & FAIR neuroscience standards organization",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "data visualization",
+    "neuroscience",
+    "brain modelling",
+    "neuroimage processing"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "java",
+    "c++",
+    "gpu"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 231,
+   "projects2026": 22,
+   "githubOrg": "INCF",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/incf",
+   "ideasUrl": "https://docs.google.com/document/d/1XkelmTUV8zMtg99GsZhbYvPoyUG5uzEIWji7IXj0M4k/edit?tab=t.0",
+   "guideUrl": "https://docs.google.com/document/d/16H8MlUl_0EbhL1IC4ddRZKYeMAd9JtAHCuxY5piZOGc/",
+   "website": "https://www.incf.org"
+  },
+  {
+   "name": "AOSSIE",
+   "slug": "aossie",
+   "description": "Australian Umbrella Org for Open-Source Projects",
+   "category": "End user applications",
+   "topics": [
+    "web",
+    "artificial intelligence",
+    "communication",
+    "mobile",
+    "blockchain"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "flutter",
+    "Blockchain",
+    "Solidity"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 142,
+   "projects2026": 21,
+   "githubOrg": "AOSSIE-Org",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/aossie",
+   "ideasUrl": "https://github.com/AOSSIE-Org/Info/blob/main/GSoC-Ideas/2026/index.md",
+   "guideUrl": "https://github.com/AOSSIE-Org/Info/blob/main/GoogleSummerOfCode.md",
+   "website": "https://www.aossie.org"
+  },
+  {
+   "name": "The Linux Foundation",
+   "slug": "the-linux-foundation",
+   "description": "Non-profit consortium fostering growth of Linux",
+   "category": "Operating systems",
+   "topics": [
+    "kernel",
+    "automotive",
+    "printing",
+    "iio",
+    "zephyr"
+   ],
+   "technologies": [
+    "c",
+    "linux",
+    "cups",
+    "ai",
+    "fuzz-testing"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 155,
+   "projects2026": 18,
+   "githubOrg": "LinuxFoundationGSoC",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-linux-foundation",
+   "ideasUrl": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "guideUrl": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "website": "http://www.linuxfoundation.org/"
+  },
+  {
+   "name": "FOSSASIA",
+   "slug": "fossasia",
+   "description": "Free and Open Source Software in Asia",
+   "category": "End user applications",
+   "topics": [
+    "web",
+    "hardware",
+    "event solutions",
+    "android",
+    "firmware"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "javascript",
+    "django",
+    "android"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 154,
+   "projects2026": 18,
+   "githubOrg": "fossasia",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/fossasia-bg",
+   "ideasUrl": "https://docs.google.com/document/d/1Tz1KxYefreKzBr98C4vbCv9UwnchZoyTwO8rBrz_lmg/edit?tab=t.0#heading=h.9sjk3ie7l2o2",
+   "guideUrl": "https://fossasia.org",
+   "website": "https://fossasia.org"
+  },
+  {
+   "name": "OpenVINO Toolkit",
+   "slug": "openvino-toolkit",
+   "description": "Make AI inference faster and easier to deploy!",
+   "category": "Development tools",
+   "topics": [
+    "ai",
+    "inference",
+    "gen ai",
+    "Agentic AI",
+    "Model Serving"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "arm",
+    "x86"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 47,
+   "projects2026": 17,
+   "githubOrg": "openvinotoolkit",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openvino-toolkit",
+   "ideasUrl": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#project-ideas-for-2026",
+   "guideUrl": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#application-template",
+   "website": "https://docs.openvino.ai/"
+  },
+  {
+   "name": "VideoLAN",
+   "slug": "videolan",
+   "description": "Open Source Multimedia for everyone!",
+   "category": "End user applications",
+   "topics": [
+    "audio",
+    "streaming",
+    "video",
+    "codecs",
+    "media database"
+   ],
+   "technologies": [
+    "c",
+    "c++",
+    "qt",
+    "assembly",
+    "video"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 105,
+   "projects2026": 15,
+   "githubOrg": "videolan",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/videolan",
+   "ideasUrl": "https://wiki.videolan.org/SoC_2026/",
+   "guideUrl": "https://wiki.videolan.org/SoC_2024/",
+   "website": "https://www.videolan.org"
+  },
+  {
+   "name": "UC OSPO",
+   "slug": "uc-ospo",
+   "description": "Amplifying Research Impact through Open Source",
+   "category": "Science and medicine",
+   "topics": [
+    "education",
+    "bioinformatics",
+    "data science",
+    "AI/ML",
+    "research software"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "c/c++",
+    "machine learning",
+    "pytorch"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 60,
+   "projects2026": 15,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/uc-ospo",
+   "ideasUrl": "https://ucsc-ospo.github.io/osre26/#projects",
+   "guideUrl": "https://ucsc-ospo.github.io/osre26/#forstudents",
+   "website": "https://ucsc-ospo.github.io/osre26/"
+  },
+  {
+   "name": "C2SI",
+   "slug": "c2si",
+   "description": "C2SI develops FOSS softwares for everyone!!!",
+   "category": "End user applications",
+   "topics": [
+    "security",
+    "cloud",
+    "ai",
+    "mobile",
+    "software"
+   ],
+   "technologies": [
+    "python",
+    "java",
+    "go",
+    "nodejs",
+    "tensorflow"
+   ],
+   "years": [
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 26,
+   "projects2026": 14,
+   "githubOrg": "c2siorg",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/c2si",
+   "ideasUrl": "https://c2si.org/gsoc/",
+   "guideUrl": "https://docs.google.com/document/d/e/2PACX-1vREmzfBRMW1QmehqstK9v094j1t6IvPA5qbvj8MOV7x2wQETcn-AsnhzCaOuO12ltltwBh_cpoRj7pi/pub",
+   "website": "https://c2si.org/"
+  },
+  {
+   "name": "Python Software Foundation",
+   "slug": "python-software-foundation",
+   "description": "A programming language used for science & more",
+   "category": "End user applications",
+   "topics": [
+    "security",
+    "visualization",
+    "compiler",
+    "modeling",
+    "Backup"
+   ],
+   "technologies": [
+    "python",
+    "javascript"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 289,
+   "projects2026": 13,
+   "githubOrg": "python",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/python-software-foundation",
+   "ideasUrl": "https://python-gsoc.org/ideas.html",
+   "guideUrl": "https://python-gsoc.org/index.html#gettingstarted",
+   "website": "https://python-gsoc.org/"
+  },
+  {
+   "name": "The Mifos Initiative",
+   "slug": "the-mifos-initiative",
+   "description": "End Poverty One Line of Code at a Time",
+   "category": "End user applications",
+   "topics": [
+    "artificial intelligence",
+    "cloud",
+    "fintech",
+    "financial inclusion",
+    "mobile banking"
+   ],
+   "technologies": [
+    "android",
+    "java",
+    "kotlin",
+    "spring",
+    "angular"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 115,
+   "projects2026": 13,
+   "githubOrg": "mifos",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-mifos-initiative",
+   "ideasUrl": "https://mifosforge.jira.com/wiki/spaces/RES/pages/5021990914/2026+Google+Summer+of+Code+Ideas+List",
+   "guideUrl": "https://mifosforge.jira.com/wiki/spaces/RES/pages/4456638/Application+Template",
+   "website": "https://mifos.org"
+  },
+  {
+   "name": "The Rust Foundation",
+   "slug": "the-rust-foundation",
+   "description": "A language empowering everyone",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "programming languages"
+   ],
+   "technologies": [
+    "python",
+    "rust"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 40,
+   "projects2026": 13,
+   "githubOrg": "rust-lang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-rust-foundation",
+   "ideasUrl": "https://github.com/rust-lang/google-summer-of-code",
+   "guideUrl": "https://github.com/rust-lang/google-summer-of-code/blob/main/gsoc/proposal-guide.md",
+   "website": "https://www.rust-lang.org"
+  },
+  {
+   "name": "HumanAI",
+   "slug": "humanai",
+   "description": "AI for the Arts and the Humanities",
+   "category": "Media",
+   "topics": [
+    "machine learning",
+    "artificial intelligence",
+    "ai",
+    "Arts",
+    "Humanities"
+   ],
+   "technologies": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 38,
+   "projects2026": 13,
+   "githubOrg": "humanai-foundation",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/humanai",
+   "ideasUrl": "https://humanai.foundation/activities/gsoc2026.html",
+   "guideUrl": "",
+   "website": "http://humanai.foundation"
+  },
+  {
+   "name": "The Julia Language",
+   "slug": "the-julia-language",
+   "description": "A fresh approach to technical computing",
+   "category": "Science and medicine",
+   "topics": [
+    "math",
+    "artificial intelligence",
+    "science",
+    "data science",
+    "graphs"
+   ],
+   "technologies": [
+    "machine learning",
+    "julia",
+    "data science",
+    "compilers",
+    "garbage-collection"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 151,
+   "projects2026": 12,
+   "githubOrg": "JuliaLang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-julia-language",
+   "ideasUrl": "https://julialang.org/jsoc/projects/",
+   "guideUrl": "https://julialang.org/jsoc/guidelines/",
+   "website": "https://julialang.org"
+  },
+  {
+   "name": "International Catrobat Association",
+   "slug": "international-catrobat-association",
+   "description": "Free visual coding apps for computational thinking",
+   "category": "Programming languages",
+   "topics": [
+    "education",
+    "visual programming",
+    "mobile programming",
+    "game engines",
+    "creativity tools"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "swift",
+    "kotlin",
+    "flutter"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 96,
+   "projects2026": 12,
+   "githubOrg": "Catrobat",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/international-catrobat-association",
+   "ideasUrl": "https://developer.catrobat.org/pages/development/google-summer-of-code/2026/",
+   "guideUrl": "https://docs.google.com/document/d/1vOGY2C80raXLV6RVRHXoqiAhcnBJFeZdU8wqMm-Rgo0/edit?usp=sharing",
+   "website": "https://www.catrobat.org"
+  },
+  {
+   "name": "KDE Community",
+   "slug": "kde-community",
+   "description": "Control your digital life",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "science",
+    "applications",
+    "desktop environment"
+   ],
+   "technologies": [
+    "c++",
+    "qt",
+    "qml",
+    "data structures"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 175,
+   "projects2026": 11,
+   "githubOrg": "KDE",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kde-community",
+   "ideasUrl": "https://community.kde.org/GSoC/2026/Ideas",
+   "guideUrl": "https://community.kde.org/GSoC",
+   "website": "https://kde.org/"
+  },
+  {
+   "name": "Zulip",
+   "slug": "zulip",
+   "description": "Organized chat for distributed teams",
+   "category": "End user applications",
+   "topics": [
+    "great developer tooling",
+    "visual design",
+    "teaching quality codebase",
+    "team chat",
+    "integrations"
+   ],
+   "technologies": [
+    "python",
+    "django",
+    "flutter",
+    "css",
+    "typescript"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 144,
+   "projects2026": 11,
+   "githubOrg": "zulip",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/zulip",
+   "ideasUrl": "https://zulip.readthedocs.io/en/latest/outreach/gsoc.html",
+   "guideUrl": "https://zulip.readthedocs.io/en/latest/outreach/apply.html",
+   "website": "https://zulip.com/"
+  },
+  {
+   "name": "LLVM Compiler Infrastructure",
+   "slug": "llvm-compiler-infrastructure",
+   "description": "LLVM Compiler Infrastructure",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "development tools",
+    "libraries"
+   ],
+   "technologies": [
+    "llvm",
+    "c++",
+    "clang",
+    "mlir"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 131,
+   "projects2026": 11,
+   "githubOrg": "llvm",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/llvm-compiler-infrastructure",
+   "ideasUrl": "https://llvm.org/OpenProjects.html",
+   "guideUrl": "https://discourse.llvm.org/t/gsoc-2026-projects-proposals-and-other-information/89967",
+   "website": "http://www.llvm.org"
+  },
+  {
+   "name": "rocket.chat",
+   "slug": "rocket.chat",
+   "description": "Open source communications platform for the AI age",
+   "category": "Social and communication",
+   "topics": [
+    "communications",
+    "messaging",
+    "group chat",
+    "Team Collaboration",
+    "Chat platform"
+   ],
+   "technologies": [
+    "javascript",
+    "typescript",
+    "node",
+    "LLM",
+    "generative ai"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 113,
+   "projects2026": 10,
+   "githubOrg": "RocketChat",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/rocketchat",
+   "ideasUrl": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#-project-ideas",
+   "guideUrl": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#how-to-apply",
+   "website": "https://github.com/RocketChat"
+  },
+  {
+   "name": "Sugar Labs",
+   "slug": "sugar-labs",
+   "description": "Learning software for children",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "programming languages",
+    "games",
+    "desktop",
+    "generative AI"
+   ],
+   "technologies": [
+    "python",
+    "gtk",
+    "typescript",
+    "javascipt",
+    "LLM"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 99,
+   "projects2026": 10,
+   "githubOrg": "sugarlabs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/sugar-labs",
+   "ideasUrl": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2026.md",
+   "guideUrl": "https://github.com/sugarlabs/GSoC",
+   "website": "https://sugarlabs.org"
+  },
+  {
+   "name": "The FreeBSD Project",
+   "slug": "the-freebsd-project",
+   "description": "An OS for servers to embedded devices",
+   "category": "Operating systems",
+   "topics": [
+    "virtualization",
+    "operating system",
+    "Embedded System"
+   ],
+   "technologies": [
+    "c",
+    "llvm",
+    "assembly",
+    "make",
+    "POSIX shell"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 86,
+   "projects2026": 10,
+   "githubOrg": "freebsd",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-freebsd-project",
+   "ideasUrl": "https://wiki.freebsd.org/SummerOfCodeIdeas",
+   "guideUrl": "https://www.freebsd.org/projects/summerofcode/",
+   "website": "https://www.freebsd.org/"
+  },
+  {
+   "name": "Liquid Galaxy project",
+   "slug": "liquid-galaxy-project",
+   "description": "We code immersive and interactive apps with GEarth",
+   "category": "Data",
+   "topics": [
+    "visualization",
+    "artificial intelligence",
+    "networking",
+    "maps",
+    "ux"
+   ],
+   "technologies": [
+    "linux",
+    "android",
+    "nodejs",
+    "flutter",
+    "Google Earth"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 84,
+   "projects2026": 10,
+   "githubOrg": "LiquidGalaxy",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/liquid-galaxy-project",
+   "ideasUrl": "https://www.liquidgalaxy.eu/2026/01/gsoc-2026-project-ideas.html",
+   "guideUrl": "https://www.liquidgalaxy.eu/2025/11/GSoC2026.html",
+   "website": "https://www.liquidgalaxy.eu"
+  },
+  {
+   "name": "The Honeynet Project",
+   "slug": "the-honeynet-project",
+   "description": "Honeypots and Threat Intelligence R&D",
+   "category": "Security",
+   "topics": [
+    "honeypots",
+    "malware analysis",
+    "Threat Intelligence"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "django",
+    "go",
+    "docker"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 109,
+   "projects2026": 8,
+   "githubOrg": "honeynet",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-honeynet-project",
+   "ideasUrl": "https://www.honeynet.org/gsoc/gsoc-2026/google-summer-of-code-2026-project-ideas/",
+   "guideUrl": "https://www.honeynet.org/gsoc/",
+   "website": "https://honeynet.org"
+  },
+  {
+   "name": "Wikimedia Foundation",
+   "slug": "wikimedia-foundation",
+   "description": "Bringing free educational content to the world",
+   "category": "Web",
+   "topics": [
+    "semantic web",
+    "wikipedia",
+    "wikimedia",
+    "mediawiki",
+    "i18n"
+   ],
+   "technologies": [
+    "javascript",
+    "html",
+    "php",
+    "css",
+    "Phyton"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 93,
+   "projects2026": 8,
+   "githubOrg": "wikimedia",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/wikimedia-foundation-nd",
+   "ideasUrl": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/2026#Projects",
+   "guideUrl": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/Participants#Application_process_steps",
+   "website": "http://wikimediafoundation.org/"
+  },
+  {
+   "name": "Blender Foundation",
+   "slug": "blender-foundation",
+   "description": "The Freedom to Create",
+   "category": "End user applications",
+   "topics": [
+    "games",
+    "graphics",
+    "3d",
+    "rendering",
+    "animation"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "opengl",
+    "c++",
+    "vulkan"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 72,
+   "projects2026": 8,
+   "githubOrg": "blender",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/blender-foundation",
+   "ideasUrl": "https://developer.blender.org/docs/programs/gsoc/ideas/",
+   "guideUrl": "https://developer.blender.org/docs/programs/gsoc/",
+   "website": "https://www.blender.org"
+  },
+  {
+   "name": "JBoss Community",
+   "slug": "jboss-community",
+   "description": "Community of projects around JBoss Middleware",
+   "category": "Web",
+   "topics": [
+    "artificial intelligence",
+    "iot",
+    "cloud",
+    "microservices",
+    "kubernetes"
+   ],
+   "technologies": [
+    "java",
+    "react",
+    "golang",
+    "cloud"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2026"
+   ],
+   "totalProjects": 60,
+   "projects2026": 8,
+   "githubOrg": "jboss",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/jboss-community",
+   "ideasUrl": "https://redhat.atlassian.net/wiki/spaces/GSOC/pages/183304705/Google+Summer+of+Code+2026+Ideas",
+   "guideUrl": "https://spaces.redhat.com/display/GSOC/Google+Summer+of+Code+-+contributor+guide",
+   "website": "http://www.jboss.org/"
+  },
+  {
+   "name": "RTEMS Project",
+   "slug": "rtems-project",
+   "description": "A real-time operating system for Earth & Space",
+   "category": "Operating systems",
+   "topics": [
+    "kernel",
+    "embedded",
+    "real-time",
+    "multicore",
+    "rtos"
+   ],
+   "technologies": [
+    "python",
+    "c/c++",
+    "assembly",
+    "posix"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 54,
+   "projects2026": 8,
+   "githubOrg": "rtems",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/rtems-project",
+   "ideasUrl": "https://projects.rtems.org/gsoc/",
+   "guideUrl": "https://projects.rtems.org/gsoc/",
+   "website": "https://www.rtems.org/"
+  },
+  {
+   "name": "MariaDB",
+   "slug": "mariadb",
+   "description": "The fastest growing Open Source Database",
+   "category": "Data",
+   "topics": [
+    "Database Engines",
+    "SQL Features"
+   ],
+   "technologies": [
+    "python",
+    "c/c++",
+    "perl",
+    "databases"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 46,
+   "projects2026": 8,
+   "githubOrg": "MariaDB",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mariadb",
+   "ideasUrl": "https://mariadb.com/docs/general-resources/community/contributing-participating/google-summers-of-code/google-summer-of-code-2026",
+   "guideUrl": "",
+   "website": "https://mariadb.org"
+  },
+  {
+   "name": "Kubeflow",
+   "slug": "kubeflow",
+   "description": "The Machine Learning Toolkit for Kubernetes (AI)",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "machine learning",
+    "kubernetes",
+    "AI/ML",
+    "generative AI"
+   ],
+   "technologies": [
+    "python",
+    "go",
+    "kubernetes",
+    "typescript",
+    "YAML"
+   ],
+   "years": [
+    "2020",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 29,
+   "projects2026": 8,
+   "githubOrg": "kubeflow",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kubeflow",
+   "ideasUrl": "https://www.kubeflow.org/events/upcoming-events/gsoc-2026/",
+   "guideUrl": "",
+   "website": "https://kubeflow.org"
+  },
+  {
+   "name": "Alaska",
+   "slug": "alaska",
+   "description": "Many Traditions, One Alaska",
+   "category": "Science and medicine",
+   "topics": [
+    "deep learning",
+    "neuroscience",
+    "radiology",
+    "heathcare",
+    "Polar Science"
+   ],
+   "technologies": [
+    "python",
+    "mysql",
+    "java",
+    "matlab",
+    "dicom"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 20,
+   "projects2026": 8,
+   "githubOrg": "uaanchorage",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/alaska",
+   "ideasUrl": "https://github.com/uaanchorage/GSoC",
+   "guideUrl": "https://github.com/uaanchorage/GSoC/blob/main/CONTRIBUTOR-GUIDE.md",
+   "website": "https://www.uaa.alaska.edu/research"
+  },
+  {
+   "name": "National Resource for Network Biology (NRNB)",
+   "slug": "national-resource-for-network-biology-(nrnb)",
+   "description": "Developing open source tools for network biology",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "web application",
+    "data science",
+    "scientific computing",
+    "network biology"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "LLM"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 126,
+   "projects2026": 7,
+   "githubOrg": "nrnb",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/national-resource-for-network-biology-nrnb",
+   "ideasUrl": "https://github.com/nrnb/GoogleSummerOfCode/issues",
+   "guideUrl": "https://docs.google.com/document/d/1UdlsHvWoP3lU7QAPzlqs1ctQKeaWrXwdcOEuSIkdmio/edit?usp=sharing",
+   "website": "https://nrnb.org"
+  },
+  {
+   "name": "OpenMRS",
+   "slug": "openmrs",
+   "description": "Write Code, Save Lives.",
+   "category": "Science and medicine",
+   "topics": [
+    "platform",
+    "frontend",
+    "Electronic Medical Record System",
+    "QA automation"
+   ],
+   "technologies": [
+    "mysql",
+    "javascript",
+    "java",
+    "reactjs",
+    "fhir"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 101,
+   "projects2026": 7,
+   "githubOrg": "openmrs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openmrs",
+   "ideasUrl": "https://openmrs.atlassian.net/wiki/spaces/RES/pages/752844801/Summer+of+Code+2026",
+   "guideUrl": "https://wiki.openmrs.org/display/RES/GSoC+-+Proposal+Guidelines",
+   "website": "https://openmrs.org/"
+  },
+  {
+   "name": "Oppia Foundation",
+   "slug": "oppia-foundation",
+   "description": "Free platform for interactive, tutor-like lessons",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "web",
+    "ai",
+    "nonprofit",
+    "social impact"
+   ],
+   "technologies": [
+    "python",
+    "google app engine",
+    "angular",
+    "typescript",
+    "Apache Beam"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 84,
+   "projects2026": 7,
+   "githubOrg": "oppia",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/oppia-foundation",
+   "ideasUrl": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026",
+   "guideUrl": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026#getting-started",
+   "website": "https://www.oppia.org"
+  },
+  {
+   "name": "BRL-CAD",
+   "slug": "brl-cad",
+   "description": "3D CAD & other computer-aided tech (CAx)",
+   "category": "Media",
+   "topics": [
+    "geometry",
+    "2d/3d graphics",
+    "ray tracing",
+    "high-performance computing",
+    "deep neural net rendering"
+   ],
+   "technologies": [
+    "python",
+    "c/c++",
+    "opengl",
+    "opencl",
+    "scripting"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 80,
+   "projects2026": 7,
+   "githubOrg": "opencax",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/brl-cad",
+   "ideasUrl": "https://github.com/opencax/GSoC/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+2026%22",
+   "guideUrl": "https://opencax.github.io/gsoc_checklist.html",
+   "website": "https://opencax.github.io/"
+  },
+  {
+   "name": "Open Technologies Alliance - GFOSS",
+   "slug": "open-technologies-alliance-gfoss",
+   "description": "Promote Open Standards and Open Source",
+   "category": "Science and medicine",
+   "topics": [
+    "web",
+    "robotics",
+    "open hardware",
+    "c++",
+    "Artificial Inteligence"
+   ],
+   "technologies": [
+    "javascript",
+    "c/c++",
+    "nodejs",
+    "python 3",
+    "Machine Learning (ML)"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 76,
+   "projects2026": 7,
+   "githubOrg": "eellak",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-technologies-alliance-gfoss",
+   "ideasUrl": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "guideUrl": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "website": "http://www.gfoss.eu"
+  },
+  {
+   "name": "MetaBrainz Foundation Inc",
+   "slug": "metabrainz-foundation-inc",
+   "description": "Open music / book metadata, music recommendations",
+   "category": "Data",
+   "topics": [
+    "machine learning",
+    "open data",
+    "music",
+    "books",
+    "music social network"
+   ],
+   "technologies": [
+    "python",
+    "machine learning",
+    "perl",
+    "postgres",
+    "spark"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 67,
+   "projects2026": 7,
+   "githubOrg": "metabrainz",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/metabrainz-foundation-inc",
+   "ideasUrl": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "guideUrl": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "website": "https://metabrainz.org"
+  },
+  {
+   "name": "CGAL Project",
+   "slug": "cgal-project",
+   "description": "C++ library of computational geometry",
+   "category": "Science and medicine",
+   "topics": [
+    "geometry",
+    "mesh processing",
+    "computation geometry",
+    "geometry processing"
+   ],
+   "technologies": [
+    "c++",
+    "qt"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 65,
+   "projects2026": 7,
+   "githubOrg": "CGAL",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/cgal-project",
+   "ideasUrl": "https://github.com/CGAL/cgal/wiki/Project-Ideas",
+   "guideUrl": "https://github.com/CGAL/cgal/wiki/Project-Ideas#information-candidates-should-supply",
+   "website": "https://www.cgal.org"
+  },
+  {
+   "name": "openSUSE Project",
+   "slug": "opensuse-project",
+   "description": "Makers' choice for sysadmins, developers & users",
+   "category": "Operating systems",
+   "topics": [
+    "AIML",
+    "operating system developer tools",
+    "containers kubernetes",
+    "Security Cryptography",
+    "systems management"
+   ],
+   "technologies": [
+    "python",
+    "c/c++",
+    "go",
+    "ruby",
+    "reactjs javascript"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 59,
+   "projects2026": 7,
+   "githubOrg": "openSUSE",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/opensuse-project",
+   "ideasUrl": "https://github.com/openSUSE/mentoring/issues",
+   "guideUrl": "https://github.com/openSUSE/mentoring/wiki/Contributor-Guidance-for-Google-Summer-of-Code",
+   "website": "https://get.opensuse.org/"
+  },
+  {
+   "name": "Open Robotics",
+   "slug": "open-robotics",
+   "description": "Open source robotics and a whole lot more!",
+   "category": "End user applications",
+   "topics": [
+    "robotics",
+    "simulation",
+    "Hardware Control",
+    "fleet management",
+    "buildfarms"
+   ],
+   "technologies": [
+    "python",
+    "ros",
+    "gazebo",
+    "c++",
+    "Bevy"
+   ],
+   "years": [
+    "2016",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 53,
+   "projects2026": 7,
+   "githubOrg": "osrf",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-robotics",
+   "ideasUrl": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026",
+   "guideUrl": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026#application-template-for-students",
+   "website": "https://www.openrobotics.org/"
+  },
+  {
+   "name": "FOSSology",
+   "slug": "fossology",
+   "description": "Open Source License Compliance by OSS",
+   "category": "Web",
+   "topics": [
+    "automation",
+    "spdx",
+    "license compliance",
+    "nlp",
+    "compliance automation"
+   ],
+   "technologies": [
+    "python",
+    "postgresql",
+    "c/c++",
+    "go",
+    "php"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 49,
+   "projects2026": 7,
+   "githubOrg": "fossology",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/fossology",
+   "ideasUrl": "https://github.com/fossology/fossology/discussions/3267",
+   "guideUrl": "",
+   "website": "https://fossology.org"
+  },
+  {
+   "name": "IOOS",
+   "slug": "ioos",
+   "description": "Our eyes on the ocean, coasts, and Great Lakes",
+   "category": "Science and medicine",
+   "topics": [
+    "open data",
+    "open science",
+    "data management",
+    "Oceanography",
+    "Marine Biodiversity"
+   ],
+   "technologies": [
+    "python",
+    "java",
+    "r",
+    "Zarr",
+    "NetCDF"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 28,
+   "projects2026": 7,
+   "githubOrg": "ioos",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ioos",
+   "ideasUrl": "https://github.com/ioos/gsoc/blob/main/2026/ideas-list.md",
+   "guideUrl": "https://github.com/ioos/gsoc/blob/main/contributor-guidance.md",
+   "website": "https://ioos.noaa.gov/"
+  },
+  {
+   "name": "Genome Assembly and Annotation",
+   "slug": "genome-assembly-and-annotation",
+   "description": "Unleashing the potential of big data in biology",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "genomics",
+    "big data",
+    "cloud",
+    "hpc"
+   ],
+   "technologies": [
+    "python",
+    "mysql",
+    "docker",
+    "pytorch",
+    "nextflow"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2026"
+   ],
+   "totalProjects": 21,
+   "projects2026": 7,
+   "githubOrg": "galaxyproject",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/genome-assembly-and-annotation",
+   "ideasUrl": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/",
+   "guideUrl": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/#contributor-guide",
+   "website": "https://www.ebi.ac.uk/"
+  },
+  {
+   "name": "Open Science Labs",
+   "slug": "open-science-labs",
+   "description": "The community open to science and technology.",
+   "category": "Science and medicine",
+   "topics": [
+    "web",
+    "ai",
+    "devops",
+    "devtools",
+    "open-science"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "llvm",
+    "c++",
+    "docker"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 11,
+   "projects2026": 7,
+   "githubOrg": "OpenScienceLabs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-science-labs",
+   "ideasUrl": "https://opensciencelabs.org/opportunities/gsoc/project-ideas",
+   "guideUrl": "https://opensciencelabs.org/opportunities/gsoc/guides/contributor/",
+   "website": "https://opensciencelabs.org"
+  },
+  {
+   "name": "GNOME Foundation",
+   "slug": "gnome-foundation",
+   "description": "A diverse and sustainable free software desktop.",
+   "category": "Operating systems",
+   "topics": [
+    "operating systems",
+    "desktop",
+    "graphics",
+    "open source",
+    "apps"
+   ],
+   "technologies": [
+    "c",
+    "linux",
+    "rust",
+    "gtk",
+    "Flatpak"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 121,
+   "projects2026": 6,
+   "githubOrg": "GNOME",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnome-foundation",
+   "ideasUrl": "https://gsoc.gnome.org/2026/",
+   "guideUrl": "https://gsoc.gnome.org",
+   "website": "https://gnome.org"
+  },
+  {
+   "name": "OSGeo (Open Source Geospatial Foundation)",
+   "slug": "osgeo-(open-source-geospatial-foundation)",
+   "description": "The Open Source Geospatial Foundation",
+   "category": "End user applications",
+   "topics": [
+    "open science",
+    "gis",
+    "citizen science",
+    "geolocation",
+    "mapping"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "javascript",
+    "java",
+    "c++"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 107,
+   "projects2026": 6,
+   "githubOrg": "OSGeo",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/osgeo-open-source-geospatial-foundation",
+   "ideasUrl": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2026_Ideas",
+   "guideUrl": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students",
+   "website": "https://www.osgeo.org/"
+  },
+  {
+   "name": "Processing Foundation",
+   "slug": "processing-foundation",
+   "description": "To empower all people to learn to program",
+   "category": "Programming languages",
+   "topics": [
+    "education",
+    "web",
+    "graphics",
+    "creative coding",
+    "design"
+   ],
+   "technologies": [
+    "javascript",
+    "java",
+    "typescript",
+    "webgl",
+    "GitHub Actions"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 93,
+   "projects2026": 6,
+   "githubOrg": "processing",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/processing-foundation",
+   "ideasUrl": "https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2026)#project-ideas-list",
+   "guideUrl": "https://github.com/processing/Processing-Foundation-GSoC",
+   "website": "http://processingfoundation.org"
+  },
+  {
+   "name": "CCExtractor Development",
+   "slug": "ccextractor-development",
+   "description": "TV, Rust, Flutter, Linux, VR and C. In any order.",
+   "category": "End user applications",
+   "topics": [
+    "vr",
+    "linux",
+    "video",
+    "subtitles",
+    "mobile"
+   ],
+   "technologies": [
+    "c",
+    "linux",
+    "rust",
+    "flutter"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 86,
+   "projects2026": 6,
+   "githubOrg": "CCExtractor",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ccextractor-development",
+   "ideasUrl": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2026/",
+   "guideUrl": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2025/#your-proposal",
+   "website": "https://www.ccextractor.org"
+  },
+  {
+   "name": "Eclipse Foundation",
+   "slug": "eclipse-foundation",
+   "description": "The Global Open Source Foundation",
+   "category": "Programming languages",
+   "topics": [
+    "robotics",
+    "automotive",
+    "tools",
+    "cloud native java",
+    "iot & edge"
+   ],
+   "technologies": [
+    "java",
+    "rtos",
+    "eclipsejavaide",
+    "jakartaee",
+    "softwaredefinedvehicles"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 72,
+   "projects2026": 6,
+   "githubOrg": "eclipse",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/eclipse-foundation",
+   "ideasUrl": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/issues/?sort=created_date&state=opened&label_name%5B%5D=GSoC%202026&first_page_size=100",
+   "guideUrl": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/blob/main/README.md",
+   "website": "https://www.eclipse.org/"
+  },
+  {
+   "name": "PostgreSQL",
+   "slug": "postgresql",
+   "description": "The Most Advanced Open Source Relational Database",
+   "category": "Data",
+   "topics": [
+    "web",
+    "database",
+    "ui",
+    "sql",
+    "Benchmark"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "postgresql",
+    "javascript",
+    "go"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 57,
+   "projects2026": 6,
+   "githubOrg": "postgres",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/postgresql",
+   "ideasUrl": "https://wiki.postgresql.org/wiki/GSoC_2026",
+   "guideUrl": "https://wiki.postgresql.org/wiki/GSoC",
+   "website": "https://postgresql.org"
+  },
+  {
+   "name": "CircuitVerse.org",
+   "slug": "circuitverse.org",
+   "description": "Build and learn logic circuits in the cloud!",
+   "category": "Science and medicine",
+   "topics": [
+    "education",
+    "web",
+    "simulation",
+    "pedagogy",
+    "digital logic design"
+   ],
+   "technologies": [
+    "javascript",
+    "ruby",
+    "rails",
+    "canvas",
+    "vue"
+   ],
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 38,
+   "projects2026": 6,
+   "githubOrg": "CircuitVerse",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/circuitverseorg",
+   "ideasUrl": "https://github.com/CircuitVerse/CircuitVerse/wiki/GSoC'26-Project-List",
+   "guideUrl": "https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit",
+   "website": "http://circuitverse.org/"
+  },
+  {
+   "name": "checkstyle",
+   "slug": "checkstyle",
+   "description": "Helps to adheres of Java coding standard",
+   "category": "Programming languages",
+   "topics": [
+    "static code analysis‎",
+    "code review tool",
+    "coding standards",
+    "coding conventions",
+    "artificial-intelligence"
+   ],
+   "technologies": [
+    "java",
+    "antlr",
+    "artificial-intelligence"
+   ],
+   "years": [
+    "2017",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 27,
+   "projects2026": 6,
+   "githubOrg": "checkstyle",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/checkstyle",
+   "ideasUrl": "https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2026-Project-Ideas",
+   "guideUrl": "https://github.com/checkstyle/checkstyle/blob/master/.github/GSOC.md",
+   "website": "https://checkstyle.org"
+  },
+  {
+   "name": "MetaCall",
+   "slug": "metacall",
+   "description": "Simplifying the embedding of programming languages",
+   "category": "Programming languages",
+   "topics": [
+    "cloud",
+    "polyglot",
+    "faas",
+    "languages",
+    "ffi"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "rust",
+    "nodejs",
+    "docker"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 25,
+   "projects2026": 6,
+   "githubOrg": "metacall",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/metacall",
+   "ideasUrl": "https://github.com/metacall/gsoc-2026",
+   "guideUrl": "https://github.com/metacall/gsoc-2026",
+   "website": "https://metacall.io"
+  },
+  {
+   "name": "CNCF",
+   "slug": "cncf",
+   "description": "Building sustainable ecosystems for cloud native",
+   "category": "Data",
+   "topics": [
+    "cloud",
+    "cloud native",
+    "observability"
+   ],
+   "technologies": [
+    "prometheus",
+    "kubernetes",
+    "OpenTelemetry",
+    "envoy"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 118,
+   "projects2026": 5,
+   "githubOrg": "cncf",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/cncf",
+   "ideasUrl": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2026.md",
+   "guideUrl": "https://github.com/cncf/mentoring",
+   "website": "https://cncf.io"
+  },
+  {
+   "name": "Debian",
+   "slug": "debian",
+   "description": "The Universal Operating System",
+   "category": "Operating systems",
+   "topics": [
+    "ai",
+    "CI/CD",
+    "autopkgtest",
+    "raspberrypi_builds",
+    "mobian"
+   ],
+   "technologies": [
+    "python",
+    "java",
+    "perl",
+    "c++",
+    "rust"
+   ],
+   "years": [
+    "2016",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 82,
+   "projects2026": 5,
+   "githubOrg": "Debian",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/debian",
+   "ideasUrl": "https://wiki.debian.org/SummerOfCode2026/Projects",
+   "guideUrl": "https://wiki.debian.org/SummerOfCode2026",
+   "website": "https://debian.org"
+  },
+  {
+   "name": "SymPy",
+   "slug": "sympy",
+   "description": "SymPy is a Python library for symbolic mathematics",
+   "category": "Science and medicine",
+   "topics": [
+    "mathematics",
+    "physics",
+    "symbolic mathematics"
+   ],
+   "technologies": [
+    "python",
+    "numpy",
+    "jupyter"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 68,
+   "projects2026": 5,
+   "githubOrg": "sympy",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/sympy",
+   "ideasUrl": "https://github.com/sympy/sympy/wiki/GSoC-Ideas",
+   "guideUrl": "https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions",
+   "website": "https://www.sympy.org/"
+  },
+  {
+   "name": "DBpedia",
+   "slug": "dbpedia",
+   "description": "Global and Unified Access to Knowledge Graphs.",
+   "category": "Data",
+   "topics": [
+    "machine learning",
+    "semantic web",
+    "linked data",
+    "knowledge graph",
+    "largelanguagemodel"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "java",
+    "scala",
+    "rdf"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 66,
+   "projects2026": 5,
+   "githubOrg": "dbpedia",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/dbpedia",
+   "ideasUrl": "https://forum.dbpedia.org/tag/gsoc2026-ideas",
+   "guideUrl": "https://docs.google.com/document/d/e/2PACX-1vQA3I-8JnxH78UOyVhVy1cpDCxwWvqs8BCN9YsR8UqOBiA-OigrSFd9SvTd2AuWdko1TSPtjip6NM65/pub",
+   "website": "https://www.dbpedia.org/"
+  },
+  {
+   "name": "Free and Open Source Silicon Foundation",
+   "slug": "free-and-open-source-silicon-foundation",
+   "description": "Working together for Free and Open Source Silicon",
+   "category": "Other",
+   "topics": [
+    "hardware",
+    "debug",
+    "simulation",
+    "electronic design tools"
+   ],
+   "technologies": [
+    "verilog",
+    "vhdl",
+    "risc-v",
+    "compiler"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 64,
+   "projects2026": 5,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/free-and-open-source-silicon-foundation",
+   "ideasUrl": "https://fossi-foundation.org/gsoc/gsoc26-ideas",
+   "guideUrl": "https://www.fossi-foundation.org/gsoc",
+   "website": "https://www.fossi-foundation.org"
+  },
+  {
+   "name": "JdeRobot",
+   "slug": "jderobot",
+   "description": "Toolkit for developing Robotics applications",
+   "category": "Other",
+   "topics": [
+    "education",
+    "artificial intelligence",
+    "robotics",
+    "computer vision",
+    "developer tools"
+   ],
+   "technologies": [
+    "python",
+    "ros",
+    "gazebo",
+    "opencv",
+    "tensorflow"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 53,
+   "projects2026": 5,
+   "githubOrg": "JdeRobot",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/jderobot",
+   "ideasUrl": "https://jderobot.github.io/activities/gsoc/2026#ideas-list",
+   "guideUrl": "https://jderobot.github.io/activities/gsoc/2026#application-instructions-for-gsoc-2026",
+   "website": "http://jderobot.github.io"
+  },
+  {
+   "name": "Drupal Association",
+   "slug": "drupal-association",
+   "description": "Build Bold Digital Experiences on Best Open Source",
+   "category": "Web",
+   "topics": [
+    "web",
+    "cloud",
+    "DXP",
+    "Massive community",
+    "Inclusive"
+   ],
+   "technologies": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "symfony"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 44,
+   "projects2026": 5,
+   "githubOrg": "drupal",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/drupal-association",
+   "ideasUrl": "https://www.drupal.org/project/issues/gsoc?text=2026&status=All&priorities=All&categories=All&version=All&component=All",
+   "guideUrl": "https://www.drupal.org/community/contributor-guide/reference-information/google-summer-of-code/for-gsoc-students-where-to",
+   "website": "https://drupal.org"
+  },
+  {
+   "name": "cBioPortal for Cancer Genomics",
+   "slug": "cbioportal-for-cancer-genomics",
+   "description": "Aid discovery in complex cancer genomics data",
+   "category": "Science and medicine",
+   "topics": [
+    "genomics",
+    "cancer",
+    "bioinformatics",
+    "big data",
+    "precision medicine"
+   ],
+   "technologies": [
+    "mysql",
+    "javascript",
+    "java",
+    "react",
+    "typescript"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2019",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 42,
+   "projects2026": 5,
+   "githubOrg": "cBioPortal",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/cbioportal-for-cancer-genomics",
+   "ideasUrl": "https://github.com/cBioPortal/GSoC/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC-2026",
+   "guideUrl": "https://github.com/cBioPortal/GSoC",
+   "website": "https://www.cbioportal.org/"
+  },
+  {
+   "name": "GNU Compiler Collection (GCC)",
+   "slug": "gnu-compiler-collection-(gcc)",
+   "description": "GNU compilers",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "developer tools",
+    "toolchain",
+    "openmp",
+    "link time optimization"
+   ],
+   "technologies": [
+    "c/c++",
+    "gnu make",
+    "gnu autotools"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 39,
+   "projects2026": 5,
+   "githubOrg": "gcc-mirror",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-compiler-collection-gcc",
+   "ideasUrl": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "guideUrl": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "website": "https://gcc.gnu.org/"
+  },
+  {
+   "name": "Jenkins",
+   "slug": "jenkins",
+   "description": "Jenkins, build great things at any scale",
+   "category": "Programming languages",
+   "topics": [
+    "developer tools",
+    "automation",
+    "continuous integration",
+    "continuous delivery",
+    "devops"
+   ],
+   "technologies": [
+    "javascript",
+    "java",
+    "go",
+    "docker",
+    "kubernetes"
+   ],
+   "years": [
+    "2016",
+    "2018",
+    "2019",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 38,
+   "projects2026": 5,
+   "githubOrg": "jenkinsci",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/jenkins-wp",
+   "ideasUrl": "https://www.jenkins.io/projects/gsoc/2026/project-ideas/",
+   "guideUrl": "https://www.jenkins.io/projects/gsoc/contributors",
+   "website": "https://jenkins.io"
+  },
+  {
+   "name": "The ns-3 Network Simulator Project",
+   "slug": "the-ns-3-network-simulator-project",
+   "description": "ns-3 is a simulation tool for computer networks.",
+   "category": "Science and medicine",
+   "topics": [
+    "computer networking",
+    "network simulation"
+   ],
+   "technologies": [
+    "python",
+    "django",
+    "c++"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 38,
+   "projects2026": 5,
+   "githubOrg": "nsnam",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-ns-3-network-simulator-project",
+   "ideasUrl": "https://www.nsnam.org/wiki/GSOC2026Projects",
+   "guideUrl": "https://www.nsnam.org/wiki/GSOC2026ContributorGuide",
+   "website": "https://www.nsnam.org"
+  },
+  {
+   "name": "Pharo Consortium",
+   "slug": "pharo-consortium",
+   "description": "Modern and immersive programming language",
+   "category": "Programming languages",
+   "topics": [
+    "machine learning",
+    "programming languages",
+    "virtual machines",
+    "Modelling",
+    "Live music"
+   ],
+   "technologies": [
+    "git",
+    "smalltalk",
+    "pharo",
+    "spec",
+    "SUnit"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2021",
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 36,
+   "projects2026": 5,
+   "githubOrg": "pharo-project",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/pharo-consortium",
+   "ideasUrl": "https://gsoc.pharo.org/ideas",
+   "guideUrl": "https://gsoc.pharo.org/",
+   "website": "https://pharo.org/"
+  },
+  {
+   "name": "OpenWISP",
+   "slug": "openwisp",
+   "description": "The Hackable Network Management System",
+   "category": "End user applications",
+   "topics": [
+    "networking",
+    "network management system",
+    "wifi",
+    "vpn",
+    "sdn"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "django",
+    "lua",
+    "openwrt"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 31,
+   "projects2026": 5,
+   "githubOrg": "openwisp",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openwisp",
+   "ideasUrl": "https://openwisp.io/docs/dev/developer/gsoc-ideas-2026.html",
+   "guideUrl": "https://openwisp.io/docs/developer/contributing.html",
+   "website": "https://openwisp.org"
+  },
+  {
+   "name": "Dart",
+   "slug": "dart",
+   "description": "Dart is a client language for apps on any platform",
+   "category": "Programming languages",
+   "topics": [
+    "programming languages",
+    "mobile apps"
+   ],
+   "technologies": [
+    "flutter",
+    "dart"
+   ],
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 27,
+   "projects2026": 5,
+   "githubOrg": "dart-lang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/dart",
+   "ideasUrl": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2026-Project-Ideas.md",
+   "guideUrl": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2025-Project-Ideas.md",
+   "website": "https://dart.dev"
+  },
+  {
+   "name": "Jitsi",
+   "slug": "jitsi",
+   "description": "State-of-the-art video conferencing",
+   "category": "Media",
+   "topics": [
+    "video",
+    "multimedia",
+    "video conferencing",
+    "WebRTC"
+   ],
+   "technologies": [
+    "javascript",
+    "java",
+    "react",
+    "kotlin",
+    "webrtc"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 26,
+   "projects2026": 5,
+   "githubOrg": "jitsi",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/jitsi",
+   "ideasUrl": "https://github.com/jitsi/gsoc-ideas/blob/master/2026/README.md",
+   "guideUrl": "https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-contributing",
+   "website": "https://jitsi.org"
+  },
+  {
+   "name": "Joplin",
+   "slug": "joplin",
+   "description": "The secure note taking application",
+   "category": "End user applications",
+   "topics": [
+    "security",
+    "search",
+    "synchronisation",
+    "note-taking",
+    "AI/ML"
+   ],
+   "technologies": [
+    "javascript",
+    "react",
+    "typescript",
+    "electron",
+    "React-Native"
+   ],
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 22,
+   "projects2026": 5,
+   "githubOrg": "joplin",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/joplin",
+   "ideasUrl": "https://github.com/joplin/gsoc/blob/master/ideas.md",
+   "guideUrl": "https://github.com/joplin/gsoc/?tab=readme-ov-file#google-summer-of-code-2025",
+   "website": "https://github.com/laurent22/joplin"
+  },
+  {
+   "name": "DeepChem",
+   "slug": "deepchem",
+   "description": "Democratize AI for drug discovery.",
+   "category": "Science and medicine",
+   "topics": [
+    "artificial intelligence",
+    "chemistry",
+    "biology",
+    "materials science",
+    "Drug Discovery"
+   ],
+   "technologies": [
+    "python",
+    "numpy",
+    "pytorch",
+    "HuggingFace"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 19,
+   "projects2026": 5,
+   "githubOrg": "deepchem",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/deepchem",
+   "ideasUrl": "https://github.com/deepchem/deepchem/discussions/4703",
+   "guideUrl": "https://forum.deepchem.io/t/gsoc-proposal-guidelines-2024/1102",
+   "website": "https://www.deepchem.io"
+  },
+  {
+   "name": "JSON Schema",
+   "slug": "json-schema",
+   "description": "We enable the reliable use of JSON data format.",
+   "category": "Data",
+   "topics": [
+    "web",
+    "apis",
+    "standards",
+    "data validation",
+    "developer tooling"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "typescript",
+    ".net",
+    "JSON Schema"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 19,
+   "projects2026": 5,
+   "githubOrg": "json-schema-org",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/json-schema",
+   "ideasUrl": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/gsoc-2026.md",
+   "guideUrl": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/CONTRIBUTOR-GUIDANCE.md",
+   "website": "https://json-schema.org/"
+  },
+  {
+   "name": "Accord Project",
+   "slug": "accord-project",
+   "description": "Open source software for smart legal contracts",
+   "category": "Programming languages",
+   "topics": [
+    "natural language processing",
+    "data modeling",
+    "legal technology",
+    "contract management",
+    "document assembly"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "json",
+    "react",
+    "artificial intelligence"
+   ],
+   "years": [
+    "2020",
+    "2021",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 18,
+   "projects2026": 5,
+   "githubOrg": "accordproject",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/accord-project",
+   "ideasUrl": "https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2026-Ideas-List",
+   "guideUrl": "https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md",
+   "website": "https://accordproject.org"
+  },
+  {
+   "name": "Invesalius",
+   "slug": "invesalius",
+   "description": "3D Medical visualization and neuronavigation tool",
+   "category": "Science and medicine",
+   "topics": [
+    "ehealth",
+    "medical imaging",
+    "3D Reconstruction",
+    "3d printing",
+    "Neuronavigation"
+   ],
+   "technologies": [
+    "python",
+    "cython",
+    "numpy",
+    "dicom",
+    "Vtk"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 18,
+   "projects2026": 5,
+   "githubOrg": "invesalius",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/invesalius",
+   "ideasUrl": "https://github.com/invesalius/gsoc/blob/main/gsoc_2026_ideas.md",
+   "guideUrl": "https://github.com/invesalius/gsoc/blob/main/gsoc_application.md",
+   "website": "https://invesalius.github.io/"
+  },
+  {
+   "name": "Open Science Initiative for Perfusion Imaging",
+   "slug": "open-science-initiative-for-perfusion-imaging",
+   "description": "Open access resources for perfusion imaging",
+   "category": "Science and medicine",
+   "topics": [
+    "artificial intelligence",
+    "data visualization",
+    "data analysis",
+    "medical imaging",
+    "reproducible science"
+   ],
+   "technologies": [
+    "python",
+    "github"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 14,
+   "projects2026": 5,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-science-initiative-for-perfusion-imaging",
+   "ideasUrl": "https://docs.google.com/document/d/e/2PACX-1vTs3n_pm3ZM7t-6rKooThwrBtCRQMCkYJcbIyl0ekhm5O4jBgC0BqdBDFKVUDhDvbFM1ShBoV3Q2pFM/pub",
+   "guideUrl": "https://docs.google.com/document/d/e/2PACX-1vSa8Nvl_Ays9ZL3nYO1UL4hSB9vG2QXfSzWcEaN4jnuWNRJ3Vj58YX0FWI02llw17JaC_jMquAmBoAk/pub",
+   "website": "https://osipi.ismrm.org/"
+  },
+  {
+   "name": "stdlib",
+   "slug": "stdlib",
+   "description": "The fundamental numerical library for JavaScript",
+   "category": "Science and medicine",
+   "topics": [
+    "mathematics",
+    "web",
+    "scientific computing",
+    "numerical computing",
+    "statistics"
+   ],
+   "technologies": [
+    "c",
+    "javascript",
+    "node.js",
+    "typescript",
+    "webassembly"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 14,
+   "projects2026": 5,
+   "githubOrg": "stdlib-js",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/stdlib",
+   "ideasUrl": "https://github.com/stdlib-js/google-summer-of-code/blob/main/ideas.md",
+   "guideUrl": "https://github.com/stdlib-js/google-summer-of-code",
+   "website": "https://stdlib.io"
+  },
+  {
+   "name": "Data for the Common Good",
+   "slug": "data-for-the-common-good",
+   "description": "Connect. Share. Discover.",
+   "category": "Web",
+   "topics": [
+    "web",
+    "health",
+    "data",
+    "infrastructure",
+    "software"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "kubernetes",
+    "reactjs",
+    "terraform"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 5,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/data-for-the-common-good",
+   "ideasUrl": "https://chicagopcdc.github.io/GSoC/ideas",
+   "guideUrl": "https://chicagopcdc.github.io/GSoC/proposal",
+   "website": "https://commons.cri.uchicago.edu"
+  },
+  {
+   "name": "The P4 Language Consortium",
+   "slug": "the-p4-language-consortium",
+   "description": "Evolve the programmable data plane ecosystem!",
+   "category": "Programming languages",
+   "topics": [
+    "networking",
+    "programming language",
+    "compiler",
+    "AI/ML Networking",
+    "networking security"
+   ],
+   "technologies": [
+    "llvm",
+    "c++",
+    "linux kernel",
+    "mlir",
+    "ebpf"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 5,
+   "githubOrg": "p4lang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-p4-language-consortium",
+   "ideasUrl": "https://github.com/p4lang/gsoc/blob/main/program/2026/ideas_list.md",
+   "guideUrl": "https://github.com/p4lang/gsoc/blob/main/program/2026/application_instructions.md",
+   "website": "https://p4.org/"
+  },
+  {
+   "name": "Meshery",
+   "slug": "meshery",
+   "description": "the extensible, collaborative, Kubernetes manager",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "collaboration",
+    "devops",
+    "Platform Engineering",
+    "cloud native infrastructure",
+    "infrastructure as design"
+   ],
+   "technologies": [
+    "javascript",
+    "golang",
+    "kubernetes",
+    "ai",
+    "visual design"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 5,
+   "githubOrg": "meshery",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/meshery",
+   "ideasUrl": "https://meshery.io/programs/gsoc/2026",
+   "guideUrl": "https://docs.meshery.io/project/contributing",
+   "website": "https://meshery.io"
+  },
+  {
+   "name": "German Center for Open Source AI",
+   "slug": "german-center-for-open-source-ai",
+   "description": "Democratically governed AI for society",
+   "category": "Data",
+   "topics": [
+    "machine learning",
+    "time-series",
+    "Causal Inference"
+   ],
+   "technologies": [
+    "python",
+    "pytorch",
+    "scikit-learn"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 5,
+   "projects2026": 5,
+   "githubOrg": "gc-os-ai",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/german-center-for-open-source-ai",
+   "ideasUrl": "https://github.com/gc-os-ai/mentoring-projects/blob/main/2026/ideas_list.md",
+   "guideUrl": "https://github.com/gc-os-ai/mentoring-projects/blob/main/README.md#contributor-guides",
+   "website": "https://gcos.ai/"
+  },
+  {
+   "name": "OpenAstronomy",
+   "slug": "openastronomy",
+   "description": "Look at the Universe with the power of Open Source",
+   "category": "Science and medicine",
+   "topics": [
+    "image processing",
+    "astronomy",
+    "data analysis",
+    "solar physics",
+    "high energy astrophysics"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "c++",
+    "julia"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 81,
+   "projects2026": 4,
+   "githubOrg": "openastronomy",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openastronomy",
+   "ideasUrl": "https://openastronomy.org/gsoc/gsoc2026/#/projects",
+   "guideUrl": "https://openastronomy.org/gsoc/contributor_guidelines.html",
+   "website": "https://openastronomy.org/"
+  },
+  {
+   "name": "GNU Project",
+   "slug": "gnu-project",
+   "description": "Development of the GNU Operating System",
+   "category": "Operating systems",
+   "topics": [
+    "compilers",
+    "operating system",
+    "toolchain",
+    "command line",
+    "OS"
+   ],
+   "technologies": [
+    "c",
+    "c++",
+    "gcc",
+    "autotools",
+    "GNU"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 63,
+   "projects2026": 4,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-project-av",
+   "ideasUrl": "https://www.gnu.org/s/soc-projects/ideas.html",
+   "guideUrl": "https://www.gnu.org/software/soc-projects/guidelines.html",
+   "website": "https://www.gnu.org"
+  },
+  {
+   "name": "Global Alliance for Genomics and Health",
+   "slug": "global-alliance-for-genomics-and-health",
+   "description": "We develop genomics tools to benefit human health",
+   "category": "Science and medicine",
+   "topics": [
+    "security",
+    "genomics",
+    "bioinformatics",
+    "genetics",
+    "standards"
+   ],
+   "technologies": [
+    "python",
+    "postgresql",
+    "java",
+    "react",
+    "rust"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 49,
+   "projects2026": 4,
+   "githubOrg": "ga4gh",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/global-alliance-for-genomics-and-health",
+   "ideasUrl": "https://docs.google.com/document/d/1SeDP5Ny7Gt42g5oY9jdN15Wx6RXtJ9dDcaPeYBvKBcE/edit?tab=t.0#heading=h.qflicizcqlm",
+   "guideUrl": "https://docs.google.com/document/d/1Sje_91qcUMkRK9d_BS_8Y-c2r7cCa8h4Csy6d0-xKlQ/edit?usp=sharing",
+   "website": "https://ga4gh.org"
+  },
+  {
+   "name": "OpenStreetMap",
+   "slug": "openstreetmap",
+   "description": "Create and distribute free geodata for the world",
+   "category": "Data",
+   "topics": [
+    "databases",
+    "web",
+    "routing",
+    "ui",
+    "geodata"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "c++",
+    "docker",
+    "glTF"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 48,
+   "projects2026": 4,
+   "githubOrg": "openstreetmap",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openstreetmap",
+   "ideasUrl": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas",
+   "guideUrl": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026",
+   "website": "https://www.openstreetmap.org/"
+  },
+  {
+   "name": "LabLua",
+   "slug": "lablua",
+   "description": "Programming Language Research with emphasis on Lua",
+   "category": "Operating systems",
+   "topics": [
+    "compilers",
+    "scripting languages",
+    "kernel scripting",
+    "statically-typed languages"
+   ],
+   "technologies": [
+    "lua",
+    "luarocks",
+    "kernel",
+    "lunatik",
+    "pallene"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 45,
+   "projects2026": 4,
+   "githubOrg": "labluapucrio",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/lablua",
+   "ideasUrl": "https://github.com/labluapucrio/gsoc",
+   "guideUrl": "https://github.com/labluapucrio/gsoc/blob/main/apply.md",
+   "website": "http://www.lua.inf.puc-rio.br"
+  },
+  {
+   "name": "QEMU",
+   "slug": "qemu",
+   "description": "Open source machine emulator and virtualizer",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "systems programming",
+    "kernel",
+    "compiler",
+    "emulator",
+    "hypervisor"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "linux",
+    "rust"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 45,
+   "projects2026": 4,
+   "githubOrg": "qemu",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/qemu",
+   "ideasUrl": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "guideUrl": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "website": "https://qemu.org/"
+  },
+  {
+   "name": "Ruby",
+   "slug": "ruby",
+   "description": "Ruby is an object-oriented programming language",
+   "category": "Programming languages",
+   "topics": [
+    "security",
+    "web",
+    "cloud",
+    "server",
+    "application"
+   ],
+   "technologies": [
+    "c",
+    "java",
+    "ruby on rails",
+    "ruby",
+    "rubygems"
+   ],
+   "years": [
+    "2016",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2026"
+   ],
+   "totalProjects": 42,
+   "projects2026": 4,
+   "githubOrg": "rubygsoc",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ruby",
+   "ideasUrl": "https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2026)",
+   "guideUrl": "https://github.com/rubygsoc/rubygsoc/wiki/Getting-Involved",
+   "website": "https://www.ruby-lang.org/"
+  },
+  {
+   "name": "Ste||ar group",
+   "slug": "steororar-group",
+   "description": "Shaping a Scalable Future",
+   "category": "Science and medicine",
+   "topics": [
+    "library",
+    "optimization",
+    "parallel algorithms",
+    "hpx",
+    "application"
+   ],
+   "technologies": [
+    "c++",
+    "hpc"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 42,
+   "projects2026": 4,
+   "githubOrg": "STEllAR-GROUP",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/stear-group",
+   "ideasUrl": "https://github.com/STEllAR-GROUP/hpx/wiki/Google-Summer-of-Code-(GSoC)-2026#2026-hpx-project-ideas",
+   "guideUrl": "https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template",
+   "website": "http://stellar-group.org/"
+  },
+  {
+   "name": "The NetBSD Foundation",
+   "slug": "the-netbsd-foundation",
+   "description": "Of course it runs NetBSD",
+   "category": "Operating systems",
+   "topics": [
+    "kernel",
+    "packaging",
+    "userland",
+    "unix",
+    "bsd"
+   ],
+   "technologies": [
+    "c",
+    "shell script",
+    "make",
+    "unix",
+    "bsd"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 42,
+   "projects2026": 4,
+   "githubOrg": "NetBSD",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-netbsd-foundation",
+   "ideasUrl": "https://wiki.NetBSD.org/projects/gsoc/",
+   "guideUrl": "https://wiki.NetBSD.org/projects/gsoc/",
+   "website": "https://www.NetBSD.org/"
+  },
+  {
+   "name": "ScummVM",
+   "slug": "scummvm",
+   "description": "Adventure and RPG preservation project",
+   "category": "End user applications",
+   "topics": [
+    "games",
+    "game engines",
+    "software preservation",
+    "software archeology"
+   ],
+   "technologies": [
+    "python",
+    "opengl",
+    "c++",
+    "assembly",
+    "sdl"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 38,
+   "projects2026": 4,
+   "githubOrg": "scummvm",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/scummvm",
+   "ideasUrl": "https://www.scummvm.org/gsoc-2026-ideas",
+   "guideUrl": "https://wiki.scummvm.org/index.php/GSoC_Application",
+   "website": "https://www.scummvm.org/"
+  },
+  {
+   "name": "LibreHealth",
+   "slug": "librehealth",
+   "description": "Healthcare for Humanity",
+   "category": "Science and medicine",
+   "topics": [
+    "web",
+    "deep learning",
+    "hfoss",
+    "radiology",
+    "mobile apps"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "android",
+    "java",
+    "dart/flutter"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2026"
+   ],
+   "totalProjects": 35,
+   "projects2026": 4,
+   "githubOrg": "LibreHealth",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/librehealth",
+   "ideasUrl": "https://forums.librehealth.io/ideas",
+   "guideUrl": "https://forums.librehealth.io/t/readme-making-a-successful-gsoc-proposal/4359",
+   "website": "https://librehealth.io"
+  },
+  {
+   "name": "Cuneiform Digital Library Initiative (CDLI)",
+   "slug": "cuneiform-digital-library-initiative-(cdli)",
+   "description": "Curating humanity’s earliest written history",
+   "category": "Science and medicine",
+   "topics": [
+    "data",
+    "linguistics",
+    "History",
+    "culture",
+    "assyriology"
+   ],
+   "technologies": [
+    "mysql",
+    "javascript",
+    "docker",
+    "php",
+    "SCSS"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2026"
+   ],
+   "totalProjects": 34,
+   "projects2026": 4,
+   "githubOrg": "cdli-gh",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/cuneiform-digital-library-initiative-cdli",
+   "ideasUrl": "https://gitlab.com/cdli/framework/-/wikis/Google-Summer-of-Code-GSoC-2026-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list",
+   "guideUrl": "https://gitlab.com/cdli/framework/-/wikis/Writing-a-GSoC-proposal-for-CDLI",
+   "website": "https://cdli.earth"
+  },
+  {
+   "name": "GeomScale",
+   "slug": "geomscale",
+   "description": "Scalable geometric and statistical software",
+   "category": "Science and medicine",
+   "topics": [
+    "mathematics",
+    "data science",
+    "computational biology",
+    "computational geometry",
+    "statistics"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "r",
+    "jupyter",
+    "github-actions"
+   ],
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 34,
+   "projects2026": 4,
+   "githubOrg": "GeomScale",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/geomscale",
+   "ideasUrl": "https://github.com/GeomScale/gsoc26/wiki/table-of-proposed-coding-projects",
+   "guideUrl": "https://github.com/GeomScale/gsoc26/wiki",
+   "website": "https://geomscale.github.io"
+  },
+  {
+   "name": "PEcAn Project",
+   "slug": "pecan-project",
+   "description": "Develop and promote tools for ecosystem modeling",
+   "category": "Science and medicine",
+   "topics": [
+    "data science",
+    "ecosystem models",
+    "scientific visualization",
+    "climate science",
+    "Ecological Forecasting,"
+   ],
+   "technologies": [
+    "r",
+    "docker",
+    "api",
+    "geospatial"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 33,
+   "projects2026": 4,
+   "githubOrg": "PecanProject",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/pecan-project",
+   "ideasUrl": "https://pecanproject.github.io/gsoc_ideas",
+   "guideUrl": "https://pecanproject.github.io/gsoc",
+   "website": "https://pecanproject.github.io/"
+  },
+  {
+   "name": "Git",
+   "slug": "git",
+   "description": "Fast,Scalable,Distributed revision control system",
+   "category": "Programming languages",
+   "topics": [
+    "version control",
+    "dvcs"
+   ],
+   "technologies": [
+    "shell script",
+    "git",
+    "c language"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 26,
+   "projects2026": 4,
+   "githubOrg": "git",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/git",
+   "ideasUrl": "https://git.github.io/SoC-2026-Ideas/",
+   "guideUrl": "https://git.github.io/General-Application-Information/",
+   "website": "https://git-scm.com/"
+  },
+  {
+   "name": "Fortran-lang",
+   "slug": "fortran-lang",
+   "description": "High-performance parallel programming language",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "programming languages",
+    "build systems",
+    "libraries",
+    "Fortran"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "fortran"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 24,
+   "projects2026": 4,
+   "githubOrg": "fortran-lang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/fortran-lang",
+   "ideasUrl": "https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Project-ideas",
+   "guideUrl": "https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Contributor-Instructions",
+   "website": "https://fortran-lang.org"
+  },
+  {
+   "name": "Django Software Foundation",
+   "slug": "django-software-foundation",
+   "description": "Web framework for perfectionists with deadlines",
+   "category": "Web",
+   "topics": [
+    "web",
+    "python"
+   ],
+   "technologies": [
+    "python",
+    "django"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 23,
+   "projects2026": 4,
+   "githubOrg": "django",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/django-software-foundation-8o",
+   "ideasUrl": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "guideUrl": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "website": "https://www.djangoproject.com"
+  },
+  {
+   "name": "CRIU",
+   "slug": "criu",
+   "description": "Chekpoint/Restore for Linux tasks and containers",
+   "category": "Operating systems",
+   "topics": [
+    "cloud",
+    "containers",
+    "Checkpoint/Restore"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "linux",
+    "go"
+   ],
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 22,
+   "projects2026": 4,
+   "githubOrg": "checkpoint-restore",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/criu",
+   "ideasUrl": "https://criu.org/Google_Summer_of_Code_Ideas",
+   "guideUrl": "https://github.com/checkpoint-restore/criu/blob/criu-dev/CONTRIBUTING.md",
+   "website": "https://criu.org"
+  },
+  {
+   "name": "Unikraft",
+   "slug": "unikraft",
+   "description": "A Fast and Secure Unikernel SDK",
+   "category": "Operating systems",
+   "topics": [
+    "virtualization",
+    "cloud",
+    "software reuse",
+    "software configurability"
+   ],
+   "technologies": [
+    "c",
+    "xen",
+    "golang",
+    "kvm",
+    "assembly language"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 18,
+   "projects2026": 4,
+   "githubOrg": "unikraft",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/unikraft",
+   "ideasUrl": "https://github.com/unikraft/gsoc/blob/staging/gsoc-2026/ideas.md",
+   "guideUrl": "https://unikraft.org/docs/contributing/",
+   "website": "https://unikraft.org/"
+  },
+  {
+   "name": "Wagtail",
+   "slug": "wagtail",
+   "description": "The powerful Python CMS for modern websites",
+   "category": "Web",
+   "topics": [
+    "web",
+    "accessibility",
+    "cms"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "django"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 15,
+   "projects2026": 4,
+   "githubOrg": "wagtail",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/wagtail",
+   "ideasUrl": "https://github.com/wagtail/gsoc/blob/main/project-ideas.md",
+   "guideUrl": "https://wagtail.org/gsoc/",
+   "website": "https://wagtail.org/"
+  },
+  {
+   "name": "GNU Image Manipulation Program",
+   "slug": "gnu-image-manipulation-program",
+   "description": "GIMP is a cross-platform image editor",
+   "category": "End user applications",
+   "topics": [
+    "graphics",
+    "design",
+    "photography",
+    "illustration"
+   ],
+   "technologies": [
+    "c",
+    "GEGL"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 14,
+   "projects2026": 4,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-image-manipulation-program",
+   "ideasUrl": "https://developer.gimp.org/core/internship/ideas/",
+   "guideUrl": "https://developer.gimp.org/core/internship/",
+   "website": "https://www.gimp.org/"
+  },
+  {
+   "name": "Open Transit Software Foundation",
+   "slug": "open-transit-software-foundation",
+   "description": "Help make public transit better",
+   "category": "End user applications",
+   "topics": [
+    "apps",
+    "Transit",
+    "travel",
+    "bus"
+   ],
+   "technologies": [
+    "android",
+    "java",
+    "golang",
+    "docker",
+    "ios"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 4,
+   "githubOrg": "OpenTransit",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-transit-software-foundation",
+   "ideasUrl": "https://opentransitsoftwarefoundation.org/2026/01/google-summer-of-code-2026-project-ideas/",
+   "guideUrl": "https://opentransitsoftwarefoundation.org/2024/02/how-to-craft-a-successful-gsoc-proposal/",
+   "website": "https://opentransitsoftwarefoundation.org"
+  },
+  {
+   "name": "OpenELIS Global",
+   "slug": "openelis-global",
+   "description": "Empowering  labs to Ensure Quality Health Care",
+   "category": "Science and medicine",
+   "topics": [
+    "Health Care",
+    "Laboratory Information System"
+   ],
+   "technologies": [
+    "postgresql",
+    "javascript",
+    "java",
+    "react",
+    "spring"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 4,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openelis-global",
+   "ideasUrl": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/931594241/GSoC+2026",
+   "guideUrl": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/245694473/GSoC+Guidelines+for+Students",
+   "website": "https://openelis-global.org/"
+  },
+  {
+   "name": "Rizin",
+   "slug": "rizin",
+   "description": "Rizin reverse engineering framework and toolset",
+   "category": "Security",
+   "topics": [
+    "reverse engineering",
+    "computer security",
+    "debugging",
+    "emulation",
+    "disassembly"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "go",
+    "c++",
+    "qt"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 4,
+   "githubOrg": "rizinorg",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/rizin",
+   "ideasUrl": "https://rizin.re/gsoc/2026/#project-ideas",
+   "guideUrl": "https://rizin.re/gsoc/2026",
+   "website": "https://rizin.re"
+  },
+  {
+   "name": "FreeCAD",
+   "slug": "freecad",
+   "description": "Cross-platform 3D parametric modeler",
+   "category": "End user applications",
+   "topics": [
+    "engineering",
+    "graphics",
+    "cad",
+    "3d",
+    "architecture"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "qt",
+    "OpenCASCADE",
+    "OpenInventor"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 12,
+   "projects2026": 4,
+   "githubOrg": "FreeCAD",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/freecad",
+   "ideasUrl": "https://wiki.freecad.org/Google_Summer_of_Code_2026",
+   "guideUrl": "https://wiki.freecad.org/GSoC_Checklist",
+   "website": "https://freecad.org"
+  },
+  {
+   "name": "FLARE",
+   "slug": "flare",
+   "description": "Industry leading malware analysis",
+   "category": "Security",
+   "topics": [
+    "emulation",
+    "disassembly",
+    "decompilation",
+    "malware-analysis",
+    "reverse-engineering"
+   ],
+   "technologies": [
+    "python",
+    "Sandbox",
+    "ida-pro"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 11,
+   "projects2026": 4,
+   "githubOrg": "mandiant",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/flare",
+   "ideasUrl": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/project-ideas.md",
+   "guideUrl": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/contributor-guidance.md",
+   "website": "https://cloud.google.com/security/flare"
+  },
+  {
+   "name": "Graphite",
+   "slug": "graphite",
+   "description": "Multimedia art/design editor and graphics engine",
+   "category": "End user applications",
+   "topics": [
+    "compilers",
+    "programming languages",
+    "graphics",
+    "computational geometry",
+    "fonts"
+   ],
+   "technologies": [
+    "rust",
+    "vulkan",
+    "webgpu"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 11,
+   "projects2026": 4,
+   "githubOrg": "GraphiteEditor",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/graphite",
+   "ideasUrl": "https://graphite.art/volunteer/guide/student-projects/",
+   "guideUrl": "https://graphite.art/volunteer/guide/student-projects/",
+   "website": "https://graphite.art"
+  },
+  {
+   "name": "NixOS Foundation",
+   "slug": "nixos-foundation",
+   "description": "Declarative builds and deployments",
+   "category": "Programming languages",
+   "topics": [
+    "programming language",
+    "operating system",
+    "configuration management",
+    "build system",
+    "Infrastructure as Code"
+   ],
+   "technologies": [
+    "git",
+    "nix"
+   ],
+   "years": [
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 4,
+   "githubOrg": "NixOS",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/nixos-foundation",
+   "ideasUrl": "https://github.com/NixOS/GSoC/blob/main/ideas/2026.md",
+   "guideUrl": "https://github.com/NixOS/GSoC/blob/main/contributor-guide.md",
+   "website": "https://nixos.org/"
+  },
+  {
+   "name": "dora-rs",
+   "slug": "dora-rs",
+   "description": "Simplify robotic apps with AI",
+   "category": "End user applications",
+   "topics": [
+    "middleware",
+    "Embodied AI",
+    "Python Robotics",
+    "Autonomous Drive",
+    "Robot Dataflow"
+   ],
+   "technologies": [
+    "python",
+    "ros",
+    "c++",
+    "rust"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 6,
+   "projects2026": 4,
+   "githubOrg": "dora-rs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/dora-rs-tb",
+   "ideasUrl": "https://github.com/dora-rs/dora/wiki/GSoC_2026",
+   "guideUrl": "https://github.com/dora-rs/dora/blob/main/CONTRIBUTING.md",
+   "website": "https://dora-rs.ai"
+  },
+  {
+   "name": "Typelevel",
+   "slug": "typelevel",
+   "description": "We do functional programming together",
+   "category": "Programming languages",
+   "topics": [
+    "web",
+    "functional programming",
+    "cloud",
+    "AI/ML",
+    "cats"
+   ],
+   "technologies": [
+    "linux",
+    "node.js",
+    "jvm",
+    "scala",
+    "wasm"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 6,
+   "projects2026": 4,
+   "githubOrg": "typelevel",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/typelevel",
+   "ideasUrl": "https://typelevel.org/gsoc/ideas.html",
+   "guideUrl": "https://typelevel.org/gsoc/",
+   "website": "https://typelevel.org"
+  },
+  {
+   "name": "United Nations Office of Information Communication Technology",
+   "slug": "united-nations-office-of-information-communication-technology",
+   "description": "Sustainable future through innovative technology.",
+   "category": "End user applications",
+   "topics": [
+    "Technology",
+    "innovation"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "css"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 4,
+   "projects2026": 4,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/united-nations-office-of-information-communication-technology",
+   "ideasUrl": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/-/blob/main/README.md",
+   "guideUrl": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/",
+   "website": "https://unite.un.org/en"
+  },
+  {
+   "name": "Haskell.org",
+   "slug": "haskell.org",
+   "description": "Purely functional programming language",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "programming languages",
+    "functional programming",
+    "programming tools"
+   ],
+   "technologies": [
+    "haskell",
+    "ghc"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 72,
+   "projects2026": 3,
+   "githubOrg": "haskell",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/haskellorg",
+   "ideasUrl": "https://summer.haskell.org/ideas.html",
+   "guideUrl": "https://summer.haskell.org/tips.html",
+   "website": "https://haskell.org/"
+  },
+  {
+   "name": "LibreOffice",
+   "slug": "libreoffice",
+   "description": "LibreOffice is a free and open source office suite",
+   "category": "End user applications",
+   "topics": [
+    "office suite",
+    "desktop application",
+    "end user application"
+   ],
+   "technologies": [
+    "python",
+    "java",
+    "c++"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 68,
+   "projects2026": 3,
+   "githubOrg": "LibreOffice",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/libreoffice",
+   "ideasUrl": "https://wiki.documentfoundation.org/Development/GSoC/Ideas",
+   "guideUrl": "https://wiki.documentfoundation.org/Development/GSoC/2026#How_to_apply",
+   "website": "https://www.libreoffice.org/"
+  },
+  {
+   "name": "SageMath",
+   "slug": "sagemath",
+   "description": "Open-source mathematics software system",
+   "category": "Science and medicine",
+   "topics": [
+    "mathematics",
+    "education",
+    "research"
+   ],
+   "technologies": [
+    "python",
+    "cython"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 57,
+   "projects2026": 3,
+   "githubOrg": "sagemath",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/sagemath",
+   "ideasUrl": "https://wiki.sagemath.org/GSoC/2026",
+   "guideUrl": "https://wiki.sagemath.org/GSoC/Contributors",
+   "website": "https://www.sagemath.org"
+  },
+  {
+   "name": "FFmpeg",
+   "slug": "ffmpeg",
+   "description": "Record, convert and stream audio & video",
+   "category": "Media",
+   "topics": [
+    "audio",
+    "video",
+    "subtitles",
+    "multimedia"
+   ],
+   "technologies": [
+    "c",
+    "git",
+    "asm"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 52,
+   "projects2026": 3,
+   "githubOrg": "FFmpeg",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ffmpeg",
+   "ideasUrl": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2026",
+   "guideUrl": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2025",
+   "website": "https://ffmpeg.org/"
+  },
+  {
+   "name": "MIT App Inventor",
+   "slug": "mit-app-inventor",
+   "description": "Anyone can build apps with global impact",
+   "category": "Development tools",
+   "topics": [
+    "education",
+    "development tools",
+    "android",
+    "ios"
+   ],
+   "technologies": [
+    "javascript",
+    "java",
+    "gwt",
+    "swift"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 48,
+   "projects2026": 3,
+   "githubOrg": "mit-cml",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mit-app-inventor",
+   "ideasUrl": "https://github.com/mit-cml/appinventor-sources/wiki/Google-Summer-of-Code-2026",
+   "guideUrl": "https://community.appinventor.mit.edu/t/google-summer-of-code-gsoc-2026/163196",
+   "website": "http://appinventor.mit.edu"
+  },
+  {
+   "name": "Joomla!",
+   "slug": "joomla!",
+   "description": "The flexible platform empowering website creators.",
+   "category": "End user applications",
+   "topics": [
+    "web",
+    "programming languages",
+    "web development",
+    "web applications",
+    "cms"
+   ],
+   "technologies": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "ai"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 39,
+   "projects2026": 3,
+   "githubOrg": "joomla",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/joomla",
+   "ideasUrl": "https://community.joomla.org/gsoc/projects-2026.html",
+   "guideUrl": "https://community.joomla.org/gsoc",
+   "website": "https://www.joomla.org/"
+  },
+  {
+   "name": "Open Genome Informatics",
+   "slug": "open-genome-informatics",
+   "description": "Open access genomics and bioinformatics projects",
+   "category": "Science and medicine",
+   "topics": [
+    "genomics",
+    "bioinformatics",
+    "biology",
+    "data discovery"
+   ],
+   "technologies": [
+    "python",
+    "react",
+    "r-project",
+    "graph",
+    "angular"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2026"
+   ],
+   "totalProjects": 31,
+   "projects2026": 3,
+   "githubOrg": "generic-org",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-genome-informatics",
+   "ideasUrl": "https://gmod.org/wiki/GSOC_Project_Ideas_2026",
+   "guideUrl": "http://gmod.org/wiki/GSoC",
+   "website": "http://gmod.org/wiki/GSoC"
+  },
+  {
+   "name": "Haiku",
+   "slug": "haiku",
+   "description": "Operating system that targets personal computing.",
+   "category": "Operating systems",
+   "topics": [
+    "desktop",
+    "kernel",
+    "network",
+    "media",
+    "gui"
+   ],
+   "technologies": [
+    "c++",
+    "posix",
+    "unix"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 29,
+   "projects2026": 3,
+   "githubOrg": "haiku",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/haiku",
+   "ideasUrl": "https://www.haiku-os.org/community/gsoc/2026/ideas",
+   "guideUrl": "https://www.haiku-os.org/community/gsoc/2026/contributors",
+   "website": "https://www.haiku-os.org"
+  },
+  {
+   "name": "Internet Archive",
+   "slug": "internet-archive",
+   "description": "Universal Access to All Knowledge",
+   "category": "Science and medicine",
+   "topics": [
+    "library",
+    "media",
+    "archiving"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "go",
+    "elasticsearch",
+    "hadoop"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 29,
+   "projects2026": 3,
+   "githubOrg": "internetarchive",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/internet-archive",
+   "ideasUrl": "https://docs.google.com/document/d/1EjzrHVapOZuzdI_Qqd_ravaTgiDWnxlMRbjjbzfd_-I/edit?tab=t.0",
+   "guideUrl": "",
+   "website": "http://archive.org"
+  },
+  {
+   "name": "Swift",
+   "slug": "swift",
+   "description": "Fast, safe, and expressive programming language",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "cross-platform",
+    "Packages",
+    "Server development",
+    "Standard Libraries"
+   ],
+   "technologies": [
+    "c++",
+    "cmake",
+    "swift"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 29,
+   "projects2026": 3,
+   "githubOrg": "swiftlang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/swift",
+   "ideasUrl": "https://www.swift.org/gsoc2026/",
+   "guideUrl": "https://www.swift.org/contributing/",
+   "website": "https://swift.org"
+  },
+  {
+   "name": "Submitty",
+   "slug": "submitty",
+   "description": "Homework Autograding and Course Management Tools",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "visualization",
+    "web",
+    "privacy/security",
+    "communication"
+   ],
+   "technologies": [
+    "python",
+    "postgresql",
+    "javascript",
+    "c++",
+    "php"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 22,
+   "projects2026": 3,
+   "githubOrg": "Submitty",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/submitty",
+   "ideasUrl": "https://submitty.org/developer/getting_started/project_ideas",
+   "guideUrl": "https://submitty.org/developer/google_summer_of_code/GSoC_application",
+   "website": "https://submitty.org"
+  },
+  {
+   "name": "GNU Radio",
+   "slug": "gnu-radio",
+   "description": "The free & open software radio ecosystem",
+   "category": "Science and medicine",
+   "topics": [
+    "real-time",
+    "dsp",
+    "communications engineering",
+    "cybersecurity",
+    "Software-Defined Radio"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "qt",
+    "simd"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 21,
+   "projects2026": 3,
+   "githubOrg": "gnuradio",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-radio",
+   "ideasUrl": "https://wiki.gnuradio.org/index.php/GSoCIdeas",
+   "guideUrl": "https://www.gnuradio.org/gsoc/",
+   "website": "https://www.gnuradio.org"
+  },
+  {
+   "name": "gprMax",
+   "slug": "gprmax",
+   "description": "Simulating electromagnetic wave propagation",
+   "category": "Science and medicine",
+   "topics": [
+    "science",
+    "engineering",
+    "geophysics",
+    "electromagnetics",
+    "ground penetrating radar"
+   ],
+   "technologies": [
+    "python",
+    "cuda",
+    "openmp",
+    "mpi",
+    "opencl"
+   ],
+   "years": [
+    "2019",
+    "2021",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 21,
+   "projects2026": 3,
+   "githubOrg": "gprMax",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gprmax",
+   "ideasUrl": "https://github.com/gprMax/GSoC/blob/main/project-ideas-2026.md",
+   "guideUrl": "https://github.com/gprMax/GSoC/blob/main/project-template.md",
+   "website": "https://www.gprmax.com"
+  },
+  {
+   "name": "Kiwix",
+   "slug": "kiwix",
+   "description": "Internet content available offline.",
+   "category": "End user applications",
+   "topics": [
+    "offline",
+    "browser",
+    "compression"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "nodejs",
+    "kotlin",
+    "vue.js"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 20,
+   "projects2026": 3,
+   "githubOrg": "kiwix",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kiwix",
+   "ideasUrl": "https://kiwix.org/en/google-summer-of-code/",
+   "guideUrl": "https://kiwix.org/en/writing-your-google-summer-of-code-application/",
+   "website": "https://www.kiwix.org"
+  },
+  {
+   "name": "Learning Equality",
+   "slug": "learning-equality",
+   "description": "Building equity in education to transform lives",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "distributed databases",
+    "offline",
+    "learning"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "django",
+    "vue.js"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 19,
+   "projects2026": 3,
+   "githubOrg": "learningequality",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/learning-equality",
+   "ideasUrl": "https://docs.google.com/document/d/e/2PACX-1vShAAywLDbBu5WH-Wv44rxetISCOQmHxBwxDw63Nt_OcpPVIZW2jjT8sd_GLTpeNvspze8W-_c9JUdl/pub",
+   "guideUrl": "https://learningequality.org/r/gsoc-contributor-guidelines",
+   "website": "https://learningequality.org/"
+  },
+  {
+   "name": "MDAnalysis",
+   "slug": "mdanalysis",
+   "description": "Analysis of molecular simulations data with Python",
+   "category": "Science and medicine",
+   "topics": [
+    "science",
+    "computational-chemistry",
+    "high-performance-computing",
+    "molecular-simulation",
+    "machine-learning"
+   ],
+   "technologies": [
+    "python",
+    "cython",
+    "c/c++"
+   ],
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 19,
+   "projects2026": 3,
+   "githubOrg": "MDAnalysis",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mdanalysis",
+   "ideasUrl": "https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas",
+   "guideUrl": "https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code",
+   "website": "https://www.mdanalysis.org"
+  },
+  {
+   "name": "Mixxx",
+   "slug": "mixxx",
+   "description": "DJ Mixing App With Powerful Features For All DJs",
+   "category": "End user applications",
+   "topics": [
+    "music",
+    "dj",
+    "streaming"
+   ],
+   "technologies": [
+    "javascript",
+    "c++",
+    "qt",
+    "pytorch",
+    "onnx"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 19,
+   "projects2026": 3,
+   "githubOrg": "mixxxdj",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mixxx",
+   "ideasUrl": "https://github.com/mixxxdj/mixxx/wiki/GSOC-2026-Ideas",
+   "guideUrl": "https://github.com/mixxxdj/mixxx/wiki/Gsocadvice",
+   "website": "https://mixxx.org"
+  },
+  {
+   "name": "Metasploit",
+   "slug": "metasploit",
+   "description": "World’s most used penetration testing framework",
+   "category": "Security",
+   "topics": [
+    "security",
+    "penetration testing",
+    "offensive security",
+    "exploitation"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "postgresql",
+    "ruby",
+    "assembly"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2026"
+   ],
+   "totalProjects": 15,
+   "projects2026": 3,
+   "githubOrg": "rapid7",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/metasploit",
+   "ideasUrl": "https://github.com/rapid7/metasploit-framework/blob/master/docs/metasploit-framework.wiki/GSoC-2026-Project-Ideas.md",
+   "guideUrl": "https://github.com/rapid7/metasploit-framework/wiki/How-to-Apply-to-GSoC",
+   "website": "https://metasploit.com"
+  },
+  {
+   "name": "D Language Foundation",
+   "slug": "d-language-foundation",
+   "description": "Write fast, read fast, and run fast.",
+   "category": "Programming languages",
+   "topics": [
+    "operating systems",
+    "programming languages",
+    "algorithms",
+    "data structures",
+    "optimizations"
+   ],
+   "technologies": [
+    "linux",
+    "make",
+    "d",
+    "windows",
+    "C\\C++"
+   ],
+   "years": [
+    "2016",
+    "2019",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 14,
+   "projects2026": 3,
+   "githubOrg": "dlang",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/d-language-foundation",
+   "ideasUrl": "https://dlang.github.io/GSoC/gsoc-2026/project-ideas.html",
+   "guideUrl": "https://dlang.github.io/GSoC/#become-a-dlang-gsocc-contributor",
+   "website": "https://dlang.org/"
+  },
+  {
+   "name": "JabRef e.V.",
+   "slug": "jabref-e.v.",
+   "description": "Stay on top of your Literature",
+   "category": "Science and medicine",
+   "topics": [
+    "science",
+    "library",
+    "literature",
+    "latex",
+    "bibliography"
+   ],
+   "technologies": [
+    "java",
+    "javafx",
+    "ai",
+    "bibtex"
+   ],
+   "years": [
+    "2019",
+    "2021",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 3,
+   "githubOrg": "JabRef",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/jabref-ev",
+   "ideasUrl": "https://jabref.github.io/GSoC/projects/",
+   "guideUrl": "https://github.com/JabRef/jabref/wiki/GSOC-Application",
+   "website": "https://www.jabref.org/"
+  },
+  {
+   "name": "omegaUp",
+   "slug": "omegaup",
+   "description": "Open CS Education as a catalyst for social change",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "web",
+    "cloud",
+    "edtech",
+    "UX/UI"
+   ],
+   "technologies": [
+    "python",
+    "mysql",
+    "php",
+    "typescript",
+    "vue.js"
+   ],
+   "years": [
+    "2018",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 3,
+   "githubOrg": "omegaup",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/omegaup",
+   "ideasUrl": "https://github.com/omegaup/omegaup/blob/main/frontend/www/docs/Google-Summer-of-Code-2026.md",
+   "guideUrl": "https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2025",
+   "website": "https://omegaup.org"
+  },
+  {
+   "name": "Open Food Facts",
+   "slug": "open-food-facts",
+   "description": "Better food choices for your health & the planet",
+   "category": "Science and medicine",
+   "topics": [
+    "open data",
+    "health",
+    "environment",
+    "mobile",
+    "food"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "machine learning",
+    "perl",
+    "flutter"
+   ],
+   "years": [
+    "2018",
+    "2022",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 3,
+   "githubOrg": "openfoodfacts",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-food-facts",
+   "ideasUrl": "https://wiki.openfoodfacts.org/GSOC/2026_ideas_list",
+   "guideUrl": "https://world.openfoodfacts.org/google-summer-of-code",
+   "website": "https://world.openfoodfacts.org/discover"
+  },
+  {
+   "name": "The Libreswan Project",
+   "slug": "the-libreswan-project",
+   "description": "Encrypting the Internet with IKE / IPsec VPN",
+   "category": "Security",
+   "topics": [
+    "vpn",
+    "ipsec",
+    "ikev2"
+   ],
+   "technologies": [
+    "c",
+    "kernel",
+    "nss",
+    "RFCs",
+    "libevent"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 3,
+   "githubOrg": "libreswan",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-libreswan-project",
+   "ideasUrl": "https://github.com/libreswan/libreswan/wiki/GSoC-2026-Code-Project-Ideas",
+   "guideUrl": "https://github.com/libreswan/libreswan/wiki/GSoC-Contributor-Guidance",
+   "website": "https://libreswan.org"
+  },
+  {
+   "name": "webpack",
+   "slug": "webpack",
+   "description": "webpack is the module bundler for web projects",
+   "category": "Web",
+   "topics": [
+    "web development",
+    "javascript",
+    "webassembly",
+    "Node.js",
+    "webpack"
+   ],
+   "technologies": [
+    "javascript",
+    "typescript",
+    "node"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 13,
+   "projects2026": 3,
+   "githubOrg": "webpack",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/webpack",
+   "ideasUrl": "https://docs.google.com/document/d/1Mr_IPVdbupGwmGtcvLlVqFEL8wYN_rlfHUghJ2EPBVE/edit?usp=sharing",
+   "guideUrl": "https://webpack.js.org/contribute/",
+   "website": "https://webpack.js.org"
+  },
+  {
+   "name": "Uramaki LAB",
+   "slug": "uramaki-lab",
+   "description": "The User Experience LAB based on IA",
+   "category": "End user applications",
+   "topics": [
+    "artificial intelligence",
+    "user experience",
+    "Usability",
+    "Eye Tracking"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "Firebase"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 11,
+   "projects2026": 3,
+   "githubOrg": "ruxailab",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/uramaki-lab",
+   "ideasUrl": "https://ruxailab.github.io/gsoc/",
+   "guideUrl": "https://github.com/ruxailab/gsoc/tree/main",
+   "website": "https://github.com/ruxailab"
+  },
+  {
+   "name": "LibreCube Initiative",
+   "slug": "librecube-initiative",
+   "description": "Open Source Space Exploration",
+   "category": "Science and medicine",
+   "topics": [
+    "robotics",
+    "automation",
+    "space"
+   ],
+   "technologies": [
+    "python",
+    "rust",
+    "docker",
+    "raspberry pi",
+    "micropython"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 10,
+   "projects2026": 3,
+   "githubOrg": "LibreCube",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/librecube-initiative",
+   "ideasUrl": "https://librecube.org/google-summer-of-code/",
+   "guideUrl": "https://librecube.org/google-summer-of-code-proposal/",
+   "website": "https://librecube.org"
+  },
+  {
+   "name": "Project Mesa",
+   "slug": "project-mesa",
+   "description": "Mesa: Agent-based modeling in Python 3+",
+   "category": "Science and medicine",
+   "topics": [
+    "simulation",
+    "Agent Based Models",
+    "Generative Science"
+   ],
+   "technologies": [
+    "python",
+    "gis",
+    "object oriented programming",
+    "LLMs",
+    "network topology"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 10,
+   "projects2026": 3,
+   "githubOrg": "projectmesa",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/project-mesa",
+   "ideasUrl": "https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas",
+   "guideUrl": "https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code-2026",
+   "website": "https://mesa.readthedocs.io/latest/"
+  },
+  {
+   "name": "KolibriOS Project Team",
+   "slug": "kolibrios-project-team",
+   "description": "A tiny and fast operating system in fasm",
+   "category": "Operating systems",
+   "topics": [
+    "kernel",
+    "operating system",
+    "drivers",
+    "OS",
+    "low-level"
+   ],
+   "technologies": [
+    "c",
+    "assembly",
+    "asm",
+    "fasm",
+    "pci"
+   ],
+   "years": [
+    "2016",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 9,
+   "projects2026": 3,
+   "githubOrg": "kolibrios",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kolibrios-project-team",
+   "ideasUrl": "https://wiki.kolibrios.org/wiki/Ideas_Page",
+   "guideUrl": "https://wiki.kolibrios.org/wiki/Ideas_Page#Google_Summer_of_Code'26_Contributor_Requirements",
+   "website": "https://kolibrios.org"
+  },
+  {
+   "name": "QC-Devs",
+   "slug": "qc-devs",
+   "description": "Sustainable software for quantum chemistry & more",
+   "category": "Science and medicine",
+   "topics": [
+    "data science",
+    "scientific visualization",
+    "quantum chemistry",
+    "Computational Science",
+    "numerical algorithms"
+   ],
+   "technologies": [
+    "python",
+    "github",
+    "c++",
+    "julia",
+    "jupyter"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 9,
+   "projects2026": 3,
+   "githubOrg": "QC-Devs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/qc-devs",
+   "ideasUrl": "https://qcdevs.org/join/qcdevs_gsoc/",
+   "guideUrl": "https://qcdevs.org/join/qcdevs_gsoc/#contributor-guidance",
+   "website": "https://qcdevs.org/"
+  },
+  {
+   "name": "Stichting SU2",
+   "slug": "stichting-su2",
+   "description": "Computational Fluid Dynamics and Optimization",
+   "category": "Science and medicine",
+   "topics": [
+    "aerodynamics",
+    "Computational Fluid Dynamics",
+    "Multi-Disciplinary Optimization",
+    "Adjoint Design Optimization",
+    "Fluid Dynamics"
+   ],
+   "technologies": [
+    "python",
+    "c++"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 9,
+   "projects2026": 3,
+   "githubOrg": "su2code",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/stichting-su2",
+   "ideasUrl": "https://su2code.github.io/gsoc/Introduction/",
+   "guideUrl": "https://su2code.github.io/gsoc/Participation/",
+   "website": "https://su2foundation.org"
+  },
+  {
+   "name": "Neutralinojs",
+   "slug": "neutralinojs",
+   "description": "Lightweight cross-platform desktop app framework",
+   "category": "Web",
+   "topics": [
+    "app development",
+    "framework",
+    "cross-platform",
+    "Desktop App Development",
+    "lightweight framework"
+   ],
+   "technologies": [
+    "c",
+    "javascript",
+    "node.js",
+    "c++",
+    "typescript"
+   ],
+   "years": [
+    "2022",
+    "2024",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 3,
+   "githubOrg": "neutralinojs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/neutralinojs",
+   "ideasUrl": "https://github.com/neutralinojs/gsoc2026/blob/main/project-ideas.md",
+   "guideUrl": "https://neutralino.js.org/docs/contributing/framework-developer-guide/",
+   "website": "https://neutralino.js.org"
+  },
+  {
+   "name": "OpenAFS",
+   "slug": "openafs",
+   "description": "An open source distributed filesystem.",
+   "category": "Operating systems",
+   "topics": [
+    "testing",
+    "kernel",
+    "network",
+    "storage",
+    "filesystems"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "javascript",
+    "git",
+    "tcp/udp"
+   ],
+   "years": [
+    "2022",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 3,
+   "githubOrg": "openafs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openafs",
+   "ideasUrl": "https://www.openafs.org/gsoc/project-ideas.html",
+   "guideUrl": "https://www.openafs.org/gsoc.html",
+   "website": "https://www.openafs.org"
+  },
+  {
+   "name": "Qubes OS",
+   "slug": "qubes-os",
+   "description": "A reasonably secure operating system",
+   "category": "Operating systems",
+   "topics": [
+    "security",
+    "privacy",
+    "OS"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "xen"
+   ],
+   "years": [
+    "2017",
+    "2020",
+    "2021",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 3,
+   "githubOrg": "QubesOS",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/qubes-os-f3",
+   "ideasUrl": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#project-ideas",
+   "guideUrl": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#information-for-students",
+   "website": "https://qubes-os.org"
+  },
+  {
+   "name": "API Dash",
+   "slug": "api-dash",
+   "description": "Next-gen AI powered Open Source API DevTool",
+   "category": "Development tools",
+   "topics": [
+    "api",
+    "developer tools",
+    "ai",
+    "Agents",
+    "MCP"
+   ],
+   "technologies": [
+    "python",
+    "react",
+    "flutter",
+    "typescript",
+    "ai"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 6,
+   "projects2026": 3,
+   "githubOrg": "foss42",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/api-dash",
+   "ideasUrl": "https://github.com/foss42/apidash/discussions/1054",
+   "guideUrl": "https://github.com/foss42/apidash/discussions/1048",
+   "website": "https://apidash.dev"
+  },
+  {
+   "name": "Gambit: The package for computation in game theory",
+   "slug": "gambit:-the-package-for-computation-in-game-theory",
+   "description": "The package for computation in game theory",
+   "category": "Science and medicine",
+   "topics": [
+    "algorithms",
+    "game theory",
+    "mathematical optimizaton"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "wxwidgets",
+    "visualization"
+   ],
+   "years": [
+    "2016",
+    "2026"
+   ],
+   "totalProjects": 6,
+   "projects2026": 3,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gambit-the-package-for-computation-in-game-theory",
+   "ideasUrl": "https://www.gambit-project.org/gsoc_2026/",
+   "guideUrl": "https://www.gambit-project.org/gsoc_2026/",
+   "website": "https://www.gambit-project.org"
+  },
+  {
+   "name": "Neuroinformatics Unit",
+   "slug": "neuroinformatics-unit",
+   "description": "Open-source tools for neuroscience and ML",
+   "category": "Science and medicine",
+   "topics": [
+    "visualization",
+    "neuroscience",
+    "data-science",
+    "Computer-Vision",
+    "neuroanatomy"
+   ],
+   "technologies": [
+    "python",
+    "numpy",
+    "pytorch",
+    "Scipy",
+    "napari"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 5,
+   "projects2026": 3,
+   "githubOrg": "neuroinformatics-unit",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/neuroinformatics-unit",
+   "ideasUrl": "https://neuroinformatics.dev/get-involved/gsoc/2026",
+   "guideUrl": "https://neuroinformatics.dev/get-involved/gsoc/guidelines",
+   "website": "https://neuroinformatics.dev"
+  },
+  {
+   "name": "SW360",
+   "slug": "sw360",
+   "description": "Software supply chain management done right !",
+   "category": "Web",
+   "topics": [
+    "license compliance",
+    "compliance automation",
+    "SBOM",
+    "component repository",
+    "vulnerabilities management"
+   ],
+   "technologies": [
+    "java",
+    "react",
+    "couchdb",
+    "SpringBoot"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 5,
+   "projects2026": 3,
+   "githubOrg": "eclipse-sw360",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/sw360",
+   "ideasUrl": "https://eclipse.dev/sw360/gsoc/gsoc-projects-2026/",
+   "guideUrl": "https://eclipse.dev/sw360/docs/development/",
+   "website": "https://eclipse.dev/sw360/"
+  },
+  {
+   "name": "Ceph",
+   "slug": "ceph-foundation",
+   "description": "The Future of Storage",
+   "category": "Data",
+   "topics": [
+    "distributed systems",
+    "Software-Defined-Storage"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "c++"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "ceph",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ceph",
+   "ideasUrl": "https://ceph.io/en/developers/google-summer-of-code/",
+   "guideUrl": "https://docs.ceph.com/en/latest/dev/developer_guide/",
+   "website": "https://ceph.io/en/"
+  },
+  {
+   "name": "EROFS filesystem",
+   "slug": "erofs-filesystem",
+   "description": "Modern image-based kernel filesystem for everyone",
+   "category": "Operating systems",
+   "topics": [
+    "operating system",
+    "containers",
+    "android",
+    "filesystems",
+    "agent sandbox"
+   ],
+   "technologies": [
+    "c",
+    "android",
+    "linux kernel",
+    "Containerd",
+    "gVisor"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "erofs",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/erofs-filesystem",
+   "ideasUrl": "https://erofs.docs.kernel.org/en/latest/gsoc.html",
+   "guideUrl": "",
+   "website": "https://erofs.docs.kernel.org"
+  },
+  {
+   "name": "GNU Mailman",
+   "slug": "gnu-mailman-project",
+   "description": "GNU Mailman manages your mailing lists.",
+   "category": "Social and communication",
+   "topics": [
+    "email",
+    "archives",
+    "list management"
+   ],
+   "technologies": [
+    "python",
+    "django",
+    "rest",
+    "sqlalchemy",
+    "zope"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "mailman",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-mailman",
+   "ideasUrl": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202026",
+   "guideUrl": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202022",
+   "website": "https://www.list.org"
+  },
+  {
+   "name": "Konflux",
+   "slug": "konflux",
+   "description": "Secure software pipelines, the K8s way",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "cloud-native",
+    "CI/CD",
+    "Tekton",
+    "SLSA",
+    "supplychain"
+   ],
+   "technologies": [
+    "python",
+    "go",
+    "docker",
+    "kubernetes",
+    "tekton"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "konflux-ci",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/konflux",
+   "ideasUrl": "https://github.com/konflux-ci/community/wiki/Google-Summer-of-Code-&-Outreachy-Project-Ideas-%E2%80%90-2026",
+   "guideUrl": "",
+   "website": "https://konflux-ci.dev/"
+  },
+  {
+   "name": "Learning Unlimited",
+   "slug": "learning-unlimited",
+   "description": "Building excitement for teaching and learning",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "web",
+    "full stack",
+    "Outreach"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "django",
+    "html",
+    "css"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "learning-unlimited",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/learning-unlimited",
+   "ideasUrl": "https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub",
+   "guideUrl": "https://docs.google.com/document/d/e/2PACX-1vSQrzex-1PlqTGwOiFmiFnGlm1_3ajsf-Wo2z-9hUzJybZQOBD4EraIH_iW7Qn87TPB2SR5O_JX1T6C/pub",
+   "website": "https://www.learningu.org/"
+  },
+  {
+   "name": "OpenMS Inc",
+   "slug": "openms",
+   "description": "Advancing Algorithms & AI for Biomedical Insights",
+   "category": "Science and medicine",
+   "topics": [
+    "open science",
+    "deep learning",
+    "algorithms",
+    "mass spectrometry",
+    "webdev"
+   ],
+   "technologies": [
+    "python",
+    "cython",
+    "c++",
+    "pytorch",
+    "Streamlit"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "OpenMS",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/openms-inc",
+   "ideasUrl": "https://openms.de/news/gsoc2026/",
+   "guideUrl": "https://openms.de/news/gsoc2026/",
+   "website": "https://OpenMS.org"
+  },
+  {
+   "name": "The OpenROAD Initiative",
+   "slug": "the-openroad-initiative",
+   "description": "Collaboratively building an OpenROAD ecosystem",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "ASIC design",
+    "OpenROAD chip design",
+    "Open EDA",
+    "Open-source Design",
+    "LLM chip design"
+   ],
+   "technologies": [
+    "python",
+    "verilog",
+    "c++",
+    "tcl",
+    "OpenRoad"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 3,
+   "githubOrg": "The-OpenROAD-Project",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-openroad-initiative",
+   "ideasUrl": "https://docs.google.com/document/d/1X6xxUonxgEQ_iD5G5vFp2ZOH1vbkRSspEdYrpSf4khE/edit?usp=sharing",
+   "guideUrl": "https://openroad.readthedocs.io/en/latest/contrib/GettingInvolved.html",
+   "website": "https://www.openroadinitiative.org"
+  },
+  {
+   "name": "The JPF team",
+   "slug": "the-jpf-team",
+   "description": "JPF is a Java VM used to verify and debug software",
+   "category": "Programming languages",
+   "topics": [
+    "model checking",
+    "symbolic execution",
+    "verification of concurrent systems",
+    "program analysis",
+    "test input generation"
+   ],
+   "technologies": [
+    "android",
+    "java",
+    "distributed systems",
+    "jvm"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 48,
+   "projects2026": 2,
+   "githubOrg": "javapathfinder",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/the-jpf-team-hg",
+   "ideasUrl": "https://github.com/javapathfinder/jpf-core/wiki/GSoC-2026-Project-Ideas",
+   "guideUrl": "https://github.com/javapathfinder/jpf-core/wiki/JPF-Google-Summer-of-Code-2024",
+   "website": "https://github.com/javapathfinder/jpf-core/wiki"
+  },
+  {
+   "name": "ArduPilot",
+   "slug": "ardupilot",
+   "description": "World's most advanced autonomous vehicle software",
+   "category": "Science and medicine",
+   "topics": [
+    "robotics",
+    "ai",
+    "Drone",
+    "autonomous vehicle",
+    "unmanned vehicle"
+   ],
+   "technologies": [
+    "python",
+    "lua",
+    "c++",
+    "pixhawk"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 40,
+   "projects2026": 2,
+   "githubOrg": "ArduPilot",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ardupilot",
+   "ideasUrl": "https://ardupilot.org/dev/docs/gsoc-ideas-list.html",
+   "guideUrl": "https://ardupilot.org/dev/docs/gsoc.html",
+   "website": "https://ardupilot.org/"
+  },
+  {
+   "name": "AboutCode",
+   "slug": "aboutcode",
+   "description": "Scan code for origin, license and vulnerabilities",
+   "category": "Security",
+   "topics": [
+    "dependencies",
+    "vulnerabilities",
+    "SoftwareCompositionAnalysis",
+    "License",
+    "SBOM"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "Django+PostgreSQL",
+    "C/Rust/Go"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 34,
+   "projects2026": 2,
+   "githubOrg": "aboutcode-org",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/aboutcode",
+   "ideasUrl": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026-project-ideas",
+   "guideUrl": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026",
+   "website": "https://aboutcode.org"
+  },
+  {
+   "name": "52°North Spatial Information Research GmbH",
+   "slug": "52north-spatial-information-research-gmbh",
+   "description": "Innovative ideas & technologies in geoinformatics",
+   "category": "Science and medicine",
+   "topics": [
+    "citizen science",
+    "spatial information infrastructures",
+    "open standards",
+    "data analytics",
+    "Geoinformation"
+   ],
+   "technologies": [
+    "javascript",
+    "android",
+    "java",
+    "web services",
+    "ogc standards"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 27,
+   "projects2026": 2,
+   "githubOrg": "52North",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/52north-spatial-information-research-gmbh",
+   "ideasUrl": "https://52north.org/outreach-dissemination/google-summer-of-code/project-ideas/",
+   "guideUrl": "https://52north.org/software/contribute/",
+   "website": "https://52north.org/"
+  },
+  {
+   "name": "TARDIS RT Collaboration",
+   "slug": "tardis-rt-collaboration",
+   "description": "Exploring supernovae made easy",
+   "category": "Science and medicine",
+   "topics": [
+    "visualization",
+    "big data",
+    "simulation",
+    "astrophysics"
+   ],
+   "technologies": [
+    "python",
+    "numba",
+    "numpy",
+    "jupyter",
+    "pandas"
+   ],
+   "years": [
+    "2016",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 26,
+   "projects2026": 2,
+   "githubOrg": "tardis-sn",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/tardis-rt-collaboration",
+   "ideasUrl": "https://tardis-sn.github.io/summer_of_code/ideas/",
+   "guideUrl": "https://tardis-sn.github.io/summer_of_code/gsoc_home/",
+   "website": "https://tardis-sn.github.io"
+  },
+  {
+   "name": "GNU Octave",
+   "slug": "gnu-octave",
+   "description": "Free Your Numbers",
+   "category": "Science and medicine",
+   "topics": [
+    "mathematics",
+    "scientific computing",
+    "numerical computation",
+    "numerical methods",
+    "matlab"
+   ],
+   "technologies": [
+    "c++",
+    "hg"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 25,
+   "projects2026": 2,
+   "githubOrg": "gnu-octave",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gnu-octave",
+   "ideasUrl": "https://wiki.octave.org/wiki/index.php?title=Summer_of_Code_-_Getting_Started#Suggested_projects",
+   "guideUrl": "https://wiki.octave.org/Summer_of_Code_-_Getting_Started",
+   "website": "https://www.octave.org"
+  },
+  {
+   "name": "Kotlin Foundation",
+   "slug": "kotlin-foundation",
+   "description": "Advance the Kotlin programming language",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "programming languages",
+    "software development",
+    "libraries",
+    "Programming & Build Tools"
+   ],
+   "technologies": [
+    "kotlin",
+    "jvm",
+    "ai",
+    "Parsers & Compilers",
+    "Multiplatform"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 17,
+   "projects2026": 2,
+   "githubOrg": "JetBrains",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kotlin-foundation",
+   "ideasUrl": "https://kotlinlang.org/docs/gsoc-2026.html",
+   "guideUrl": "https://kotlinlang.org/docs/gsoc-overview.html",
+   "website": "https://kotlinfoundation.org/"
+  },
+  {
+   "name": "Synfig",
+   "slug": "synfig",
+   "description": "Open-source 2D animation software",
+   "category": "Media",
+   "topics": [
+    "2d/3d graphics",
+    "animation",
+    "vector graphics"
+   ],
+   "technologies": [
+    "python",
+    "c++",
+    "gtk",
+    "gtkmm"
+   ],
+   "years": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 14,
+   "projects2026": 2,
+   "githubOrg": "synfig",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/synfig",
+   "ideasUrl": "https://github.com/synfig/synfig-docs-dev/blob/master/docs/gsoc/2026/ideas.rst",
+   "guideUrl": "https://synfig-docs-dev.readthedocs.io/en/latest/gsoc/2026/getting-started.html",
+   "website": "https://synfig.org"
+  },
+  {
+   "name": "AnkiDroid",
+   "slug": "ankidroid",
+   "description": "AnkiDroid makes remembering things easy",
+   "category": "End user applications",
+   "topics": [
+    "education",
+    "mobile",
+    "android",
+    "user generated content",
+    "Flashcards"
+   ],
+   "technologies": [
+    "android",
+    "rust",
+    "kotlin",
+    "mobile"
+   ],
+   "years": [
+    "2021",
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 12,
+   "projects2026": 2,
+   "githubOrg": "ankidroid",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/ankidroid",
+   "ideasUrl": "https://docs.google.com/document/d/1ygIJl-Tp5_wJDKkSXrCC8h5K3WUG8D4BcJa_j70F0Zo",
+   "guideUrl": "https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code",
+   "website": "https://github.com/ankidroid/Anki-Android"
+  },
+  {
+   "name": "GRAME",
+   "slug": "grame",
+   "description": "Domain specific language for audio",
+   "category": "Programming languages",
+   "topics": [
+    "audio",
+    "compiler",
+    "digital signal processing",
+    "function programming language"
+   ],
+   "technologies": [
+    "c",
+    "javascript",
+    "c++",
+    "rust",
+    "typescript"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 12,
+   "projects2026": 2,
+   "githubOrg": "grame-cncm",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/grame",
+   "ideasUrl": "https://github.com/grame-cncm/faustideas/blob/master/GSOC.md",
+   "guideUrl": "https://github.com/grame-cncm/faustideas",
+   "website": "https://faust.grame.fr"
+  },
+  {
+   "name": "Neovim",
+   "slug": "neovim",
+   "description": "hyperextensible Vim-based text editor",
+   "category": "End user applications",
+   "topics": [
+    "ai",
+    "editor",
+    "text-editor"
+   ],
+   "technologies": [
+    "c",
+    "lua",
+    "Zig"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 10,
+   "projects2026": 2,
+   "githubOrg": "neovim",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/neovim",
+   "ideasUrl": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "guideUrl": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "website": "https://neovim.io/"
+  },
+  {
+   "name": "Tiled",
+   "slug": "tiled",
+   "description": "A flexible level editor for everyone!",
+   "category": "End user applications",
+   "topics": [
+    "games",
+    "Level Editor"
+   ],
+   "technologies": [
+    "c++",
+    "qt"
+   ],
+   "years": [
+    "2017",
+    "2026"
+   ],
+   "totalProjects": 5,
+   "projects2026": 2,
+   "githubOrg": "mapeditor",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/tiled",
+   "ideasUrl": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#project-ideas",
+   "guideUrl": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#application-process",
+   "website": "https://www.mapeditor.org"
+  },
+  {
+   "name": "Kornia",
+   "slug": "kornia",
+   "description": "Advancing Computer Vision & Spatial AI, Openly",
+   "category": "Programming languages",
+   "topics": [
+    "machine learning",
+    "artificial intelligence",
+    "robotics",
+    "computer vision",
+    "3D Geometry"
+   ],
+   "technologies": [
+    "cuda",
+    "rust",
+    "deep learning",
+    "data science",
+    "Spatial AI"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 4,
+   "projects2026": 2,
+   "githubOrg": "kornia",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kornia",
+   "ideasUrl": "https://github.com/kornia/kornia-rs/wiki/%5B2026%5D-Google-Sumer-of-Code-Application",
+   "guideUrl": "https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application",
+   "website": "https://docs.rs/kornia"
+  },
+  {
+   "name": "Boa",
+   "slug": "boa",
+   "description": "An ECMAScript engine written in Rust",
+   "category": "Programming languages",
+   "topics": [
+    "compilers",
+    "web",
+    "performance",
+    "interpreters"
+   ],
+   "technologies": [
+    "javascript",
+    "rust"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "boa-dev",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/boa",
+   "ideasUrl": "https://boajs.dev/roadmap",
+   "guideUrl": "https://boajs.dev/docs/contributing",
+   "website": "https://boajs.dev/"
+  },
+  {
+   "name": "Gemini CLI",
+   "slug": "gemini-cli",
+   "description": "Gemini CLI brings the power of Gemini directly into your terminal",
+   "category": "Development tools",
+   "topics": [
+    "developer tools",
+    "GenAI"
+   ],
+   "technologies": [
+    "typescript",
+    "GenAI",
+    "MCP",
+    "Software Agent",
+    "A2A"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "google-gemini",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/gemini-cli",
+   "ideasUrl": "https://docs.google.com/document/d/1iaMZliqwUn-ACyZAbgzdXmDiQZ7l5gp8UQIIY2BnPO8/edit?usp=sharing",
+   "guideUrl": "https://github.com/google-gemini/gemini-cli/blob/main/CONTRIBUTING.md",
+   "website": "https://geminicli.com"
+  },
+  {
+   "name": "MalariaGEN",
+   "slug": "malariagen",
+   "description": "The Malaria Genomic Epidemiology Network",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "genomics",
+    "big data",
+    "cloud",
+    "analytics"
+   ],
+   "technologies": [
+    "python",
+    "GCS"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "malariagen",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/malariagen",
+   "ideasUrl": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?tab=t.0",
+   "guideUrl": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?usp=sharing",
+   "website": "https://www.malariagen.net/"
+  },
+  {
+   "name": "Metaflow",
+   "slug": "metaflow",
+   "description": "A human centric machine learning framework",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "machine learning",
+    "data science",
+    "ML Ops",
+    "Orchestrator"
+   ],
+   "technologies": [
+    "python",
+    "javascript",
+    "kubernetes"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "Netflix",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/metaflow",
+   "ideasUrl": "https://github.com/Netflix/metaflow/blob/master/GSOC_2026_PROPOSALS.md",
+   "guideUrl": "https://github.com/Netflix/metaflow/blob/master/GSOC_CONTRIBUTOR_GUIDANCE.md",
+   "website": "https://metaflow.org/"
+  },
+  {
+   "name": "MLLAM",
+   "slug": "mllam",
+   "description": "Research software for AI weather forecasting",
+   "category": "Science and medicine",
+   "topics": [
+    "machine learning",
+    "ai",
+    "deep learning",
+    "earth science",
+    "Weather Forecasting"
+   ],
+   "technologies": [
+    "python",
+    "numpy",
+    "pytorch",
+    "xarray",
+    "Zarr"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "mllam",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mllam",
+   "ideasUrl": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "guideUrl": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "website": "https://github.com/mllam"
+  },
+  {
+   "name": "MoFA Org",
+   "slug": "mofa-org",
+   "description": "Empower extraordinary with Composition AI",
+   "category": "Development tools",
+   "topics": [
+    "development framework",
+    "AI Agent",
+    "Compostion AI"
+   ],
+   "technologies": [
+    "python",
+    "rust"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "mofa-org",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/mofa-org",
+   "ideasUrl": "https://github.com/mofa-org/GSoC/blob/main/ideas-list.md",
+   "guideUrl": "https://github.com/mofa-org/GSoC/blob/main/README.md",
+   "website": "https://mofa.ai"
+  },
+  {
+   "name": "MoganLab",
+   "slug": "moganlab",
+   "description": "Make acedemic writing as nature as breathing",
+   "category": "Programming languages",
+   "topics": [
+    "editor",
+    "latex",
+    "AI for math"
+   ],
+   "technologies": [
+    "c++",
+    "qt",
+    "scheme"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/moganlab",
+   "ideasUrl": "https://github.com/MoganLab/GSoC-2026-MoganLab/blob/main/ideas/main.md",
+   "guideUrl": "https://github.com/XmacsLabs/mogan/blob/main/devel/Develop_on_Linux.md",
+   "website": "https://mogan.app/en/"
+  },
+  {
+   "name": "preCICE",
+   "slug": "precice",
+   "description": "The coupling library for multi-physics simulations",
+   "category": "Science and medicine",
+   "topics": [
+    "scientific computing",
+    "simulation"
+   ],
+   "technologies": [
+    "c",
+    "python",
+    "shell",
+    "c++"
+   ],
+   "years": [
+    "2026"
+   ],
+   "totalProjects": 2,
+   "projects2026": 2,
+   "githubOrg": "precice",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/precice",
+   "ideasUrl": "https://precice.org/community-contribute-open-projects.html",
+   "guideUrl": "https://precice.org/community-contribute-open-projects.html#google-summer-of-code",
+   "website": "https://precice.org/"
+  },
+  {
+   "name": "Open HealthCare Network",
+   "slug": "open-healthcare-network",
+   "description": "Reimagining Healthcare Delivery",
+   "category": "Science and medicine",
+   "topics": [
+    "electronic medical records",
+    "Digital Public Goods",
+    "Telemedicine and Remote Care",
+    "AI in Health",
+    "HMIS"
+   ],
+   "technologies": [
+    "python",
+    "django",
+    "react",
+    "typescript",
+    "NextJs"
+   ],
+   "years": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 8,
+   "projects2026": 1,
+   "githubOrg": "ohcnetwork",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/open-healthcare-network",
+   "ideasUrl": "https://github.com/ohcnetwork/care_fe/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC",
+   "guideUrl": "https://oss.ohc.network/",
+   "website": "https://ohc.network/"
+  },
+  {
+   "name": "libssh",
+   "slug": "libssh",
+   "description": "The SSH library",
+   "category": "Programming languages",
+   "topics": [
+    "security",
+    "cryptography"
+   ],
+   "technologies": [
+    "c",
+    "git",
+    "ci",
+    "ssh",
+    "sftp"
+   ],
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 7,
+   "projects2026": 1,
+   "githubOrg": "libssh",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/libssh",
+   "ideasUrl": "https://www.libssh.org/development/google-summer-of-code/",
+   "guideUrl": "https://www.libssh.org/development/google-summer-of-code/",
+   "website": "https://www.libssh.org/"
+  },
+  {
+   "name": "KubeVirt",
+   "slug": "kubevirt",
+   "description": "Building a virtualization API for Kubernetes",
+   "category": "Infrastructure and cloud",
+   "topics": [
+    "virtualization",
+    "containers",
+    "kubernetes"
+   ],
+   "technologies": [
+    "golang",
+    "grpc"
+   ],
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 4,
+   "projects2026": 1,
+   "githubOrg": "kubevirt",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/kubevirt",
+   "ideasUrl": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026",
+   "guideUrl": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026#how-and-where-to-find-help",
+   "website": "https://kubevirt.io"
+  },
+  {
+   "name": "St. Jude Children's Research Hospital",
+   "slug": "st.-jude-children's-research-hospital",
+   "description": "Find cures. Saving children.",
+   "category": "Science and medicine",
+   "topics": [
+    "programming languages",
+    "genomics",
+    "developer tools",
+    "cloud"
+   ],
+   "technologies": [
+    "python",
+    "rust",
+    "simd",
+    "WDL"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "totalProjects": 3,
+   "projects2026": 1,
+   "githubOrg": "stjude",
+   "officialUrl": "https://summerofcode.withgoogle.com/programs/2026/organizations/st-jude-childrens-research-hospital-ai",
+   "ideasUrl": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "guideUrl": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "website": "https://stjude.org"
+  }
+ ]
+}

@@ -12,7 +12,9 @@ import SearchHeader from "@/components/SearchHeader";
 import SearchForm from "@/components/SearchForm";
 import IssueCard from "@/components/IssueCard";
 import Pagination from "@/components/Pagination";
+import GsocSpotlight from "@/components/GsocSpotlight";
 import { useSavedIssues } from "@/hooks/useSavedIssues";
+import { getGsocOrgBySlug, type GsocOrg } from "@/lib/gsoc";
 import {
   isScoutIssue,
   type IssueAgeFilter,
@@ -56,6 +58,8 @@ export default function Home() {
   const [level, setLevel] = useState<LevelFilter>("all");
   const [age, setAge] = useState<IssueAgeFilter>("any");
   const [status, setStatus] = useState<IssueStatusFilter>("open");
+  const [gsocOpen, setGsocOpen] = useState(false);
+  const [gsocOrgSlug, setGsocOrgSlug] = useState("");
 
   // Search results state
   const [issues, setIssues] = useState<ScoutIssue[]>([]);
@@ -102,6 +106,8 @@ export default function Home() {
         age,
         status,
         page: safePage,
+        gsoc: gsocOpen,
+        gsocOrg: gsocOrgSlug,
       };
 
       setLoading(true);
@@ -120,6 +126,7 @@ export default function Home() {
           status: activeState.status,
           page: String(activeState.page),
         });
+        if (activeState.gsocOrg) params.set("gsoc_org", activeState.gsocOrg);
 
         const res = await fetch(`/api/issues?${params.toString()}`, {
           headers: { Accept: "application/json" },
@@ -147,7 +154,7 @@ export default function Home() {
         setLoading(false);
       }
     },
-    [query, language, label, level, age, status],
+    [query, language, label, level, age, status, gsocOpen, gsocOrgSlug],
   );
 
   const handleSearch = (e: FormEvent<HTMLFormElement>) => {
@@ -162,6 +169,8 @@ export default function Home() {
     setLevel("all");
     setAge("any");
     setStatus("open");
+    setGsocOpen(false);
+    setGsocOrgSlug("");
 
     resetResults();
     setError("");
@@ -182,6 +191,8 @@ export default function Home() {
         age,
         status,
         page: searched ? page : 1,
+        gsoc: gsocOpen,
+        gsocOrg: gsocOrgSlug,
       },
       window.location.origin,
     );
@@ -213,6 +224,17 @@ export default function Home() {
     setAge(state.age);
     setStatus(state.status);
     setPage(state.page);
+
+    const restoredOrg = getGsocOrgBySlug(state.gsocOrg);
+    const restoredOrgSlug = restoredOrg?.githubOrg ? restoredOrg.slug : "";
+    const restoredGsoc = state.gsoc || Boolean(restoredOrgSlug);
+    setGsocOrgSlug(restoredOrgSlug);
+    setGsocOpen(restoredGsoc);
+    const restoredState: SearchUrlState = {
+      ...state,
+      gsoc: restoredGsoc,
+      gsocOrg: restoredOrgSlug,
+    };
 
     if (params.has("issue") && !issueTarget) {
       queueMicrotask(() => {
@@ -255,7 +277,7 @@ export default function Home() {
 
     if (autoSearch) {
       queueMicrotask(() => {
-        runSearch(state.page, state);
+        runSearch(restoredState.page, restoredState);
       });
     }
   }, [runSearch]);
@@ -269,7 +291,11 @@ export default function Home() {
       age: "any",
       status: "open",
       page: 1,
+      gsoc: false,
+      gsocOrg: "",
     };
+    setGsocOpen(false);
+    setGsocOrgSlug("");
     setQuery(nextState.query);
     setLanguage(nextState.language);
     setLabel(nextState.label);
@@ -300,6 +326,48 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  const handleToggleGsoc = () => {
+    setGsocOpen((open) => !open);
+  };
+
+  const handleSelectGsocOrg = (org: GsocOrg) => {
+    if (!org.githubOrg) return;
+    setGsocOpen(true);
+    setGsocOrgSlug(org.slug);
+    const nextState: SearchUrlState = {
+      query,
+      language,
+      label,
+      level,
+      age,
+      status,
+      page: 1,
+      gsoc: true,
+      gsocOrg: org.slug,
+    };
+    setPage(1);
+    runSearch(1, nextState);
+    document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  const handleClearGsocOrg = () => {
+    setGsocOrgSlug("");
+    if (!searched) return;
+    const nextState: SearchUrlState = {
+      query,
+      language,
+      label,
+      level,
+      age,
+      status,
+      page: 1,
+      gsoc: gsocOpen,
+      gsocOrg: "",
+    };
+    setPage(1);
+    runSearch(1, nextState);
+  };
+
   const showSavedView = () => {
     setResultsView("saved");
     document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -310,6 +378,7 @@ export default function Home() {
   };
 
   const displayedIssues = resultsView === "saved" ? savedIssues : issues;
+  const selectedGsocOrg = getGsocOrgBySlug(gsocOrgSlug);
 
   const summaryText =
     resultsView === "saved"
@@ -421,7 +490,34 @@ export default function Home() {
           />
         </section>
 
+        <GsocSpotlight
+          active={gsocOpen}
+          selectedOrg={selectedGsocOrg}
+          loading={loading}
+          onToggle={handleToggleGsoc}
+          onSelectOrg={handleSelectGsocOrg}
+          onClearOrg={handleClearGsocOrg}
+        />
+
         <section id="results" className="results-section" aria-live="polite">
+          {selectedGsocOrg && (
+            <div className="gsoc-filter-bar">
+              <span className="gsoc-filter-badge">
+                <svg viewBox="0 0 24 24" width="11" height="11" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.6 14.4 9l6.7.3-5.2 4.2 1.8 6.4L12 16.3 6.3 19.9l1.8-6.4L2.9 9.3 9.6 9 12 2.6Z" />
+                </svg>
+                GSoC 2027
+              </span>
+              <span className="gsoc-filter-text">
+                Issues from <strong>{selectedGsocOrg.name}</strong>
+              </span>
+              <button type="button" onClick={handleClearGsocOrg}>
+                Clear
+                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+              </button>
+            </div>
+          )}
+
           <div className="results-heading">
             <h2>Explore issues</h2>
             {summaryText && (

@@ -27,6 +27,8 @@ Finding a good first issue on GitHub can take longer than actually fixing it. Is
 - **Focused search:** Filter public issues by keyword, language, label, creation date, and status.
 - **Difficulty hints:** Estimated skill levels (beginner, intermediate, advanced) based on issue labels.
 - **Readiness checks:** Quick visibility into repository activity, assignees, and contributing guides.
+- **GSoC 2027 watchlist:** A highlighted Google Summer of Code spotlight with a searchable directory of the 183 organizations that mentored in GSoC 2026, GitHub issue scoping, and links to the official program and org history.
+- **Smarter search:** Results are re-ranked by query relevance, freshness, approachability, clarity, and discussion signal, with queries kept safely within GitHub's limits.
 - **Local and private:** Bookmarks, checklists, and notes live in your browser's `localStorage`—no account or database required.
 - **Open source:** Licensed under the MIT License.
 
@@ -35,7 +37,8 @@ Finding a good first issue on GitHub can take longer than actually fixing it. Is
 ## Features
 
 ### Discovery & Filtering
-- Search across public GitHub issues by keyword.
+- Search across public GitHub issues by keyword, with relevance-aware ranking on top of GitHub results.
+- Explore GSoC 2027 watchlist organizations by category, topic, or technology, then scope issue search to a selected org.
 - Filter by programming language (`TypeScript`, `JavaScript`, `Python`, `Rust`, `Go`, `C++`, and more).
 - Narrow down by label (`good first issue`, `help wanted`, `bug`, `documentation`).
 - Filter by creation time (last 12 hours to older) and issue state (`open`, `closed`, or `all`).
@@ -53,7 +56,7 @@ Finding a good first issue on GitHub can take longer than actually fixing it. Is
 
 ## Getting Started
 
-Requires **Node.js 20 or later**. No API keys or environment variables are needed.
+Requires **Node.js 20 or later**. No API keys are required. Optionally set a server-only `GITHUB_TOKEN` to raise GitHub API rate limits (never expose it with a `NEXT_PUBLIC_` prefix).
 
 ```bash
 git clone https://github.com/sharmao07/issue-scout.git
@@ -71,7 +74,9 @@ Visit [http://localhost:3000](http://localhost:3000) in your browser.
 | **Framework** | Next.js 16 (App Router) | Route handlers for GitHub API requests, caching, and page rendering |
 | **Frontend** | React 19 & Tailwind CSS | Clean, responsive UI |
 | **Storage** | Browser `localStorage` | Local persistence for bookmarks, checklists, and notes |
-| **Testing** | Vitest | Unit tests for API routes, scoring, and URL helpers |
+| **Testing** | Vitest | Unit tests for API routes, ranking, GSoC data, rate limiting, and URL helpers |
+
+> GSoC organization data is a snapshot of the 2026 cohort sourced from [gsocorganizations.dev](https://www.gsocorganizations.dev/) and the official [Google Summer of Code](https://summerofcode.withgoogle.com/) program. The 2027 mentoring org list has not been published yet; it will replace the watchlist once Google announces it.
 
 ## Scripts
 

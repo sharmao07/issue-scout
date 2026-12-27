@@ -10,6 +10,8 @@ export type SearchUrlState = {
   age: IssueAgeFilter;
   status: IssueStatusFilter;
   page: number;
+  gsoc: boolean;
+  gsocOrg: string;
 };
 
 export const DEFAULT_SEARCH_STATE: SearchUrlState = {
@@ -20,6 +22,8 @@ export const DEFAULT_SEARCH_STATE: SearchUrlState = {
   age: "any",
   status: "open",
   page: 1,
+  gsoc: false,
+  gsocOrg: "",
 };
 
 const ALLOWED_LEVELS: LevelFilter[] = [
@@ -43,6 +47,7 @@ export function parseSearchUrl(search: string): {
   const rawLevel = params.get("level") ?? "";
   const rawAge = params.get("age") ?? "";
   const rawStatus = params.get("status") ?? "";
+  const rawGsocOrg = (params.get("gsoc_org") ?? "").trim().slice(0, 120);
 
   const requestedPage = params.get("page") ?? "1";
   const parsedPage = /^\d+$/.test(requestedPage) ? Number(requestedPage) : 1;
@@ -59,6 +64,8 @@ export function parseSearchUrl(search: string): {
       age: ALLOWED_AGES.includes(rawAge as IssueAgeFilter) ? (rawAge as IssueAgeFilter) : "any",
       status: ALLOWED_STATUSES.includes(rawStatus as IssueStatusFilter) ? (rawStatus as IssueStatusFilter) : "open",
       page,
+      gsoc: params.get("gsoc") === "1",
+      gsocOrg: rawGsocOrg,
     },
     autoSearch: params.get("search") === "1",
   };
@@ -80,6 +87,8 @@ export function buildSearchUrl(state: SearchUrlState, baseUrl: string): string {
     status: state.status,
     page: String(Math.max(1, Math.min(MAX_PAGES, state.page))),
   });
+  if (state.gsoc) params.set("gsoc", "1");
+  if (state.gsocOrg) params.set("gsoc_org", state.gsocOrg);
 
   url.search = params.toString();
   return url.toString();

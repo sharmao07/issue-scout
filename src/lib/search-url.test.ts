@@ -24,6 +24,8 @@ describe("parseSearchUrl", () => {
       age: "1w",
       status: "open",
       page: 2,
+      gsoc: false,
+      gsocOrg: "",
     });
   });
 
@@ -40,7 +42,15 @@ describe("parseSearchUrl", () => {
       age: "any",
       status: "open",
       page: 1,
+      gsoc: false,
+      gsocOrg: "",
     });
+  });
+
+  it("restores GSoC spotlight and organization state from the URL", () => {
+    const result = parseSearchUrl("?search=1&gsoc=1&gsoc_org=aossie");
+    expect(result.state.gsoc).toBe(true);
+    expect(result.state.gsocOrg).toBe("aossie");
   });
 
   it("rejects invalid filter values and limits the page number", () => {
@@ -64,6 +74,8 @@ describe("parseSearchUrl", () => {
       age: "1w",
       status: "open",
       page: 2,
+      gsoc: true,
+      gsocOrg: "aossie",
     };
 
     const result = new URL(
@@ -80,5 +92,28 @@ describe("parseSearchUrl", () => {
     expect(result.searchParams.get("age")).toBe("1w");
     expect(result.searchParams.get("status")).toBe("open");
     expect(result.searchParams.get("page")).toBe("2");
+    expect(result.searchParams.get("gsoc")).toBe("1");
+    expect(result.searchParams.get("gsoc_org")).toBe("aossie");
+  });
+
+  it("omits GSoC params when the spotlight is inactive", () => {
+    const result = new URL(
+      buildSearchUrl(
+        {
+          query: "",
+          language: "",
+          label: "",
+          level: "all",
+          age: "any",
+          status: "open",
+          page: 1,
+          gsoc: false,
+          gsocOrg: "",
+        },
+        "https://issue-scout.example/",
+      ),
+    );
+    expect(result.searchParams.has("gsoc")).toBe(false);
+    expect(result.searchParams.has("gsoc_org")).toBe(false);
   });
 });

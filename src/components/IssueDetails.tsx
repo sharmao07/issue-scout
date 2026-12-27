@@ -6,6 +6,7 @@ import type { AvailabilityPayload } from "@/types/contribution";
 import type { RepositoryPayload } from "@/types/repository";
 import { calculateReadiness } from "@/lib/readiness";
 import { useContributionProgress } from "@/hooks/useContributionProgress";
+import { getGsocOrgForRepository } from "@/lib/gsoc";
 import ReadinessSection from "./IssueDetails/ReadinessSection";
 import RepoHealthSection from "./IssueDetails/RepoHealthSection";
 import AvailabilitySection from "./IssueDetails/AvailabilitySection";
@@ -149,6 +150,7 @@ export default function IssueDetails({
   const monogram = owner.slice(0, 1).toUpperCase() || "?";
   const tone = hashString(issue.repository) % 6;
   const level = issue.level && issue.level !== "unspecified" ? issue.level : "";
+  const gsocOrg = getGsocOrgForRepository(issue.repository);
 
   return (
     <div
@@ -190,6 +192,14 @@ export default function IssueDetails({
               {issue.repository}
             </a>
             <span className="issue-number">#{issue.number}</span>
+            {gsocOrg && (
+              <span className="gsoc-org-badge" title="Mentored in GSoC 2026">
+                <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.6 14.4 9l6.7.3-5.2 4.2 1.8 6.4L12 16.3 6.3 19.9l1.8-6.4L2.9 9.3 9.6 9 12 2.6Z" />
+                </svg>
+                GSoC
+              </span>
+            )}
             <span className="dossier-byline">
               @{issue.author} · {formatDateTime(issue.createdAt)}
             </span>

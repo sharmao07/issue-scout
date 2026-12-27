@@ -166,4 +166,26 @@ describe("GET /api/issue-preview", () => {
 
     expect(response.status).toBe(422);
   });
+
+  it("returns canonical GitHub URLs even if upstream links are suspicious", async () => {
+    fetchMock.mockResolvedValueOnce(
+      githubResponse({
+        ...fakeIssue,
+        html_url: "javascript:alert(1)",
+        repository_url: "https://evil.test/repos/acme/demo",
+      }),
+    );
+
+    const response = await GET(
+      new Request(
+        "http://localhost/api/issue-preview" +
+          "?owner=acme&repo=demo&issue_number=42",
+      ),
+    );
+
+    expect(response.status).toBe(200);
+    const data = await response.json();
+    expect(data.issue.url).toBe("https://github.com/acme/demo/issues/42");
+    expect(data.issue.repositoryUrl).toBe("https://github.com/acme/demo");
+  });
 });
