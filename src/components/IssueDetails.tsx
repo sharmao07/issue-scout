@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { ScoutIssue } from "@/types/issue";
 import type { AvailabilityPayload } from "@/types/contribution";
 import type { RepositoryPayload } from "@/types/repository";
@@ -23,6 +23,19 @@ function formatDateTime(value: string): string {
   return Number.isNaN(date.getTime()) ? "Not available" : date.toLocaleString();
 }
 
+function hashString(value: string): number {
+  let hash = 0;
+  for (let i = 0; i < value.length; i += 1) {
+    hash = (hash * 31 + value.charCodeAt(i)) >>> 0;
+  }
+  return hash;
+}
+
+function labelColor(color: string): string | undefined {
+  const clean = color.replace(/^#/, "");
+  return /^[0-9a-fA-F]{6}$/.test(clean) ? `#${clean}` : undefined;
+}
+
 export default function IssueDetails({
   issue,
   isSaved,
@@ -43,6 +56,8 @@ export default function IssueDetails({
   // 3. Contribution Progress Hook
   const checklist = useContributionProgress(issue.url);
 
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+
   // Close on Escape
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
@@ -51,6 +66,16 @@ export default function IssueDetails({
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [onClose]);
+
+  // Lock background scroll and focus the dialog on open
+  useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, []);
 
   // Fetch repository metadata
   useEffect(() => {
@@ -125,6 +150,11 @@ export default function IssueDetails({
       ? calculateReadiness(issue, repositoryData)
       : null;
 
+  const owner = issue.repository.split("/")[0] ?? issue.repository;
+  const monogram = owner.slice(0, 1).toUpperCase() || "?";
+  const hue = hashString(issue.repository) % 360;
+  const level = issue.level && issue.level !== "unspecified" ? issue.level : "";
+
   return (
     <div
       className="issue-overlay"
@@ -139,124 +169,155 @@ export default function IssueDetails({
         aria-labelledby="issue-preview-title"
         className="details-dialog"
       >
-        {/* Header bar */}
-        <div className="details-header">
-          <div>
-            <h2 id="issue-preview-title" className="details-title">
-              {issue.title} (#{issue.number})
-            </h2>
-            <p className="details-repo">
-              Repository:{" "}
-              <a
-                href={issue.repositoryUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="text-blue-600 underline"
-              >
-                {issue.repository}
-              </a>
-            </p>
+        <header className="dossier-head">
+          <div className="dossier-topline">
+            <span className="mono-label">Issue dossier</span>
+            <span className={`issue-state${issue.state === "closed" ? " is-closed" : ""}`}>
+              <span className="state-dot" aria-hidden="true" />
+              {issue.state}
+            </span>
+            <span className="dossier-topline-spacer" />
+            <button
+              ref={closeButtonRef}
+              type="button"
+              onClick={onClose}
+              className="icon-button"
+              aria-label="Close dialog"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+            </button>
           </div>
 
-          <button
-            type="button"
-            onClick={onClose}
-            className="icon-button"
-            aria-label="Close dialog"
-          >
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
-          </button>
-        </div>
+          <div className="dossier-repo-row">
+            <span
+              className="repo-monogram"
+              style={{ "--mono-hue": hue } as CSSProperties}
+              aria-hidden="true"
+            >
+              {monogram}
+            </span>
+            <a href={issue.repositoryUrl} target="_blank" rel="noreferrer" className="dossier-repo-link">
+              {issue.repository}
+            </a>
+            <span className="issue-number">#{issue.number}</span>
+            <span className="dossier-byline">
+              opened by <b>@{issue.author}</b> · {formatDateTime(issue.createdAt)}
+            </span>
+          </div>
 
-        {/* Metadata & Actions */}
-        <div className="details-meta">
-          <div className="flex flex-wrap items-center gap-2">
-            <span>Status: <b>{issue.state}</b></span>
-            <span>·</span>
-            <span>Level: <b>{issue.level}</b></span>
-            <span>·</span>
-            <span>By {issue.author}</span>
-            <span>·</span>
-            <span>{formatDateTime(issue.createdAt)}</span>
+          <h2 id="issue-preview-title" className="details-title">
+            {issue.title}
+          </h2>
+
+          <div className="dossier-tags">
+            {issue.labels.map((item) => {
+              const color = labelColor(item.color);
+              return (
+                <span
+                  key={item.name}
+                  className="issue-tag"
+                  style={color ? ({ "--tag-color": color } as CSSProperties) : undefined}
+                >
+                  <span className="tag-dot" aria-hidden="true" />
+                  {item.name}
+                </span>
+              );
+            })}
+            {level && (
+              <span className={`level-pill level-${level}`}>
+                <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+                  <path d="M5 18v-4M12 18V9M19 18V5" />
+                </svg>
+                {level}
+              </span>
+            )}
           </div>
 
           <div className="details-actions">
             <button
               type="button"
               onClick={onToggleSaved}
-              className="icon-button"
+              className={`dossier-btn dossier-btn-primary${isSaved ? " is-saved" : ""}`}
+              aria-pressed={isSaved}
             >
-              {isSaved ? "Saved" : "Save"}
+              <svg viewBox="0 0 24 24" width="14" height="14" fill={isSaved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.7L6 21V4.8Z" />
+              </svg>
+              {isSaved ? "Saved to shortlist" : "Save to shortlist"}
             </button>
             <a
               href={issue.url}
               target="_blank"
               rel="noreferrer"
-              className="icon-button"
+              className="dossier-btn"
             >
               Open on GitHub
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M14 4h6v6M20 4l-9 9" /><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" />
+              </svg>
             </a>
           </div>
-        </div>
+        </header>
 
-        {/* Issue Description */}
-        <div className="details-description">
-          <h3 className="font-bold">Description:</h3>
-          <p className="mt-1 whitespace-pre-wrap">
-            {issue.body?.trim() || "No description provided."}
-          </p>
-
-          {issue.labels.length > 0 && (
-            <div className="mt-2 details-muted">
-              <b>Labels:</b> {issue.labels.map((l) => l.name).join(", ")}
+        <div className="details-body">
+          {/* Issue Description */}
+          <section className="dossier-card dossier-brief">
+            <div className="dossier-card-caption">
+              <span className="mono-label">The brief</span>
+              <span className="dossier-card-note">
+                {issue.comments.toLocaleString()} comment{issue.comments === 1 ? "" : "s"} on GitHub
+              </span>
             </div>
-          )}
-        </div>
+            <div className="details-description">
+              <p>{issue.body?.trim() || "No description provided."}</p>
+            </div>
+          </section>
 
-        {/* Detailed Sections */}
-        <div className="details-content">
-          <AvailabilitySection
-            loading={availabilityLoading}
-            error={availabilityError}
-            data={availabilityData}
-            originalTitle={issue.title}
-            onRefresh={() => {
-              setAvailabilityLoading(true);
-              setAvailabilityError("");
-              setAvailabilityData(null);
-              setRefreshCount((c) => c + 1);
-            }}
-          />
+          {/* Detailed Sections */}
+          <div className="details-content">
+            <AvailabilitySection
+              loading={availabilityLoading}
+              error={availabilityError}
+              data={availabilityData}
+              originalTitle={issue.title}
+              onRefresh={() => {
+                setAvailabilityLoading(true);
+                setAvailabilityError("");
+                setAvailabilityData(null);
+                setRefreshCount((c) => c + 1);
+              }}
+            />
 
-          <ReadinessSection
-            loading={repositoryLoading}
-            error={repositoryError}
-            signals={readiness?.signals ?? null}
-            totalScore={readiness?.totalScore ?? null}
-            scoreLabel={readiness?.label ?? ""}
-          />
+            <ReadinessSection
+              loading={repositoryLoading}
+              error={repositoryError}
+              signals={readiness?.signals ?? null}
+              totalScore={readiness?.totalScore ?? null}
+              scoreLabel={readiness?.label ?? ""}
+            />
 
-          <RepoHealthSection
-            loading={repositoryLoading}
-            error={repositoryError}
-            data={repositoryData}
-            issueRepoUrl={issue.repositoryUrl}
-          />
+            <RepoHealthSection
+              loading={repositoryLoading}
+              error={repositoryError}
+              data={repositoryData}
+              issueRepoUrl={issue.repositoryUrl}
+            />
 
-          <ChecklistSection
-            checkedSteps={checklist.checkedSteps}
-            completedSteps={checklist.completedSteps}
-            completionPercent={checklist.completionPercent}
-            status={checklist.status}
-            notes={checklist.notes}
-            pullRequestUrl={checklist.pullRequestUrl}
-            validPullRequestUrl={checklist.validPullRequestUrl}
-            onToggleStep={checklist.toggleStep}
-            onResetChecklist={checklist.resetChecklist}
-            onStatusChange={checklist.setStatus}
-            onNotesChange={checklist.setNotes}
-            onPullRequestUrlChange={checklist.setPullRequestUrl}
-          />
+            <ChecklistSection
+              checkedSteps={checklist.checkedSteps}
+              completedSteps={checklist.completedSteps}
+              completionPercent={checklist.completionPercent}
+              status={checklist.status}
+              notes={checklist.notes}
+              pullRequestUrl={checklist.pullRequestUrl}
+              validPullRequestUrl={checklist.validPullRequestUrl}
+              onToggleStep={checklist.toggleStep}
+              onResetChecklist={checklist.resetChecklist}
+              onStatusChange={checklist.setStatus}
+              onNotesChange={checklist.setNotes}
+              onPullRequestUrlChange={checklist.setPullRequestUrl}
+            />
+          </div>
         </div>
       </section>
     </div>
