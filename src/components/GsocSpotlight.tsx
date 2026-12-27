@@ -258,6 +258,31 @@ export default function GsocSpotlight({
                       </div>
                     )}
 
+                    {!org.githubOrg && (
+                      <div className="gsoc-org-pointer">
+                        <span className="gsoc-pointer-label">
+                          No GitHub org linked yet. Start with the org&apos;s own pages:
+                        </span>
+                        <div className="gsoc-pointer-links">
+                          {org.ideasUrl && (
+                            <a href={org.ideasUrl} target="_blank" rel="noreferrer">
+                              Project ideas
+                            </a>
+                          )}
+                          {org.guideUrl && org.guideUrl !== org.ideasUrl && (
+                            <a href={org.guideUrl} target="_blank" rel="noreferrer">
+                              Contributor guide
+                            </a>
+                          )}
+                          {org.website && (
+                            <a href={org.website} target="_blank" rel="noreferrer">
+                              Website
+                            </a>
+                          )}
+                        </div>
+                      </div>
+                    )}
+
                     <div className="gsoc-org-actions">
                       {org.githubOrg ? (
                         <button
@@ -272,7 +297,7 @@ export default function GsocSpotlight({
                           </svg>
                         </button>
                       ) : (
-                        <span className="gsoc-org-nogithub">GitHub issues not mapped yet</span>
+                        <span className="gsoc-org-nogithub">No GitHub org linked</span>
                       )}
                       <span className="gsoc-org-links">
                         <a

@@ -59,7 +59,7 @@ Issue Scout grew to **80+ users** organically through **[Stardance](https://star
 ### GSoC 2027 spotlight
 - A visually distinct **Google Summer of Code 2027** watchlist — not another dropdown filter.
 - Search, filter, and browse **183 organizations from the GSoC 2026 cohort**, grouped by category and tagged with topics and technologies.
-- 172 organizations are mapped to GitHub handles, so you can browse their live issues directly from the org card.
+- 178 of the 183 organizations are mapped to GitHub handles, so you can browse their live issues directly from the org card. The remaining five link to their project ideas, contributor guides, or websites.
 - GSoC badges appear on matching issue cards, with an active filter bar in the results.
 
 > The official GSoC 2027 mentoring organization list is not published yet — organization applications close **February 2, 2027**. Until Google announces the 2027 list, Issue Scout shows the 2026 cohort as the best available signal. The list will be replaced once the official data is available.

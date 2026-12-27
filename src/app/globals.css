@@ -3535,6 +3535,48 @@ textarea.details-form-control {
   line-height: 1.4;
 }
 
+.gsoc-org-pointer {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 11px;
+  border: 1px dashed rgba(245, 201, 122, 0.34);
+  border-radius: 11px;
+  background: rgba(245, 201, 122, 0.06);
+}
+
+.gsoc-pointer-label {
+  color: var(--hero-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.gsoc-pointer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.gsoc-pointer-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border: 1px solid rgba(245, 201, 122, 0.32);
+  border-radius: 999px;
+  background: rgba(245, 201, 122, 0.09);
+  color: var(--hero-gold);
+  font-size: 10.5px;
+  font-weight: 650;
+  line-height: 1.4;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.gsoc-pointer-links a:hover {
+  border-color: transparent;
+  background: var(--hero-gold);
+  color: #2b1a0b;
+}
+
 .gsoc-org-actions {
   display: flex;
   align-items: center;
