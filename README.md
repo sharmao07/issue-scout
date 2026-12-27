@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://issue-scout-chi.vercel.app/"><strong>Live App</strong></a> ·
+  <a href="https://first-pr-scout.vercel.app/"><strong>Live App</strong></a> ·
   <a href="#overview">Overview</a> ·
   <a href="#traction">Traction</a> ·
   <a href="#features">Features</a> ·
