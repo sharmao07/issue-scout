@@ -47,10 +47,10 @@ export default function ChecklistSection({
           <span className="section-step" aria-hidden="true">D</span>
           <div>
             <h4>Contribution tracker</h4>
-            <p className="details-muted">{completedSteps} of {CHECKLIST_STEPS.length} steps completed · saved in this browser</p>
+            <p className="details-muted">{completedSteps} of {CHECKLIST_STEPS.length} done</p>
           </div>
         </div>
-        <button type="button" onClick={onResetChecklist} className="text-action">Reset checklist</button>
+        <button type="button" onClick={onResetChecklist} className="text-action">Reset</button>
       </div>
 
       <div className="details-surface tracker">

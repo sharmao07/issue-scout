@@ -23,8 +23,7 @@ export default function ReadinessSection({ loading, error, signals, totalScore, 
         <div className="dossier-section-title">
           <span className="section-step" aria-hidden="true">B</span>
           <div>
-            <h4>Repository readiness</h4>
-            <p className="details-muted">A quick signal based on repository activity and contribution information.</p>
+            <h4>Readiness</h4>
           </div>
         </div>
       </div>

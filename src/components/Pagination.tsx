@@ -4,22 +4,15 @@ type Props = {
   page: number;
   totalPages: number;
   totalCount: number;
-  availableCount: number;
   onPageChange: (newPage: number) => void;
 };
 
-export default function Pagination({ page, totalPages, totalCount, availableCount, onPageChange }: Props) {
+export default function Pagination({ page, totalPages, totalCount, onPageChange }: Props) {
   return (
     <div className="pagination">
-      <div className="pagination-info">
-        <span className="mono-label">Index</span>
-        <p>
-          Found <strong>{totalCount.toLocaleString()}</strong> issues
-          {availableCount > 0 && availableCount !== totalCount && (
-            <span className="pagination-sub"> · {availableCount.toLocaleString()} available to page through</span>
-          )}
-        </p>
-      </div>
+      <p className="pagination-info">
+        <strong>{totalCount.toLocaleString()}</strong> issues
+      </p>
 
       {totalPages > 1 && (
         <div className="pagination-controls">
@@ -36,7 +29,6 @@ export default function Pagination({ page, totalPages, totalCount, availableCoun
             <span className="pagination-button-text">Prev</span>
           </button>
           <span className="pagination-page">
-            <span className="mono-label">Page</span>
             <strong>{page}</strong>
             <span className="pagination-of">/ {totalPages}</span>
           </span>

@@ -1,6 +1,5 @@
 "use client";
 
-import type { CSSProperties } from "react";
 import type { ScoutIssue } from "@/types/issue";
 
 type Props = {
@@ -25,27 +24,19 @@ function hashString(value: string): number {
   return hash;
 }
 
-function labelColor(color: string): string | undefined {
-  const clean = color.replace(/^#/, "");
-  return /^[0-9a-fA-F]{6}$/.test(clean) ? `#${clean}` : undefined;
-}
-
 export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: Props) {
   const updatedDate = formatDate(issue.updatedAt);
   const level = issue.level && issue.level !== "unspecified" ? issue.level : "";
   const owner = issue.repository.split("/")[0] ?? issue.repository;
-  const hue = hashString(issue.repository) % 360;
+  const tone = hashString(issue.repository) % 6;
   const monogram = owner.slice(0, 1).toUpperCase() || "?";
+  const visibleLabels = issue.labels.slice(0, 3);
 
   return (
     <article className={`issue-card${level ? ` edge-${level}` : ""}`}>
       <div className="issue-card-head">
         <div className="issue-repo">
-          <span
-            className="repo-monogram"
-            style={{ "--mono-hue": hue } as CSSProperties}
-            aria-hidden="true"
-          >
+          <span className={`repo-monogram mono-tone-${tone}`} aria-hidden="true">
             {monogram}
           </span>
           <a href={issue.repositoryUrl} target="_blank" rel="noreferrer" className="repo-name">
@@ -65,21 +56,14 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
       </a>
 
       <div className="issue-tags" aria-label="Issue labels and estimated difficulty">
-        {issue.labels.slice(0, 4).map((item) => {
-          const color = labelColor(item.color);
-          return (
-            <span
-              key={item.name}
-              className="issue-tag"
-              style={color ? ({ "--tag-color": color } as CSSProperties) : undefined}
-            >
-              <span className="tag-dot" aria-hidden="true" />
-              {item.name}
-            </span>
-          );
-        })}
-        {issue.labels.length > 4 && (
-          <span className="issue-tag issue-tag-more">+{issue.labels.length - 4}</span>
+        {visibleLabels.map((item, index) => (
+          <span key={item.name} className="issue-tag">
+            <span className={`tag-dot tag-tone-${index % 4}`} aria-hidden="true" />
+            {item.name}
+          </span>
+        ))}
+        {issue.labels.length > 3 && (
+          <span className="issue-tag issue-tag-more">+{issue.labels.length - 3}</span>
         )}
         {level && (
           <span className={`level-pill level-${level}`}>
@@ -93,8 +77,6 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
 
       <div className="issue-card-footer">
         <div className="issue-card-meta">
-          <span className="issue-author">@{issue.author}</span>
-          <span className="meta-sep" aria-hidden="true">·</span>
           <span className="issue-comments" title={`${issue.comments} comments`}>
             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M20 15a2 2 0 0 1-2 2H8l-4 3.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9Z" />
@@ -104,7 +86,7 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
           {updatedDate && (
             <>
               <span className="meta-sep" aria-hidden="true">·</span>
-              <span className="issue-updated">Updated {updatedDate}</span>
+              <span className="issue-updated">{updatedDate}</span>
             </>
           )}
         </div>

@@ -22,8 +22,7 @@ export default function AvailabilitySection({ loading, error, data, originalTitl
         <div className="dossier-section-title">
           <span className="section-step" aria-hidden="true">A</span>
           <div>
-            <h4>Live GitHub status</h4>
-            <p className="details-muted">A fresh check of the issue’s current state.</p>
+            <h4>Live status</h4>
           </div>
         </div>
         <button type="button" onClick={onRefresh} disabled={loading} className="secondary-button">
@@ -46,7 +45,7 @@ export default function AvailabilitySection({ loading, error, data, originalTitl
         <div className="details-surface">
           <div className="signal-grid">
             <div className="signal-tile">
-              <span className="signal-label">Current state</span>
+              <span className="signal-label">State</span>
               <span className={`signal-value signal-state${data.issue.state === "closed" ? " is-closed" : ""}`}>
                 <span className="state-dot" aria-hidden="true" />
                 {data.issue.state}{data.issue.locked ? " · locked" : ""}
@@ -65,7 +64,7 @@ export default function AvailabilitySection({ loading, error, data, originalTitl
                         @{a.login}
                       </a>
                     ))
-                  : <span className="details-muted">None yet</span>}
+                  : <span className="details-muted">None</span>}
               </span>
             </div>
           </div>
@@ -83,15 +82,12 @@ export default function AvailabilitySection({ loading, error, data, originalTitl
 
           <div className="timeline-block">
             <div className="timeline-head">
-              <span className="mono-label">Recent comments</span>
-              {data.issue.commentCount > data.recentComments.length && (
-                <span className="details-muted">Latest {data.recentComments.length} of {data.issue.commentCount}</span>
-              )}
+              <span className="mono-label">Comments</span>
             </div>
             {!data.recentCommentsAvailable ? (
-              <p className="details-muted">Comments could not be retrieved.</p>
+              <p className="details-muted">Comments unavailable.</p>
             ) : data.recentComments.length === 0 ? (
-              <p className="details-muted">No public comments yet — a clean slate to introduce yourself.</p>
+              <p className="details-muted">No comments yet.</p>
             ) : (
               <div className="timeline">
                 {data.recentComments.map((comment) => (

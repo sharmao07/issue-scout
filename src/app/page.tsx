@@ -5,7 +5,6 @@ import {
   useEffect,
   useRef,
   useState,
-  type CSSProperties,
   type FormEvent,
 } from "react";
 import IssueDetails from "@/components/IssueDetails";
@@ -46,7 +45,6 @@ const EMPTY_STATE_PRESETS: Array<{
   preset: { language?: string; label?: string; level?: LevelFilter };
 }> = [
   { label: "Good first issues", preset: { label: "good first issue", level: "beginner" } },
-  { label: "Beginner friendly", preset: { level: "beginner" } },
   { label: "Documentation", preset: { label: "documentation" } },
 ];
 
@@ -62,7 +60,7 @@ export default function Home() {
   // Search results state
   const [issues, setIssues] = useState<ScoutIssue[]>([]);
   const [totalCount, setTotalCount] = useState(0);
-  const [availableCount, setAvailableCount] = useState(0);
+  const [, setAvailableCount] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
   const [page, setPage] = useState(1);
 
@@ -315,12 +313,12 @@ export default function Home() {
 
   const summaryText =
     resultsView === "saved"
-      ? `${savedIssuesReady ? savedIssues.length : "…"} saved for later`
+      ? `${savedIssuesReady ? savedIssues.length : "…"} saved`
       : loading
-        ? "Scanning live GitHub issues…"
+        ? "Searching…"
         : searched && !error
-          ? `${totalCount.toLocaleString()} matching issues found`
-          : "Fresh opportunities, one search away";
+          ? `${totalCount.toLocaleString()} issues`
+          : "";
 
   return (
     <main className="app-page">
@@ -342,57 +340,47 @@ export default function Home() {
               Find your next <em>open-source</em> contribution.
             </h2>
             <p className="page-description">
-              Search live GitHub issues, filter by language and difficulty, and keep a private shortlist of what you want to ship next.
+              Search live GitHub issues by language and difficulty, and keep a private shortlist of what to ship next.
             </p>
-            <dl className="hero-stats" aria-label="Highlights">
-              <div className="hero-stat">
-                <dt>Live index</dt>
-                <dd>Real GitHub issues</dd>
-              </div>
-              <div className="hero-stat">
-                <dt>3 levels</dt>
-                <dd>Estimated difficulty</dd>
-              </div>
-              <div className="hero-stat">
-                <dt>0 accounts</dt>
-                <dd>Private local shortlist</dd>
-              </div>
-            </dl>
+            <ul className="hero-highlights" aria-label="Highlights">
+              <li>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Live GitHub issues
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Skill-level hints
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Private shortlist
+              </li>
+            </ul>
           </div>
 
           <div className="hero-visual" aria-hidden="true">
             <div className="hero-card-back hero-card-back-b" />
             <div className="hero-card-back hero-card-back-a" />
             <div className="hero-card">
-              <div className="hero-card-top">
-                <span className="mono-label">Scout preview</span>
-                <span className="hero-card-live"><i /> live</span>
-              </div>
               <div className="hero-card-repo">
-                <span className="repo-monogram" style={{ "--mono-hue": 152 } as CSSProperties}>A</span>
+                <span className="repo-monogram mono-tone-0">A</span>
                 <span className="hero-card-repo-name">acme/design-system</span>
                 <span className="hero-card-issue-no">#482</span>
               </div>
               <p className="hero-card-title">Add keyboard shortcuts to the command palette</p>
               <div className="hero-card-tags">
-                <span className="hero-tag hero-tag-good"><i /> good first issue</span>
-                <span className="hero-tag">accessibility</span>
+                <span className="hero-tag hero-tag-good"><i />good first issue</span>
                 <span className="hero-tag hero-tag-level">beginner</span>
               </div>
               <div className="hero-card-rule" />
-              <div className="hero-card-foot">
-                <div className="hero-meter">
-                  <div className="hero-meter-head">
-                    <span>Readiness</span>
-                    <strong>86<span>/100</span></strong>
-                  </div>
-                  <div className="hero-meter-bar"><span /></div>
+              <div className="hero-meter">
+                <div className="hero-meter-head">
+                  <span>Readiness</span>
+                  <strong>86<span>/100</span></strong>
                 </div>
-                <span className="hero-card-meta">4 comments · updated 2d ago</span>
+                <div className="hero-meter-bar"><span /></div>
               </div>
-              <span className="hero-stamp">Start<br />here</span>
             </div>
-            <p className="hero-visual-caption">Illustrative preview — real results load live from GitHub.</p>
           </div>
         </section>
 
@@ -408,17 +396,7 @@ export default function Home() {
 
         <section id="main-search" className="search-panel" aria-label="Search and filters">
           <div className="panel-heading">
-            <div className="panel-heading-copy">
-              <span className="section-index" aria-hidden="true">01</span>
-              <div>
-                <p className="section-kicker">Issue discovery</p>
-                <h2>What would you like to work on?</h2>
-              </div>
-            </div>
-            <p className="panel-note">
-              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" /></svg>
-              A few filters make the search far more useful
-            </p>
+            <h2>What are you looking for?</h2>
           </div>
           <SearchForm
             query={query}
@@ -445,17 +423,13 @@ export default function Home() {
 
         <section id="results" className="results-section" aria-live="polite">
           <div className="results-heading">
-            <div className="results-heading-copy">
-              <span className="section-index" aria-hidden="true">02</span>
-              <div>
-                <p className="section-kicker">Your workspace</p>
-                <h2>Explore issues</h2>
-              </div>
-            </div>
-            <p className="results-summary">
-              {loading && <span className="summary-pulse" aria-hidden="true" />}
-              {summaryText}
-            </p>
+            <h2>Explore issues</h2>
+            {summaryText && (
+              <p className="results-summary">
+                {loading && <span className="summary-pulse" aria-hidden="true" />}
+                {summaryText}
+              </p>
+            )}
           </div>
 
           <div className="results-toolbar">
@@ -470,7 +444,7 @@ export default function Home() {
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <circle cx="10.8" cy="10.8" r="6.6" /><path d="m16 16 4 4" />
                 </svg>
-                Search results
+                Search
                 {searched && !loading && !error && <span className="count-badge">{issues.length}</span>}
               </button>
               <button
@@ -483,13 +457,10 @@ export default function Home() {
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.7L6 21V4.8Z" />
                 </svg>
-                Saved issues
+                Saved
                 <span className="count-badge">{savedIssuesReady ? savedIssues.length : "…"}</span>
               </button>
             </div>
-            <span className="toolbar-hint">
-              Press <kbd>/</kbd> to jump to search
-            </span>
           </div>
 
           {resultsView === "search" && loading ? (
@@ -542,9 +513,6 @@ export default function Home() {
                   )}
                 </svg>
               </div>
-              <span className="mono-label">
-                {resultsView === "saved" ? "Shortlist empty" : searched ? "No matches" : "Ready when you are"}
-              </span>
               <strong className="state-title">
                 {resultsView === "saved"
                   ? "Nothing saved yet"
@@ -554,10 +522,10 @@ export default function Home() {
               </strong>
               <p>
                 {resultsView === "saved"
-                  ? "Save an issue that catches your eye and it’ll be waiting here."
+                  ? "Save an issue and it’ll show up here."
                   : searched
-                    ? "Try another keyword or loosen one of your filters."
-                    : "Search by a technology, topic, or issue label to find a place to contribute."}
+                    ? "Try another keyword or loosen a filter."
+                    : "Pick a language, label, or preset to see live issues."}
               </p>
               {resultsView === "search" && (
                 <div className="state-actions">
@@ -597,7 +565,6 @@ export default function Home() {
               page={page}
               totalPages={totalPages}
               totalCount={totalCount}
-              availableCount={availableCount}
               onPageChange={(newPage) => runSearch(newPage)}
             />
           )}
@@ -621,18 +588,12 @@ export default function Home() {
                 <path d="m15.4 8.6-2.1 4.7-4.7 2.1 2.1-4.7 4.7-2.1Z" fill="currentColor" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
               </svg>
             </div>
-            <div>
-              <strong>Issue Scout</strong>
-              <p>Built for people who want to contribute.</p>
-            </div>
+            <span>Issue Scout</span>
           </div>
-          <div className="footer-links">
-            <span className="footer-note">No accounts, no tracking. Your shortlist stays in this browser.</span>
-            <a href="https://github.com/sharmao07/issue-scout" target="_blank" rel="noreferrer">
-              Open source on GitHub
-              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
-            </a>
-          </div>
+          <a className="footer-link" href="https://github.com/sharmao07/issue-scout" target="_blank" rel="noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+          </a>
         </footer>
       </div>
     </main>

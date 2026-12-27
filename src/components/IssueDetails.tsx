@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { ScoutIssue } from "@/types/issue";
 import type { AvailabilityPayload } from "@/types/contribution";
 import type { RepositoryPayload } from "@/types/repository";
@@ -29,11 +29,6 @@ function hashString(value: string): number {
     hash = (hash * 31 + value.charCodeAt(i)) >>> 0;
   }
   return hash;
-}
-
-function labelColor(color: string): string | undefined {
-  const clean = color.replace(/^#/, "");
-  return /^[0-9a-fA-F]{6}$/.test(clean) ? `#${clean}` : undefined;
 }
 
 export default function IssueDetails({
@@ -152,7 +147,7 @@ export default function IssueDetails({
 
   const owner = issue.repository.split("/")[0] ?? issue.repository;
   const monogram = owner.slice(0, 1).toUpperCase() || "?";
-  const hue = hashString(issue.repository) % 360;
+  const tone = hashString(issue.repository) % 6;
   const level = issue.level && issue.level !== "unspecified" ? issue.level : "";
 
   return (
@@ -171,7 +166,6 @@ export default function IssueDetails({
       >
         <header className="dossier-head">
           <div className="dossier-topline">
-            <span className="mono-label">Issue dossier</span>
             <span className={`issue-state${issue.state === "closed" ? " is-closed" : ""}`}>
               <span className="state-dot" aria-hidden="true" />
               {issue.state}
@@ -189,11 +183,7 @@ export default function IssueDetails({
           </div>
 
           <div className="dossier-repo-row">
-            <span
-              className="repo-monogram"
-              style={{ "--mono-hue": hue } as CSSProperties}
-              aria-hidden="true"
-            >
+            <span className={`repo-monogram mono-tone-${tone}`} aria-hidden="true">
               {monogram}
             </span>
             <a href={issue.repositoryUrl} target="_blank" rel="noreferrer" className="dossier-repo-link">
@@ -201,7 +191,7 @@ export default function IssueDetails({
             </a>
             <span className="issue-number">#{issue.number}</span>
             <span className="dossier-byline">
-              opened by <b>@{issue.author}</b> · {formatDateTime(issue.createdAt)}
+              @{issue.author} · {formatDateTime(issue.createdAt)}
             </span>
           </div>
 
@@ -210,19 +200,12 @@ export default function IssueDetails({
           </h2>
 
           <div className="dossier-tags">
-            {issue.labels.map((item) => {
-              const color = labelColor(item.color);
-              return (
-                <span
-                  key={item.name}
-                  className="issue-tag"
-                  style={color ? ({ "--tag-color": color } as CSSProperties) : undefined}
-                >
-                  <span className="tag-dot" aria-hidden="true" />
-                  {item.name}
-                </span>
-              );
-            })}
+            {issue.labels.map((item, index) => (
+              <span key={item.name} className="issue-tag">
+                <span className={`tag-dot tag-tone-${index % 4}`} aria-hidden="true" />
+                {item.name}
+              </span>
+            ))}
             {level && (
               <span className={`level-pill level-${level}`}>
                 <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
@@ -243,7 +226,7 @@ export default function IssueDetails({
               <svg viewBox="0 0 24 24" width="14" height="14" fill={isSaved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.7L6 21V4.8Z" />
               </svg>
-              {isSaved ? "Saved to shortlist" : "Save to shortlist"}
+              {isSaved ? "Saved" : "Save"}
             </button>
             <a
               href={issue.url}
@@ -263,10 +246,7 @@ export default function IssueDetails({
           {/* Issue Description */}
           <section className="dossier-card dossier-brief">
             <div className="dossier-card-caption">
-              <span className="mono-label">The brief</span>
-              <span className="dossier-card-note">
-                {issue.comments.toLocaleString()} comment{issue.comments === 1 ? "" : "s"} on GitHub
-              </span>
+              <span className="mono-label">Description</span>
             </div>
             <div className="details-description">
               <p>{issue.body?.trim() || "No description provided."}</p>

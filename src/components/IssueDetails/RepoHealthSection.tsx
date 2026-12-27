@@ -22,8 +22,7 @@ export default function RepoHealthSection({ loading, error, data, issueRepoUrl }
         <div className="dossier-section-title">
           <span className="section-step" aria-hidden="true">C</span>
           <div>
-            <h4>Repository health</h4>
-            <p className="details-muted">Activity, maintenance signals, and docs at a glance.</p>
+            <h4>Repository</h4>
           </div>
         </div>
       </div>
@@ -99,11 +98,11 @@ export default function RepoHealthSection({ loading, error, data, issueRepoUrl }
 
           <div className="repo-links">
             <a href={`${data.repository.url}/blob/${encodeURIComponent(data.repository.defaultBranch)}/README.md`} target="_blank" rel="noreferrer" className="secondary-button">
-              Read the README
+              README
               <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
             </a>
             <a href={issueRepoUrl} target="_blank" rel="noreferrer" className="secondary-button">
-              Open repository
+              Repository
               <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
             </a>
           </div>

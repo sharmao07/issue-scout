@@ -29,10 +29,9 @@ export default function SearchHeader({ savedCount = 0, onShowSaved, onShowSearch
       <nav className="header-nav" aria-label="Primary">
         <a href="#main-search" className="header-nav-link" onClick={onShowSearch}>Discover</a>
         <button type="button" className="header-nav-link" onClick={onShowSaved}>
-          Shortlist
+          Saved
           <span className="header-count">{savedCount}</span>
         </button>
-        <a href="#results" className="header-nav-link">Results</a>
       </nav>
 
       <div className="header-actions">
