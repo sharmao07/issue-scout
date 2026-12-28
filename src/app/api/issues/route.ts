@@ -25,6 +25,7 @@ type GitHubIssue = {
   created_at: string;
   updated_at: string;
   pull_request?: unknown;
+  assignees?: Array<{ login: string }> | null;
 };
 
 type GitHubSearchResponse = {
@@ -200,6 +201,10 @@ function toScoutIssue(issue: GitHubIssue): ScoutIssue | null {
     updatedAt: issue.updated_at,
     state: issue.state === "closed" ? "closed" : "open",
     level: inferSkillLevel(issueLabels.map((l) => l.name)),
+    assignees: (Array.isArray(issue.assignees) ? issue.assignees : [])
+      .map((a) => (typeof a?.login === "string" ? a.login.slice(0, 100) : ""))
+      .filter(Boolean)
+      .slice(0, 20),
   };
 }
 
