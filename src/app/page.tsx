@@ -14,7 +14,7 @@ import IssueCard from "@/components/IssueCard";
 import Pagination from "@/components/Pagination";
 import GsocSpotlight from "@/components/GsocSpotlight";
 import { useSavedIssues } from "@/hooks/useSavedIssues";
-import { getGsocOrgBySlug, type GsocOrg } from "@/lib/gsoc";
+import { getGsocOrgBySlug, GSOC_META, type GsocOrg } from "@/lib/gsoc";
 import {
   isScoutIssue,
   type IssueAgeFilter,
@@ -358,6 +358,11 @@ export default function Home() {
     setGsocOpen((open) => !open);
   };
 
+  const openGsocDirectory = () => {
+    setGsocOpen(true);
+    document.getElementById("gsoc-2027")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   const handleSelectGsocOrg = (org: GsocOrg) => {
     if (!org.githubOrg) return;
     setGsocOpen(true);
@@ -426,6 +431,28 @@ export default function Home() {
           onShowSaved={showSavedView}
           onShowSearch={showSearchView}
         />
+
+        <section className="gsoc-banner" aria-label="Google Summer of Code 2027">
+          <div className="gsoc-banner-copy">
+            <span className="gsoc-badge">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.6 14.4 9l6.7.3-5.2 4.2 1.8 6.4L12 16.3 6.3 19.9l1.8-6.4L2.9 9.3 9.6 9 12 2.6Z" />
+              </svg>
+              GSoC 2027
+            </span>
+            <p className="gsoc-banner-text">
+              <strong>GSoC 2027 is coming — find your org early.</strong>
+              <span>
+                {GSOC_META.orgCount} orgs on the watchlist · {GSOC_META.githubMappedCount} with
+                live GitHub issues · contributor applications open Mar 15, 2027
+              </span>
+            </p>
+          </div>
+          <button type="button" className="gsoc-banner-cta" onClick={openGsocDirectory}>
+            Explore GSoC orgs
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+        </section>
 
         <section className="page-intro" aria-labelledby="page-title">
           <div className="hero-copy">
