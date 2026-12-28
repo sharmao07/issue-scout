@@ -522,7 +522,7 @@ textarea:focus-visible {
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   align-items: center;
   gap: 48px;
-  padding: 66px 8px 54px;
+  padding: 44px 8px 42px;
 }
 
 .hero-copy {
@@ -3101,6 +3101,106 @@ textarea.details-form-control {
 .header-nav-gsoc:hover {
   background: var(--signal-soft);
   color: var(--signal-ink);
+}
+
+/* Compact GSoC banner above the hero: MVP stays first-screen prominent
+   without pushing search/results below the full GSoC section. */
+.gsoc-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 18px;
+  padding: 14px 18px;
+  overflow: hidden;
+  border: 1px solid rgba(245, 201, 122, 0.34);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse 45% 140% at 96% -20%, rgba(245, 201, 122, 0.28), transparent 62%),
+    linear-gradient(120deg, #2c1b12 0%, var(--hero-bg) 58%, #1b100c 100%);
+  color: var(--hero-ink);
+  box-shadow: 0 18px 38px -22px rgba(35, 18, 10, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.gsoc-banner-copy {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.gsoc-banner .gsoc-badge {
+  flex: none;
+}
+
+.gsoc-banner-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--hero-muted);
+}
+
+.gsoc-banner-text strong {
+  color: var(--hero-ink);
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.gsoc-banner-cta {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--hero-gold);
+  color: #2b1a0b;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  box-shadow: 0 12px 26px -14px rgba(245, 201, 122, 0.65);
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+
+.gsoc-banner-cta:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.gsoc-banner-cta:focus-visible {
+  outline: 2px solid var(--hero-gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .gsoc-banner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .gsoc-banner-copy {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .gsoc-banner-text strong {
+    font-size: 17px;
+  }
+
+  .gsoc-banner-cta {
+    justify-content: center;
+    width: 100%;
+  }
 }
 
 .gsoc-spotlight {
