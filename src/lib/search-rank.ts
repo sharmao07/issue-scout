@@ -106,12 +106,51 @@ function scoreIssue(issue: ScoutIssue, options: RankOptions, now: number): numbe
   // Prefer open issues when no explicit status filter is passed through.
   if (issue.state === "open") score += 1;
 
+  // Already-claimed work is a dead end for a new contributor: push assigned
+  // issues and ones labelled claimed/in-progress below unclaimed ones.
+  if (isClaimed(issue)) score -= 40;
+
   return score;
+}
+
+const CLAIMED_LABELS = new Set([
+  "claimed",
+  "assigned",
+  "in progress",
+  "in-progress",
+  "taken",
+  "work in progress",
+  "wip",
+]);
+
+export function isClaimed(issue: ScoutIssue): boolean {
+  if (issue.assignees && issue.assignees.length > 0) return true;
+  return issue.labels.some((label) => CLAIMED_LABELS.has(normalize(label.name)));
+}
+
+/** At most this many issues per repo in the first pass over ranked results. */
+export const MAX_ISSUES_PER_REPO = 2;
+
+/**
+ * Diversify ranked results so one repo cannot flood the first screen:
+ * keep the first MAX_ISSUES_PER_REPO issues per repository in place and
+ * move the rest after all other repos' issues (nothing is dropped).
+ */
+export function diversifyByRepo(issues: readonly ScoutIssue[]): ScoutIssue[] {
+  const counts = new Map<string, number>();
+  const firstPass: ScoutIssue[] = [];
+  const overflow: ScoutIssue[] = [];
+  for (const issue of issues) {
+    const count = counts.get(issue.repository) ?? 0;
+    counts.set(issue.repository, count + 1);
+    (count < MAX_ISSUES_PER_REPO ? firstPass : overflow).push(issue);
+  }
+  return [...firstPass, ...overflow];
 }
 
 export function rankIssues(issues: readonly ScoutIssue[], options: RankOptions): ScoutIssue[] {
   const now = options.now ?? Date.now();
-  return issues
+  const ranked = issues
     .map((issue, index) => ({
       issue,
       index,
@@ -127,6 +166,7 @@ export function rankIssues(issues: readonly ScoutIssue[], options: RankOptions):
       return a.index - b.index;
     })
     .map((entry) => entry.issue);
+  return diversifyByRepo(ranked);
 }
 
 export function scoreIssueForRanking(

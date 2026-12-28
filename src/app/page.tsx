@@ -95,8 +95,16 @@ export default function Home() {
     setPage(1);
   };
 
+  const scrollToResults = useCallback(() => {
+    document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, []);
+
   const runSearch = useCallback(
-    async (requestedPage: number, stateOverride?: SearchUrlState) => {
+    async (
+      requestedPage: number,
+      stateOverride?: SearchUrlState,
+      options?: { scrollToResults?: boolean },
+    ) => {
       const safePage = Math.max(1, Math.min(20, requestedPage));
       const activeState: SearchUrlState = stateOverride ?? {
         query,
@@ -110,6 +118,7 @@ export default function Home() {
         gsocOrg: gsocOrgSlug,
       };
 
+      if (options?.scrollToResults) scrollToResults();
       setLoading(true);
       setError("");
       setSearched(true);
@@ -154,12 +163,12 @@ export default function Home() {
         setLoading(false);
       }
     },
-    [query, language, label, level, age, status, gsocOpen, gsocOrgSlug],
+    [query, language, label, level, age, status, gsocOpen, gsocOrgSlug, scrollToResults],
   );
 
   const handleSearch = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    runSearch(1);
+    runSearch(1, undefined, { scrollToResults: true });
   };
 
   const handleResetFilters = () => {
@@ -279,6 +288,25 @@ export default function Home() {
       queueMicrotask(() => {
         runSearch(restoredState.page, restoredState);
       });
+    } else if (!search) {
+      // First visit with no shared search: preload beginner-friendly issues
+      // so visitors see real content instead of an empty state.
+      const defaultState: SearchUrlState = {
+        query: "",
+        language: "",
+        label: "good first issue",
+        level: "beginner",
+        age: "any",
+        status: "open",
+        page: 1,
+        gsoc: false,
+        gsocOrg: "",
+      };
+      queueMicrotask(() => {
+        setLabel(defaultState.label);
+        setLevel(defaultState.level);
+        runSearch(1, defaultState);
+      });
     }
   }, [runSearch]);
 
@@ -303,7 +331,7 @@ export default function Home() {
     setAge(nextState.age);
     setStatus(nextState.status);
     setPage(1);
-    runSearch(1, nextState);
+    runSearch(1, nextState, { scrollToResults: true });
   };
 
   useEffect(() => {
@@ -386,7 +414,7 @@ export default function Home() {
       : loading
         ? "Searching…"
         : searched && !error
-          ? `${totalCount.toLocaleString()} issues`
+          ? `${issues.length} shown of ${totalCount.toLocaleString()} issues`
           : "";
 
   return (
@@ -425,6 +453,14 @@ export default function Home() {
                 Private shortlist
               </li>
             </ul>
+            <button
+              type="button"
+              className="hero-cta"
+              onClick={() => applyPreset(EMPTY_STATE_PRESETS[0].preset)}
+            >
+              Find my first issue
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
           </div>
 
           <div className="hero-visual" aria-hidden="true">
@@ -489,15 +525,6 @@ export default function Home() {
             shareUrl={shareUrl}
           />
         </section>
-
-        <GsocSpotlight
-          active={gsocOpen}
-          selectedOrg={selectedGsocOrg}
-          loading={loading}
-          onToggle={handleToggleGsoc}
-          onSelectOrg={handleSelectGsocOrg}
-          onClearOrg={handleClearGsocOrg}
-        />
 
         <section id="results" className="results-section" aria-live="polite">
           {selectedGsocOrg && (
@@ -661,10 +688,19 @@ export default function Home() {
               page={page}
               totalPages={totalPages}
               totalCount={totalCount}
-              onPageChange={(newPage) => runSearch(newPage)}
+              onPageChange={(newPage) => runSearch(newPage, undefined, { scrollToResults: true })}
             />
           )}
         </section>
+
+        <GsocSpotlight
+          active={gsocOpen}
+          selectedOrg={selectedGsocOrg}
+          loading={loading}
+          onToggle={handleToggleGsoc}
+          onSelectOrg={handleSelectGsocOrg}
+          onClearOrg={handleClearGsocOrg}
+        />
 
         {selectedIssue && (
           <IssueDetails

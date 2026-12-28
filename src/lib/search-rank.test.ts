@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { rankIssues, queryTerms, scoreIssueForRanking } from "./search-rank";
+import { diversifyByRepo, isClaimed, rankIssues, queryTerms, scoreIssueForRanking } from "./search-rank";
 import type { ScoutIssue } from "@/types/issue";
 
 const NOW = Date.parse("2026-12-28T00:00:00Z");
@@ -92,5 +92,33 @@ describe("rankIssues", () => {
     expect(scoreIssueForRanking(a, { ...options, query: "", gsocOrg: "aossie" }, NOW)).toBeGreaterThan(
       scoreIssueForRanking(a, { ...options, query: "" }, NOW),
     );
+  });
+  it("deprioritizes claimed and assigned issues", () => {
+    const open = makeIssue({ id: 1, title: "Same" });
+    const assigned = makeIssue({ id: 2, title: "Same", assignees: ["bob"] });
+    const labelled = makeIssue({
+      id: 3,
+      title: "Same",
+      labels: [{ name: "claimed", color: "d73a4a" }],
+    });
+
+    expect(isClaimed(open)).toBe(false);
+    expect(isClaimed(assigned)).toBe(true);
+    expect(isClaimed(labelled)).toBe(true);
+    expect(rankIssues([assigned, labelled, open], { ...options, query: "" })[0].id).toBe(1);
+  });
+
+  it("caps a single repo at two issues in the first pass", () => {
+    const sameRepo = [1, 2, 3, 4].map((id) =>
+      makeIssue({ id, title: "Same", repository: "acme/demo" }),
+    );
+    const other = makeIssue({ id: 5, title: "Same", repository: "other/repo" });
+
+    const diversified = diversifyByRepo([...sameRepo, other]);
+    expect(diversified.map((i) => i.id)).toEqual([1, 2, 5, 3, 4]);
+
+    const ranked = rankIssues([...sameRepo, other], { ...options, query: "" });
+    expect(ranked.slice(0, 3).filter((i) => i.repository === "acme/demo")).toHaveLength(2);
+    expect(ranked).toHaveLength(5);
   });
 });

@@ -499,9 +499,9 @@ textarea:focus-visible {
   gap: 7px;
   height: 36px;
   padding: 0 14px;
-  color: var(--accent-ink);
-  background: var(--accent);
-  border: 1px solid transparent;
+  color: var(--ink-secondary);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
   border-radius: 999px;
   font-size: 12px;
   font-weight: 650;
@@ -510,8 +510,9 @@ textarea:focus-visible {
 }
 
 .header-link:hover {
-  color: var(--accent-ink);
-  filter: brightness(1.08);
+  color: var(--accent-deep);
+  border-color: var(--accent-border);
+  background: var(--accent-wash);
   transform: translateY(-1px);
 }
 
@@ -609,6 +610,33 @@ textarea:focus-visible {
 .hero-highlights svg {
   flex: none;
   color: var(--accent);
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  padding: 13px 22px;
+  color: var(--accent-ink);
+  background: var(--accent);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14.5px;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+
+.hero-cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.hero-cta:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 /* Hero preview card */

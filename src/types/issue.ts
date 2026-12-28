@@ -41,6 +41,8 @@ export type ScoutIssue = {
   updatedAt: string;
   state: "open" | "closed";
   level: SkillLevel;
+  /** GitHub logins assigned to the issue; non-empty means already claimed. */
+  assignees?: string[];
 };
 
 import { isAllowedGitHubUrl } from "@/lib/github";
@@ -105,7 +107,11 @@ export function isScoutIssue(value: unknown): value is ScoutIssue {
     (issue.state === "open" || issue.state === "closed") &&
     ["beginner", "intermediate", "advanced", "unspecified"].includes(
       issue.level ?? "",
-    )
+    ) &&
+    (issue.assignees === undefined ||
+      (Array.isArray(issue.assignees) &&
+        issue.assignees.length <= 20 &&
+        issue.assignees.every((a) => typeof a === "string" && a.length <= 100)))
   );
 }
 
