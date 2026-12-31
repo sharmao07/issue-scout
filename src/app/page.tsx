@@ -458,30 +458,14 @@ export default function Home() {
 
         <section className="page-intro" aria-labelledby="page-title">
           <div className="hero-copy">
-            <p className="eyebrow">
-              <span className="eyebrow-dot" aria-hidden="true" />
-              Open-source contribution discovery
-            </p>
+            <p className="eyebrow">Field guide to open source — issue index</p>
             <h2 id="page-title" className="page-title">
-              Find your next <em>open-source</em> contribution.
+              Pick an issue. Check if they&rsquo;ll merge you.
             </h2>
             <p className="page-description">
-              Search live GitHub issues by language and difficulty, and keep a private shortlist of what to ship next.
+              Live GitHub issues, ranked with the numbers that matter: how often a repo merges
+              outside PRs, how long decisions take, and whether someone is already on it.
             </p>
-            <ul className="hero-highlights" aria-label="Highlights">
-              <li>
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                Live GitHub issues
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                Skill-level hints
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                Private shortlist
-              </li>
-            </ul>
             <button
               type="button"
               className="hero-cta"
@@ -490,32 +474,33 @@ export default function Home() {
               Find my first issue
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </button>
+            <p className="hero-note">No account. Your shortlist stays in this browser.</p>
           </div>
 
-          <div className="hero-visual" aria-hidden="true">
-            <div className="hero-card-back hero-card-back-b" />
-            <div className="hero-card-back hero-card-back-a" />
-            <div className="hero-card">
-              <div className="hero-card-repo">
-                <span className="repo-monogram mono-tone-0">A</span>
-                <span className="hero-card-repo-name">acme/design-system</span>
-                <span className="hero-card-issue-no">#482</span>
+          <aside className="hero-ledger" aria-label="What Issue Scout checks">
+            <p className="hero-ledger-head">
+              <span>Before you start</span>
+              <span>What we check</span>
+            </p>
+            <dl>
+              <div>
+                <dt>Merge rate</dt>
+                <dd>Share of the last 30 closed PRs that actually merged</dd>
               </div>
-              <p className="hero-card-title">Add keyboard shortcuts to the command palette</p>
-              <div className="hero-card-tags">
-                <span className="hero-tag hero-tag-good"><i />good first issue</span>
-                <span className="hero-tag hero-tag-level">beginner</span>
+              <div>
+                <dt>Decision time</dt>
+                <dd>Median days from opening a PR to a yes or no</dd>
               </div>
-              <div className="hero-card-rule" />
-              <div className="hero-meter">
-                <div className="hero-meter-head">
-                  <span>Readiness</span>
-                  <strong>86<span>/100</span></strong>
-                </div>
-                <div className="hero-meter-bar"><span /></div>
+              <div>
+                <dt>Competition</dt>
+                <dd>Open PRs already referencing the issue</dd>
               </div>
-            </div>
-          </div>
+              <div>
+                <dt>GSoC 2027</dt>
+                <dd>183 orgs on the watchlist, 178 with live issues</dd>
+              </div>
+            </dl>
+          </aside>
         </section>
 
         {directIssueError && (
