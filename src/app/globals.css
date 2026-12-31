@@ -1677,6 +1677,39 @@ textarea:focus-visible {
   white-space: nowrap;
 }
 
+.signal-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.signal-badge.signal-good {
+  border-color: var(--state-open-border);
+  background: var(--state-open-bg);
+  color: var(--state-open-ink);
+}
+
+.signal-badge.signal-mixed {
+  border-color: var(--signal-border);
+  background: var(--signal-soft);
+  color: var(--signal-ink);
+}
+
+.signal-badge.signal-low,
+.signal-badge.signal-competing {
+  border-color: var(--coral-border);
+  background: var(--coral-soft);
+  color: var(--coral-ink);
+}
+
 .issue-card-actions {
   display: flex;
   align-items: center;
@@ -2781,6 +2814,12 @@ textarea:focus-visible {
   letter-spacing: -0.02em;
   line-height: 1.25;
   font-variant-numeric: tabular-nums;
+}
+
+.repo-stat-note {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.45;
 }
 
 .repo-stat-value-small {

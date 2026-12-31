@@ -14,6 +14,7 @@ import IssueCard from "@/components/IssueCard";
 import Pagination from "@/components/Pagination";
 import GsocSpotlight from "@/components/GsocSpotlight";
 import { useSavedIssues } from "@/hooks/useSavedIssues";
+import { useRepoSignals } from "@/lib/use-repo-signals";
 import { getGsocOrgBySlug, GSOC_META, type GsocOrg } from "@/lib/gsoc";
 import {
   isScoutIssue,
@@ -411,6 +412,7 @@ export default function Home() {
   };
 
   const displayedIssues = resultsView === "saved" ? savedIssues : issues;
+  const repoSignals = useRepoSignals(displayedIssues.map((issue) => issue.repository));
   const selectedGsocOrg = getGsocOrgBySlug(gsocOrgSlug);
 
   const summaryText =
@@ -649,6 +651,7 @@ export default function Home() {
                   isSaved={isSaved(issue.id)}
                   onSelect={setSelectedIssue}
                   onToggleSaved={toggleSaved}
+                  signals={repoSignals[issue.repository]}
                 />
               ))}
             </div>

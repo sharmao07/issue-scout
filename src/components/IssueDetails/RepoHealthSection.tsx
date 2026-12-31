@@ -20,7 +20,7 @@ export default function RepoHealthSection({ loading, error, data, issueRepoUrl }
     <section className="dossier-section">
       <div className="dossier-section-head">
         <div className="dossier-section-title">
-          <span className="section-step" aria-hidden="true">C</span>
+          <span className="section-step" aria-hidden="true">D</span>
           <div>
             <h4>Repository</h4>
           </div>
