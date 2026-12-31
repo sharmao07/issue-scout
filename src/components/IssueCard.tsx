@@ -2,12 +2,18 @@
 
 import type { ScoutIssue } from "@/types/issue";
 import { getGsocOrgForRepository } from "@/lib/gsoc";
+import {
+  formatDecisionTime,
+  mergeRateTone,
+  type RepoSignals,
+} from "@/lib/repo-signals";
 
 type Props = {
   issue: ScoutIssue;
   isSaved: boolean;
   onSelect: (issue: ScoutIssue) => void;
   onToggleSaved: (issue: ScoutIssue) => void;
+  signals?: RepoSignals;
 };
 
 function formatDate(value: string): string {
@@ -25,7 +31,8 @@ function hashString(value: string): number {
   return hash;
 }
 
-export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: Props) {
+export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved, signals }: Props) {
+  const competing = signals?.competingPrs[String(issue.number)] ?? 0;
   const updatedDate = formatDate(issue.updatedAt);
   const level = issue.level && issue.level !== "unspecified" ? issue.level : "";
   const owner = issue.repository.split("/")[0] ?? issue.repository;
@@ -98,6 +105,28 @@ export default function IssueCard({ issue, isSaved, onSelect, onToggleSaved }: P
               <span className="meta-sep" aria-hidden="true">·</span>
               <span className="issue-updated">{updatedDate}</span>
             </>
+          )}
+          {signals?.mergeRate !== null && signals?.mergeRate !== undefined && (
+            <span
+              className={`signal-badge signal-${mergeRateTone(signals.mergeRate)}`}
+              title={`${signals.mergedCount} of the last ${signals.closedSampleSize} closed PRs in ${issue.repository} were merged${
+                signals.medianDecisionDays !== null
+                  ? `; median decision time ${formatDecisionTime(signals.medianDecisionDays)}`
+                  : ""
+              }`}
+            >
+              {signals.mergeRate}% merged
+              {signals.medianDecisionDays !== null &&
+                ` · ${formatDecisionTime(signals.medianDecisionDays)}`}
+            </span>
+          )}
+          {competing > 0 && (
+            <span
+              className="signal-badge signal-competing"
+              title={`${competing} open PR${competing === 1 ? "" : "s"} already reference${competing === 1 ? "s" : ""} this issue`}
+            >
+              {competing} open PR{competing === 1 ? "" : "s"} on this
+            </span>
           )}
         </div>
 

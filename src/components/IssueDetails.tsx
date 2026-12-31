@@ -11,6 +11,8 @@ import ReadinessSection from "./IssueDetails/ReadinessSection";
 import RepoHealthSection from "./IssueDetails/RepoHealthSection";
 import AvailabilitySection from "./IssueDetails/AvailabilitySection";
 import ChecklistSection from "./IssueDetails/ChecklistSection";
+import SignalsSection from "./IssueDetails/SignalsSection";
+import type { RepoSignals } from "@/lib/repo-signals";
 
 type Props = {
   issue: ScoutIssue;
@@ -49,7 +51,11 @@ export default function IssueDetails({
   const [availabilityError, setAvailabilityError] = useState("");
   const [refreshCount, setRefreshCount] = useState(0);
 
-  // 3. Contribution Progress Hook
+  // 3. Repo signals (merge rate, decision time, competing PRs)
+  const [repoSignals, setRepoSignals] = useState<RepoSignals | null>(null);
+  const [signalsLoading, setSignalsLoading] = useState(true);
+
+  // 4. Contribution Progress Hook
   const checklist = useContributionProgress(issue.url);
 
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -101,6 +107,31 @@ export default function IssueDetails({
     }
 
     loadRepository();
+    return () => controller.abort();
+  }, [issue.repository]);
+
+  // Fetch repo signals (silent on failure; section just hides)
+  useEffect(() => {
+    const controller = new AbortController();
+    async function loadSignals() {
+      const [owner = "", repo = ""] = issue.repository.split("/");
+      try {
+        const params = new URLSearchParams({ owner, repo });
+        const res = await fetch(`/api/repo-signals?${params.toString()}`, {
+          signal: controller.signal,
+          headers: { Accept: "application/json" },
+        });
+        const result = await res.json();
+        if (!res.ok || !("signals" in result)) throw new Error("no signals");
+        setRepoSignals(result.signals);
+      } catch {
+        if (!controller.signal.aborted) setRepoSignals(null);
+      } finally {
+        if (!controller.signal.aborted) setSignalsLoading(false);
+      }
+    }
+
+    loadSignals();
     return () => controller.abort();
   }, [issue.repository]);
 
@@ -284,6 +315,12 @@ export default function IssueDetails({
               signals={readiness?.signals ?? null}
               totalScore={readiness?.totalScore ?? null}
               scoreLabel={readiness?.label ?? ""}
+            />
+
+            <SignalsSection
+              loading={signalsLoading}
+              signals={repoSignals}
+              issueNumber={issue.number}
             />
 
             <RepoHealthSection

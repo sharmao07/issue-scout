@@ -44,7 +44,7 @@ export default function ChecklistSection({
     <section className="dossier-section">
       <div className="dossier-section-head">
         <div className="dossier-section-title">
-          <span className="section-step" aria-hidden="true">D</span>
+          <span className="section-step" aria-hidden="true">E</span>
           <div>
             <h4>Contribution tracker</h4>
             <p className="details-muted">{completedSteps} of {CHECKLIST_STEPS.length} done</p>
